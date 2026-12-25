@@ -13,6 +13,7 @@
 <path d="M160 166V221" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M239 166V321" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M60 268V566" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M130 246H104" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M180 268V320" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M290 268V320" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M180 438V480" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
@@ -26,10 +27,10 @@
 <rect x="116" y="117" width="140" height="48" rx="14" fill="#0d3138" stroke="#00d1e6"/>
 <text x="186" y="139" font-size="15" font-weight="600" fill="#f2f7fa">MacService</text>
 <text x="186" y="155" font-size="11.4" fill="#f2f7fa" opacity=".75">on your Mac</text>
-<rect x="16" y="225" width="92" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
-<text x="62" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple TV</text>
-<rect x="124" y="225" width="104" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
-<text x="176" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple Music</text>
+<rect x="16" y="225" width="84" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="58" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple TV</text>
+<rect x="130" y="225" width="98" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="179" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple Music</text>
 <rect x="250" y="225" width="96" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="298" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Roon</text>
 <rect x="124" y="325" width="196" height="113" rx="14" fill="#18222d" stroke="#33424f"/>
