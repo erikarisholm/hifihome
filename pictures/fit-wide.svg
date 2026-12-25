@@ -26,6 +26,7 @@
 <text x="194" y="94" font-size="15" font-weight="600" fill="#f2f7fa">Apple Music catalog</text>
 <text x="194" y="112" font-size="11.5" fill="#f2f7fa" opacity=".75">and your library: search, browse</text>
 <path d="M586 460V558H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M626 460V503H678" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <rect x="380" y="18" width="240" height="74" rx="14" fill="#00d1e6" stroke="#00d1e6"/>
 <text x="500" y="53" font-size="21" font-weight="600" fill="#06242a">HifiHome</text>
 <text x="500" y="75" font-size="15.96" fill="#06242a" opacity=".75">on iPhone and iPad</text>
@@ -81,4 +82,7 @@
 <text x="168" y="226" font-size="12" fill="#00d1e6" text-anchor="start">Companion, AirPlay</text>
 <text x="57" y="341" font-size="12" fill="#00d1e6" text-anchor="start">Apple events</text>
 <text x="600" y="548" font-size="13" fill="#ffab4a" text-anchor="start">USB audio</text>
+<rect x="682" y="480" width="118" height="46" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="741" y="500" font-size="15" font-weight="600" fill="#f2f7fa">AirPlay</text>
+<text x="741" y="517" font-size="11.4" fill="#f2f7fa" opacity=".75">such as HomePod</text>
 </svg>
