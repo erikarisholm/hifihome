@@ -6,7 +6,7 @@
 </defs>
 <path d="M110 32H6V646H12" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M250 26H354V678H346" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
-<path d="M250 42H315V221" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M354 246H347" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M180 62V113" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M112 140H100" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
 <path d="M135 166V190H60V221" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
@@ -19,6 +19,7 @@
 <path d="M180 438V477" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M180 517V533" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M180 581V622" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M305 165V220" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M338 268V622" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <rect x="110" y="8" width="140" height="54" rx="14" fill="#00d1e6" stroke="#00d1e6"/>
 <text x="180" y="33" font-size="17" font-weight="600" fill="#06242a">HifiHome</text>
@@ -28,6 +29,10 @@
 <rect x="116" y="117" width="140" height="48" rx="14" fill="#0d3138" stroke="#00d1e6"/>
 <text x="186" y="139" font-size="15" font-weight="600" fill="#f2f7fa">MacService</text>
 <text x="186" y="155" font-size="11.4" fill="#f2f7fa" opacity=".75">on your Mac</text>
+<rect x="264" y="107" width="82" height="58" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="305" y="125" font-size="12.5" font-weight="600" fill="#f2f7fa">TIDAL</text>
+<text x="305" y="140" font-size="12.5" font-weight="600" fill="#f2f7fa">Qobuz</text>
+<text x="305" y="155" font-size="10.6" fill="#f2f7fa" opacity=".75">your own files</text>
 <rect x="16" y="225" width="84" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="58" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple TV</text>
 <rect x="130" y="225" width="98" height="43" rx="14" fill="#18222d" stroke="#33424f"/>

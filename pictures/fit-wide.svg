@@ -19,7 +19,8 @@
 <path d="M490 420H520" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M648 420H678" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M800 420H850V356" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
-<path d="M160 502V575H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M130 540V506" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M222 502V575H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <rect x="380" y="18" width="240" height="74" rx="14" fill="#00d1e6" stroke="#00d1e6"/>
 <text x="500" y="53" font-size="21" font-weight="600" fill="#06242a">HifiHome</text>
 <text x="500" y="75" font-size="15.96" fill="#06242a" opacity=".75">on iPhone and iPad</text>
@@ -36,6 +37,9 @@
 <text x="160" y="394" font-size="12.92" fill="#f2f7fa" opacity=".75">on the Mac or Apple TV</text>
 <rect x="70" y="430" width="180" height="72" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="160" y="471.95" font-size="17" font-weight="600" fill="#f2f7fa">Roon</text>
+<rect x="70" y="540" width="124" height="54" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="132" y="564" font-size="14" font-weight="600" fill="#f2f7fa">TIDAL, Qobuz</text>
+<text x="132" y="582" font-size="12" fill="#f2f7fa" opacity=".75">your own files</text>
 <rect x="300" y="330" width="190" height="150" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="395" y="356" font-size="17" font-weight="600" fill="#f2f7fa">SoundSource</text>
 <text x="395" y="374" font-size="12.92" fill="#f2f7fa" opacity=".75">sound effects on the Mac</text>
