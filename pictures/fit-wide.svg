@@ -36,7 +36,7 @@
 <text x="160" y="376" font-size="17" font-weight="600" fill="#f2f7fa">Apple Music</text>
 <text x="160" y="394" font-size="12.92" fill="#f2f7fa" opacity=".75">on the Mac or Apple TV</text>
 <rect x="70" y="430" width="180" height="72" rx="14" fill="#18222d" stroke="#33424f"/>
-<text x="160" y="471.95" font-size="17" font-weight="600" fill="#f2f7fa">Roon</text>
+<text x="160" y="471.95" font-size="17" font-weight="600" fill="#f2f7fa">Roon Server</text>
 <rect x="70" y="540" width="124" height="54" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="132" y="564" font-size="14" font-weight="600" fill="#f2f7fa">TIDAL, Qobuz</text>
 <text x="132" y="582" font-size="12" fill="#f2f7fa" opacity=".75">your own files</text>

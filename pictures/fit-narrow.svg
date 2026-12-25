@@ -38,7 +38,7 @@
 <rect x="130" y="225" width="98" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="179" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Apple Music</text>
 <rect x="250" y="225" width="96" height="43" rx="14" fill="#18222d" stroke="#33424f"/>
-<text x="298" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Roon</text>
+<text x="298" y="251.4" font-size="14" font-weight="600" fill="#f2f7fa">Roon Server</text>
 <rect x="124" y="325" width="196" height="113" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="222" y="351" font-size="14" font-weight="600" fill="#f2f7fa">SoundSource</text>
 <text x="222" y="366" font-size="10.64" fill="#f2f7fa" opacity=".75">sound effects on the Mac</text>
