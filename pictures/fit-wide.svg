@@ -46,10 +46,10 @@
 <text x="675" y="436" font-size="12.92" fill="#f2f7fa" opacity=".75">over the network</text>
 <rect x="770" y="270" width="160" height="82" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="850" y="309" font-size="17" font-weight="600" fill="#f2f7fa">Trinnov</text>
-<text x="850" y="327" font-size="12.92" fill="#f2f7fa" opacity=".75">Altitude CI</text>
+<text x="850" y="327" font-size="12.92" fill="#f2f7fa" opacity=".75">such as the Altitude CI</text>
 <rect x="770" y="540" width="160" height="70" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="850" y="573" font-size="17" font-weight="600" fill="#f2f7fa">miniDSP</text>
-<text x="850" y="591" font-size="12.92" fill="#f2f7fa" opacity=".75">SHD</text>
+<text x="850" y="591" font-size="12.92" fill="#f2f7fa" opacity=".75">such as the SHD</text>
 <text x="422" y="262" font-size="13" fill="#00d1e6" text-anchor="end">Shortcuts</text>
 <text x="660" y="166" font-size="12" fill="#00d1e6" text-anchor="middle">Shortcuts</text>
 <text x="600" y="285" font-size="13" fill="#ffab4a" text-anchor="middle">HDMI</text>

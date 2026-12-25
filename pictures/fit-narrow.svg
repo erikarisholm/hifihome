@@ -43,10 +43,10 @@
 <text x="180" y="507.9" font-size="14" font-weight="600" fill="#f2f7fa">Dante</text>
 <rect x="16" y="570" width="200" height="62" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="116" y="599" font-size="16" font-weight="600" fill="#f2f7fa">Trinnov</text>
-<text x="116" y="616" font-size="12.16" fill="#f2f7fa" opacity=".75">Altitude CI</text>
+<text x="116" y="616" font-size="12.16" fill="#f2f7fa" opacity=".75">such as the Altitude CI</text>
 <rect x="246" y="570" width="100" height="62" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="296" y="599" font-size="15" font-weight="600" fill="#f2f7fa">miniDSP</text>
-<text x="296" y="615" font-size="11.4" fill="#f2f7fa" opacity=".75">SHD</text>
+<text x="296" y="615" font-size="11.4" fill="#f2f7fa" opacity=".75">such as the SHD</text>
 <text x="246" y="200" font-size="11" fill="#00d1e6" text-anchor="start">Shortcuts</text>
 <text x="68" y="430" font-size="11" fill="#ffab4a" text-anchor="start">HDMI</text>
 <path d="M60 662h34" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/><text x="104" y="667" font-size="13" fill="#00d1e6" text-anchor="start">Control</text>
