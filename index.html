@@ -3,26 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1016">
 <title>HifiHome</title>
-<style>
-:root { color-scheme: light dark; }
-body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .75rem; }
-h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
-.quiet { opacity: .7; font-size: .9rem; }
-a { overflow-wrap: anywhere; }
-</style>
+<meta name="description" content="A remote for iPhone and iPad, for the Trinnov Altitude CI, miniDSP SHD and Roon.">
+<meta property="og:title" content="HifiHome">
+<meta property="og:description" content="A remote for iPhone and iPad, for the Trinnov Altitude CI, miniDSP SHD and Roon.">
+<meta property="og:image" content="https://hifihome.arisholm.com/pictures/icon.png">
+<link rel="icon" href="pictures/icon.png">
+<link rel="apple-touch-icon" href="pictures/icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top"><nav>
+<a class="home" href="index.html"><img src="pictures/icon.png" width="32" height="32" alt="">HifiHome</a>
+<a href="manual.html">Manual</a>
+<a href="privacy.html">Privacy</a>
+</nav></header>
+<main>
+<section class="hero">
+<div>
+<img class="icon" src="pictures/icon.png" width="360" height="360" alt="">
 <h1>HifiHome</h1>
-<p>A remote control for iPhone and iPad, for the Trinnov Altitude CI and miniDSP SHD, and for Roon if you use it: volume, sources, presets
-and music on one screen.</p>
-<p>No equipment at hand? Choose “Try a demo without equipment” in the app.</p>
+<p class="lead">One remote for the whole hi-fi. Volume, sources, presets and music from your iPhone or iPad.</p>
+<div class="buttons"><a class="button" href="manual.html">Read the manual</a><a class="button second" href="#together">See how it fits together</a></div>
+<p class="quiet">For the Trinnov Altitude CI and miniDSP SHD, and for Roon if you use it. HifiHome is being tested and is not in the App Store yet.</p>
+</div>
+<div class="phones"><img class="phone" src="pictures/manual-trinnov.jpg" width="736" height="1600" alt="The remote for a Trinnov"><img class="phone" src="pictures/manual-songs.jpg" width="736" height="1600" alt="The songs of an album in Roon"></div>
+</section>
+
+<section class="row">
+<div>
+<h2>Every device has its own tab</h2>
+<p>Up to six devices stay connected at the same time, so changing between the cinema and the living room takes one tap. If somebody turns
+the volume in another way, HifiHome follows.</p>
+<ul>
+<li>Volume, mute and dim</li>
+<li>Sources and presets by name</li>
+<li>Listening format, optimizer and power on a Trinnov</li>
+</ul>
+</div>
+<img class="phone" src="pictures/manual-shd.jpg" width="736" height="1600" alt="The remote for a miniDSP SHD">
+</section>
+
+<section class="row">
+<div>
+<h2>Your music from Roon</h2>
+<p>Choose the source that plays Roon, and the music is there on the same screen: playlists, albums, TIDAL and search. Play something now, put it next, or add
+it to the queue.</p>
+</div>
+<img class="phone" src="pictures/manual-albums.jpg" width="736" height="1600" alt="Albums in Roon">
+</section>
+
+<section class="band">
+<h2>More room on an iPad</h2>
+<p>On its side, an iPad shows the remote and the music next to each other.</p>
+<img class="tablet" src="pictures/manual-ipad.jpg" width="1600" height="1103" alt="The remote and the albums side by side on an iPad">
+</section>
+
+<section class="band" id="together">
+<h2>How it fits together</h2>
+<p>HifiHome speaks directly to the Trinnov, the SHD and Roon on your own network. With a Mac it reaches further. This is an example with
+everything in place; you need only the parts you have.</p>
+<div class="fit"><picture><source media="(max-width: 46rem)" srcset="pictures/fit-narrow.svg" width="360" height="680"><img src="pictures/fit-wide.svg" width="1000" height="670" alt="HifiHome controls Trinnov, miniDSP and Roon directly, and Apple TV, Apple Music, Apple Home and SoundSource through MacService on a Mac. The sound goes from Roon and Apple Music through SoundSource and Dante to the Trinnov, from Apple TV over HDMI, and from Roon over the network to the miniDSP."></picture></div>
+<div class="three">
+<div><h3>Directly</h3><p>Trinnov, miniDSP SHD and Roon need nothing but the app.</p></div>
+<div><h3>Through a Mac</h3><p>MacService lets HifiHome play Apple Music on the Mac, control an Apple TV, and run your shortcuts as buttons. A shortcut can close the blinds with
+Apple Home, or change the filter in Convolver and turn BACCH on in SoundSource.</p></div>
+<div><h3>The sound</h3><p>It never goes through HifiHome. Dante, HDMI or your network carries it, as before.</p></div>
+</div>
+<p class="quiet">MacService is still being tested and cannot be downloaded yet.</p>
+</section>
+
+<section class="band">
+<h2>No equipment at hand?</h2>
+<p>The app has a demo with a made-up Trinnov, miniDSP SHD and Roon. All the pictures here are from it.</p>
+</section>
+
+<section class="band">
 <h2>Help and contact</h2>
-<p>Questions, faults and wishes are welcome at <a href="mailto:erik@arisholm.com?subject=HifiHome">erik@arisholm.com</a>. Say which version you have; it stands at the
-top of Setup.</p>
-<h2>Privacy</h2>
+<p>The <a href="manual.html">user manual</a> shows how to get started and what each button does. Questions, faults and wishes are welcome at
+<a href="mailto:erik@arisholm.com?subject=HifiHome">erik@arisholm.com</a>. Say which version you have; it stands at the top of Setup.</p>
 <p>No account, no advertising and no tracking. <a href="privacy.html">Read the privacy policy</a></p>
-<p class="quiet">HifiHome is made by Erik Arisholm and is not connected with Trinnov Audio, miniDSP, Roon Labs or Apple.</p>
+</section>
+</main>
+<footer>
+<p class="quiet">HifiHome is made by Erik Arisholm and is not connected with the makers of the other products named here.
+Their names belong to them.</p>
+</footer>
 </body>
 </html>

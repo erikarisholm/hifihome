@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" font-family="-apple-system, system-ui, 'Segoe UI', Roboto, sans-serif" text-anchor="middle">
+<title>How HifiHome, a Mac, Roon, Apple TV, Trinnov and miniDSP fit together</title>
+<defs>
+<marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10z" fill="#00d1e6"/></marker>
+<marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10z" fill="#ffab4a"/></marker>
+</defs>
+<path d="M380 55H20V470H66" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M620 45H980V575H936" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M620 65H890V266" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M500 92V146" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M380 172H50V378H66" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M160 172V266" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M430 202V326" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M620 175H706" fill="none" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#c)"/>
+<path d="M250 295H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M250 378H326" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M250 465H326" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M560 420H606" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M740 420H810V356" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M160 502V575H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<rect x="380" y="18" width="240" height="74" rx="14" fill="#00d1e6" stroke="#00d1e6"/>
+<text x="500" y="53" font-size="21" font-weight="600" fill="#06242a">HifiHome</text>
+<text x="500" y="75" font-size="15.96" fill="#06242a" opacity=".75">on iPhone and iPad</text>
+<rect x="380" y="150" width="240" height="52" rx="14" fill="#0d3138" stroke="#00d1e6"/>
+<text x="500" y="174" font-size="17" font-weight="600" fill="#f2f7fa">MacService</text>
+<text x="500" y="192" font-size="12.92" fill="#f2f7fa" opacity=".75">on your Mac</text>
+<rect x="710" y="150" width="130" height="52" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="775" y="174" font-size="15" font-weight="600" fill="#f2f7fa">Apple Home</text>
+<text x="775" y="190" font-size="11.4" fill="#f2f7fa" opacity=".75">lights, blinds…</text>
+<rect x="70" y="270" width="180" height="50" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="160" y="300.95" font-size="17" font-weight="600" fill="#f2f7fa">Apple TV</text>
+<rect x="70" y="353" width="180" height="50" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="160" y="376" font-size="17" font-weight="600" fill="#f2f7fa">Apple Music</text>
+<text x="160" y="394" font-size="12.92" fill="#f2f7fa" opacity=".75">on the Mac</text>
+<rect x="70" y="430" width="180" height="72" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="160" y="471.95" font-size="17" font-weight="600" fill="#f2f7fa">Roon</text>
+<rect x="330" y="330" width="230" height="150" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="445" y="356" font-size="17" font-weight="600" fill="#f2f7fa">SoundSource</text>
+<text x="445" y="374" font-size="12.92" fill="#f2f7fa" opacity=".75">sound effects on the Mac</text>
+<rect x="350" y="392" width="190" height="34" rx="11.3333" fill="#26333f" stroke="#465663"/>
+<text x="445" y="414.25" font-size="15" font-weight="600" fill="#f2f7fa">Convolver</text>
+<rect x="350" y="434" width="190" height="34" rx="11.3333" fill="#26333f" stroke="#465663"/>
+<text x="445" y="456.25" font-size="15" font-weight="600" fill="#f2f7fa">BACCH</text>
+<rect x="610" y="393" width="130" height="54" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="675" y="418" font-size="17" font-weight="600" fill="#f2f7fa">Dante</text>
+<text x="675" y="436" font-size="12.92" fill="#f2f7fa" opacity=".75">over the network</text>
+<rect x="770" y="270" width="160" height="82" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="850" y="309" font-size="17" font-weight="600" fill="#f2f7fa">Trinnov</text>
+<text x="850" y="327" font-size="12.92" fill="#f2f7fa" opacity=".75">Altitude CI</text>
+<rect x="770" y="540" width="160" height="70" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="850" y="573" font-size="17" font-weight="600" fill="#f2f7fa">miniDSP</text>
+<text x="850" y="591" font-size="12.92" fill="#f2f7fa" opacity=".75">SHD</text>
+<text x="422" y="262" font-size="13" fill="#00d1e6" text-anchor="end">Shortcuts</text>
+<text x="660" y="166" font-size="12" fill="#00d1e6" text-anchor="middle">Shortcuts</text>
+<text x="600" y="285" font-size="13" fill="#ffab4a" text-anchor="middle">HDMI</text>
+<text x="400" y="565" font-size="13" fill="#ffab4a" text-anchor="middle">over the network</text>
+<path d="M70 645h34" stroke="#00d1e6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/><text x="114" y="650" font-size="14" fill="#00d1e6" text-anchor="start">Control</text>
+<path d="M190 645h34" stroke="#ffab4a" stroke-width="3.5"/><text x="234" y="650" font-size="14" fill="#ffab4a" text-anchor="start">Sound</text>
+</svg>
