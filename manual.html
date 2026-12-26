@@ -21,8 +21,9 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p class="quiet">For HifiHome 1.47. The pictures are from the demo in the app; its devices and music are made up.</p>
-<p>HifiHome is a remote for Trinnov processors and miniDSP devices, and for Roon if you use it. It runs on iPhone and iPad with
+<p class="quiet">For HifiHome 1.50. The devices and the music in the pictures are made up, as in the demo in the app.</p>
+<p>HifiHome is a remote for Trinnov processors and miniDSP devices, and for Roon if you use it. With a Mac it
+also plays Apple Music and controls an Apple TV. It runs on iPhone and iPad with
 iOS or iPadOS 26 or newer.</p>
 <ul class="contents">
 <li><a href="#models">Which models?</a></li>
@@ -30,6 +31,11 @@ iOS or iPadOS 26 or newer.</p>
 <li><a href="#remote">The remote</a></li>
 <li><a href="#roon">Music from Roon</a></li>
 <li><a href="#ipad">On an iPad</a></li>
+<li><a href="#mac">With a Mac</a></li>
+<li><a href="#music">Apple Music on the Mac</a></li>
+<li><a href="#appletv">Apple TV</a></li>
+<li><a href="#sound">The sound on the Mac</a></li>
+<li><a href="#shortcuts">Shortcuts as buttons</a></li>
 <li><a href="#setup">Setup</a></li>
 <li><a href="#problems">If something does not work</a></li>
 </ul>
@@ -101,6 +107,86 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 <p>Hold the iPad on its side to have the music beside the remote.</p>
 <div class="pictures"><figure class="wide"><img src="pictures/manual-ipad.jpg" width="1600" height="1103" alt="The remote and the albums side by side"><figcaption>The remote and the albums side by side</figcaption></figure></div>
 
+<h2 id="mac">With a Mac</h2>
+<p>Everything above needs only the app. MacService is a small program for a Mac that is always on. With it HifiHome can also play Apple Music, control an Apple TV,
+send the sound through plug-ins and run your shortcuts. You can use one of these and leave the others.</p>
+<p class="quiet">MacService is still being tested and cannot be downloaded yet.</p>
+<ol>
+<li>Turn on MacService on the Mac.</li>
+<li>In HifiHome, tap the gear, then <b>Add device</b>, and choose the Mac under <b>Found on your network</b>.</li>
+<li>Both screens show a number. If it is the same, choose <b>Accept Connection</b> on the Mac. Nobody there? Scan or type the code from
+<b>Connect a Device…</b> in MacService instead.</li>
+</ol>
+<p>The tab with the lightning is for the Mac. <b>Mac status</b> there shows how hard the Mac works.</p>
+<p>Under <b>Shared setup</b> you can share your setup, so that you do it only once. The other iPhones and iPads get it when they connect to the Mac.</p>
+
+<h2 id="music">Apple Music on the Mac</h2>
+<p>The music plays in the Music app on the Mac, and HifiHome is the remote for it.</p>
+<ol>
+<li>In Setup, under <b>Apple Music on the Mac</b>, choose the input that plays the sound from the Mac. It can be more than one.</li>
+<li>Select that input on the remote. The Apple Music buttons show at the bottom.</li>
+<li>The first time, macOS asks on the Mac whether Music may be controlled. Say yes there.</li>
+</ol>
+<p>The button with the note opens the music: recently added, playlists, albums, artists, songs and search. Tap ▶ beside a song to play from there. The three dots
+have <b>Play only this song</b> and <b>Add to queue</b>.</p>
+<p>A song you find in Apple Music's own catalog is added to your library first, and can take a little while to reach the Mac. <b>Sync Library</b> must be on for
+Music, both on the Mac and on the iPhone or iPad.</p>
+<p>Do Roon and Apple Music use the same input? Then you change between them just above the buttons. If one plays when you start the other, HifiHome asks
+whether to pause it, since you would hear both at once.</p>
+
+<h2 id="appletv">Apple TV</h2>
+<ol>
+<li>Turn on the TV and the Apple TV.</li>
+<li>In HifiHome, tap the gear, then <b>Add device</b>. The Mac finds the Apple TV.</li>
+<li>Tap <b>Show the code on the TV</b> and type the code. Then the TV shows one more. This is done once, on one device.</li>
+<li>In Setup, choose which input the Apple TV is connected to.</li>
+</ol>
+<p>The Apple TV gets a tab of its own, with on and off, <b>Enter</b>, play, pause, next and previous. The buttons also show on the remote while its input is
+selected. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
+<p>Apple Music looks the same here, but the Apple TV plays it itself. The line <b>Plays on</b> always says which one it is. <b>Up next</b> shows
+the songs that come, and a tap plays one. Songs of your own that are not in Apple Music are left out.</p>
+
+<h2 id="sound">The sound on the Mac</h2>
+<p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
+u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome.</p>
+<h3>Set it up, once</h3>
+<ol>
+<li>In MacService on the Mac, switch on <b>Send programs' sound through plug-ins, chosen in HifiHome</b>.</li>
+<li>In HifiHome, tap the lightning, then <b>Set Up</b> at <b>Sound</b>.</li>
+<li>Choose the <b>Output</b>, such as Dante Virtual Soundcard. AirPlay cannot be used yet.</li>
+<li>Switch on the programs under <b>Programs</b>, such as Roon and Music. Is one missing? Play something in it, and it shows up.</li>
+<li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last.</li>
+</ol>
+<p>macOS asks once whether MacService may record sound. It must, to reach what the programs play, but nothing is kept or leaves the Mac except to your output.</p>
+<p>A preset is made and saved in the plug-in itself, in a program on the Mac. <b>6 dB lower</b> leaves room for a plug-in that lifts the level.</p>
+<h3>Change the sound</h3>
+<p>Tap the name of a sound. You can have one for each pair of speakers, or one with a filter and one without, to hear the difference. <b>Off</b>
+gives the programs their usual sound back, and they play where macOS or the program itself sends them.</p>
+<p>We have tried this with Roon and Apple Music through Dante, and not yet with other outputs, such as USB.</p>
+<h3>The needles</h3>
+<div class="pictures"><figure class="wide"><img src="pictures/manual-needles.jpg" width="1166" height="745" alt="The needles, and what the sound goes through"><figcaption>The needles, and what the sound goes through</figcaption></figure></div>
+<p>While a sound is on, two needles above the music buttons show the level of what leaves the Mac. They are for left and right. The scale is in dB below the
+loudest the output can play. The lamp turns red when the sound is louder than that; then use <b>6 dB lower</b>, or turn the plug-in down. The line below
+says what plays and what it goes through.</p>
+<p>They show on the inputs you chose under <b>Apple Music on the Mac</b>, for Roon too.</p>
+<h3>Your own filters</h3>
+<p>A filter for Convolver, made in LinFIR or another program, can be brought in from HifiHome:</p>
+<ol>
+<li>Tap the lightning, then <b>Import filter</b>. The page shows a folder on the Mac. Save the filter there, as a WAV file.</li>
+<li>Choose the file, give it a name and tap <b>Import</b>. HifiHome makes it for the sample rates you need.</li>
+<li>Open a sound under <b>Set Up</b>. The filter is now among Convolver's presets, as <b>HifiHome</b> and the name you gave it.</li>
+</ol>
+<p>Tap a filter in the list to see what it does to the level and the timing.</p>
+
+<h2 id="shortcuts">Shortcuts as buttons</h2>
+<p>Whatever Apple's Shortcuts app on the Mac can do can be a button in HifiHome, such as closing the blinds with Apple Home.</p>
+<ol>
+<li>On the Mac, make a folder named <b>HifiHome</b> in Shortcuts, and put the shortcuts there. HifiHome can run no others.</li>
+<li>In HifiHome, open Setup, <b>Advanced</b>, and switch on those you want under <b>Automations</b>.</li>
+</ol>
+<p>The names decide what the buttons look like. <b>Blinds: ON</b> and <b>Blinds: OFF</b> become one button that is on or off. <b>Light: Film</b> and <b>Light: Music</b>
+become one choice between the two. HifiHome shows what was chosen last here; it does not see changes made in another way.</p>
+
 <h2 id="setup">Setup</h2>
 <div class="pictures beside"><figure><img src="pictures/manual-setup.jpg" width="736" height="1600" alt="Setup, here in the demo"><figcaption>Setup, here in the demo</figcaption></figure></div>
 <p>Tap the gear. The number under it is the version you have. Here you can:</p>
@@ -126,6 +212,11 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 HifiHome found the Trinnov itself.</p>
 <h3>The Roon buttons are gone</h3>
 <p>They show only while a source that plays Roon is selected. Check also that HifiHome is enabled in Roon, under Settings › Extensions.</p>
+<h3>Apple Music shows nothing, or a song does not start</h3>
+<p>Is <b>Sync Library</b> on for Music, on the Mac and on the iPhone or iPad? Has the Mac asked whether Music may be controlled? You find the answer in the
+Mac's System Settings, under Privacy &amp; Security, Automation.</p>
+<h3>No sound from the Mac through the plug-ins</h3>
+<p>Tap the lightning. The line under <b>Sound</b> says what is wrong, or what it waits for. <b>Mac status</b> shows more. Tap <b>Off</b> to hear the programs without the plug-ins.</p>
 <h3>Something else</h3>
 <p>Write to <a href="mailto:erik@arisholm.com?subject=HifiHome">erik@arisholm.com</a> and say which version you have. In Setup, a device's <b>Connection log</b> can be shared.
 It can show names and addresses on your network, so look at it first.</p>
