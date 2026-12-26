@@ -21,7 +21,7 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p class="quiet">For HifiHome 1.51. The devices and the music in the pictures are made up, as in the demo in the app.</p>
+<p class="quiet">For HifiHome 1.52. The devices and the music in the pictures are made up, as in the demo in the app.</p>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. Apple TV and Apple Music
 need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhone and iPad with iOS or iPadOS 26 or newer, and on a Mac with Apple silicon.</p>
 <ul class="contents">
@@ -113,6 +113,13 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 <p>Everything above needs only the app. MacService is a small program for a Mac that is always on. With it HifiHome can also play Apple Music, control an Apple TV,
 send the sound through plug-ins and run your shortcuts. You can use one of these and leave the others.</p>
 <p class="quiet">MacService is still being tested and cannot be downloaded yet.</p>
+<h3>What you need on the Mac</h3>
+<ul>
+<li><b>Convolver</b>, for <a href="#sound">HifiHome FIR filters</a>. It is a free plug-in made by others and needs macOS 15 or newer. Get it from
+<a href="https://github.com/jrp2014/convolver/releases/latest">Convolver's own page</a>: the file ending in <b>macos-arm64.pkg</b> for a Mac with Apple silicon. Everything else works without it.</li>
+<li>Any other plug-ins you want to use, such as u&#8209;BACCH. None of them is part of HifiHome.</li>
+</ul>
+<h3>Connect to it</h3>
 <ol>
 <li>Turn on MacService on the Mac.</li>
 <li>In HifiHome, tap the gear, then <b>Add device</b>, and choose the Mac under <b>Found on your network</b>.</li>
@@ -181,10 +188,11 @@ rooms play the Mac's sound at once, both get the one chosen last.</p>
 loudest the output can play. The lamp turns red when the sound is louder than that; then use <b>6 dB lower</b>, or turn the plug-in down. The line below
 says what plays and what it goes through.</p>
 <p>They show on the inputs you chose under <b>Apple Music on the Mac</b>, for Roon too.</p>
-<h3>Your own filters</h3>
-<p>A filter for Convolver, made in LinFIR or another program, can be brought in from HifiHome:</p>
+<h3>HifiHome FIR filters</h3>
+<p>A filter made in LinFIR or another program can be brought in from HifiHome. It plays in Convolver, which must be <a href="#mac">installed on the Mac</a>. HifiHome says under
+<b>Requirements</b>, at the bottom of <b>Set Up</b>, whether it is there.</p>
 <ol>
-<li>Tap the lightning, then <b>Import filter</b>. The page shows a folder on the Mac. Save the filter there, as a WAV file.</li>
+<li>Tap the lightning, then <b>Import filter</b> under <b>HifiHome FIR filters</b>. The page shows a folder on the Mac. Save the filter there, as a WAV file.</li>
 <li>Choose the file, give it a name and tap <b>Import</b>. HifiHome makes it for the sample rates you need.</li>
 <li>Open a sound under <b>Set Up</b>. The filter is now among Convolver's presets, as <b>HifiHome</b> and the name you gave it.</li>
 </ol>
