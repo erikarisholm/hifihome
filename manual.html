@@ -21,7 +21,7 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p class="quiet">For HifiHome 1.52. The devices and the music in the pictures are made up, as in the demo in the app.</p>
+<p class="quiet">For HifiHome 1.53. The devices and the music in the pictures are made up, as in the demo in the app.</p>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. Apple TV and Apple Music
 need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhone and iPad with iOS or iPadOS 26 or newer, and on a Mac with Apple silicon.</p>
 <ul class="contents">
@@ -43,6 +43,8 @@ need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhon
 <p>HifiHome is made for Trinnov processors and miniDSP devices. We have tested it with the Trinnov Altitude CI and the miniDSP SHD.</p>
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its
 own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
+<p>Some Trinnovs may want their commands written another way. HifiHome tries both, and hides the listening formats on a model that has none. A Trinnov that cannot be
+turned off over the network says so under its name. This is made after Trinnov's own description, and not tried on such a model yet.</p>
 <p>An Apple TV is controlled through a Mac. We have tried it with one model, on tvOS 27.</p>
 <p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
 
@@ -204,7 +206,8 @@ says what plays and what it goes through.</p>
 <li>On the Mac, make a folder named <b>HifiHome</b> in Shortcuts, and put the shortcuts there. HifiHome can run no others.</li>
 <li>In HifiHome, open Setup, <b>Advanced</b>, and switch on those you want under <b>Automations</b>.</li>
 </ol>
-<p>The names decide what the buttons look like. <b>Blinds: ON</b> and <b>Blinds: OFF</b> become one button that is on or off. <b>Light: Film</b> and <b>Light: Music</b>
+<p>The names decide what the buttons look like. <b>Blinds: ON</b> and <b>Blinds: OFF</b> become one button that is on or off. The last word must be ON and OFF, or
+<b>PÅ</b> and <b>AV</b>, in capitals or not; no other language is understood there. Everything else in a name can be in any language. <b>Light: Film</b> and <b>Light: Music</b>
 become one choice between the two. HifiHome shows what was chosen last here; it does not see changes made in another way.</p>
 
 <h2 id="setup">Setup</h2>
@@ -217,7 +220,8 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 <li>choose which sources play from which Roon zone</li>
 <li>choose which inputs play Apple Music from the Mac, and which one the Apple TV is on</li>
 <li>share the setup, and let in another person's iPhone or iPad, when you have a Mac connected</li>
-<li>with two Trinnovs that share one Dante sound card: <b>Warn when both use Dante</b></li>
+<li>with two Trinnovs that share one Dante sound card: <b>Warn when both use Dante</b>. HifiHome knows the input by its name, so <b>Dante</b> must be part of its name on
+both Trinnovs. The name is changed in the Trinnov's own settings. With three Trinnovs or more, only one of the others is checked</li>
 <li>turn <b>Demo mode</b> on and off. Your own setup is kept</li>
 <li>open this manual, read about privacy, and write to us</li>
 </ul>
