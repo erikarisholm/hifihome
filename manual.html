@@ -22,9 +22,8 @@
 <main>
 <h1>HifiHome user manual</h1>
 <p class="quiet">For HifiHome 1.50. The devices and the music in the pictures are made up, as in the demo in the app.</p>
-<p>HifiHome is a remote for Trinnov processors and miniDSP devices, and for Roon if you use it. With a Mac it
-also plays Apple Music and controls an Apple TV. It runs on iPhone and iPad with
-iOS or iPadOS 26 or newer.</p>
+<p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. Apple TV and Apple Music
+need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhone and iPad with iOS or iPadOS 26 or newer, and on a Mac with Apple silicon.</p>
 <ul class="contents">
 <li><a href="#models">Which models?</a></li>
 <li><a href="#start">Get started</a></li>
@@ -43,7 +42,8 @@ iOS or iPadOS 26 or newer.</p>
 <h2 id="models">Which models?</h2>
 <p>HifiHome is made for Trinnov processors and miniDSP devices. We have tested it with the Trinnov Altitude CI and the miniDSP SHD.</p>
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its
-own needs miniDSP's WI-DG.</p>
+own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
+<p>An Apple TV is controlled through a Mac. We have tried it with one model, on tvOS 27.</p>
 <p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
 
 <h2 id="start">Get started</h2>
@@ -69,7 +69,8 @@ the volume in another way, the number here follows.</p>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
 <p>Tap <b>SOURCE</b> to choose an input. On a Trinnov, <b>PRESET</b> opens a list in the same way. On a miniDSP the four presets are
-buttons, and the lit one is in use.</p>
+buttons, and the lit one is in use. With a WI-DG there is also <b>DIRAC</b>, which switches Dirac Live on and off. The SHD's own network port does not offer that; keep one
+preset with Dirac and one without instead.</p>
 <h3>Only on a Trinnov</h3>
 <ul>
 <li><b>OPTIMIZER</b> switches Trinnov's correction on and off, so you can hear the difference.</li>
@@ -102,9 +103,10 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 <li><b>Add to queue</b> puts it last.</li>
 </ul>
 <p>If nothing plays, the songs you add wait until you press ▶.</p>
+<p>If two inputs use the same Roon zone, they play the same music. The line <b>Same Roon zone as</b> then says which.</p>
 
 <h2 id="ipad">On an iPad</h2>
-<p>Hold the iPad on its side to have the music beside the remote.</p>
+<p>Hold the iPad on its side to have the music from Roon or Apple Music beside the remote.</p>
 <div class="pictures"><figure class="wide"><img src="pictures/manual-ipad.jpg" width="1600" height="1103" alt="The remote and the albums side by side"><figcaption>The remote and the albums side by side</figcaption></figure></div>
 
 <h2 id="mac">With a Mac</h2>
@@ -118,7 +120,10 @@ send the sound through plug-ins and run your shortcuts. You can use one of these
 <b>Connect a Device…</b> in MacService instead.</li>
 </ol>
 <p>The tab with the lightning is for the Mac. <b>Mac status</b> there shows how hard the Mac works.</p>
-<p>Under <b>Shared setup</b> you can share your setup, so that you do it only once. The other iPhones and iPads get it when they connect to the Mac.</p>
+<h3>One setup for everybody at home</h3>
+<p>In Setup, under <b>Shared setup</b>, you can share your setup, so that you do it only once. The other iPhones and iPads get it when they connect to the Mac, and a change on one
+reaches them all. HifiHome also works while the Mac is off, except for what the Mac does.</p>
+<p>To let in somebody else, tap <b>Add another person's iPhone or iPad</b> there and let them scan the code. It is for one device and lasts ten minutes.</p>
 
 <h2 id="music">Apple Music on the Mac</h2>
 <p>The music plays in the Music app on the Mac, and HifiHome is the remote for it.</p>
@@ -127,7 +132,8 @@ send the sound through plug-ins and run your shortcuts. You can use one of these
 <li>Select that input on the remote. The Apple Music buttons show at the bottom.</li>
 <li>The first time, macOS asks on the Mac whether Music may be controlled. Say yes there.</li>
 </ol>
-<p>The button with the note opens the music: recently added, playlists, albums, artists, songs and search. Tap ▶ beside a song to play from there. The three dots
+<p>The button with the note opens the music: recently added, playlists, albums, artists, songs and search. <b>Apple Music</b> at the top is the catalog and your library in
+iCloud; <b>On the Mac</b> is what the Mac itself has. <b>Play</b> and <b>Shuffle</b> take a whole album or playlist. Tap ▶ beside a song to play from there. The three dots
 have <b>Play only this song</b> and <b>Add to queue</b>.</p>
 <p>A song you find in Apple Music's own catalog is added to your library first, and can take a little while to reach the Mac. <b>Sync Library</b> must be on for
 Music, both on the Mac and on the iPhone or iPad.</p>
@@ -142,7 +148,7 @@ whether to pause it, since you would hear both at once.</p>
 <li>In Setup, choose which input the Apple TV is connected to.</li>
 </ol>
 <p>The Apple TV gets a tab of its own, with on and off, <b>Enter</b>, play, pause, next and previous. The buttons also show on the remote while its input is
-selected. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
+selected. The volume is on the tab of the Trinnov or miniDSP. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
 <p>Apple Music looks the same here, but the Apple TV plays it itself. The line <b>Plays on</b> always says which one it is. <b>Up next</b> shows
 the songs that come, and a tap plays one. Songs of your own that are not in Apple Music are left out.</p>
 
@@ -195,7 +201,11 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 <li>give the four presets on a miniDSP your own names</li>
 <li>change the order of the tabs</li>
 <li>choose which sources play from which Roon zone</li>
+<li>choose which inputs play Apple Music from the Mac, and which one the Apple TV is on</li>
+<li>share the setup, and let in another person's iPhone or iPad, when you have a Mac connected</li>
+<li>with two Trinnovs that share one Dante sound card: <b>Warn when both use Dante</b></li>
 <li>turn <b>Demo mode</b> on and off. Your own setup is kept</li>
+<li>open this manual, read about privacy, and write to us</li>
 </ul>
 
 <h2 id="problems">If something does not work</h2>
@@ -212,6 +222,8 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 HifiHome found the Trinnov itself.</p>
 <h3>The Roon buttons are gone</h3>
 <p>They show only while a source that plays Roon is selected. Check also that HifiHome is enabled in Roon, under Settings › Extensions.</p>
+<h3>The Apple TV or the Mac's buttons do not answer</h3>
+<p>Is the Mac on, and MacService turned on there? Tap the lightning: the line at the top says whether HifiHome is connected to it.</p>
 <h3>Apple Music shows nothing, or a song does not start</h3>
 <p>Is <b>Sync Library</b> on for Music, on the Mac and on the iPhone or iPad? Has the Mac asked whether Music may be controlled? You find the answer in the
 Mac's System Settings, under Privacy &amp; Security, Automation.</p>
