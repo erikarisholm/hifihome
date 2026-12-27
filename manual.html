@@ -21,7 +21,8 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p class="quiet">For HifiHome 1.54. The devices and the music in the pictures are made up, as in the demo in the app.</p>
+<p class="quiet">For HifiHome 1.60. The devices and the music in the pictures are made up, as in the demo in the app.</p>
+<p class="quiet">Do you have an older version? The number under the gear says which. What came after 1.46 is marked like this: <span class="since">from 1.57</span></p>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. Apple TV and Apple Music
 need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhone and iPad with iOS or iPadOS 26 or newer, and on a Mac with Apple silicon.</p>
 <ul class="contents">
@@ -44,7 +45,7 @@ need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhon
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its
 own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
 <p>Some Trinnovs may want their commands written another way. HifiHome tries both, and hides the listening formats on a model that has none. A Trinnov that cannot be
-turned off over the network says so under its name. This is made after Trinnov's own description, and not tried on such a model yet.</p>
+turned off over the network says so under its name. This is made after Trinnov's own description, and not tried on such a model yet. <span class="since">from 1.53</span></p>
 <p>An Apple TV is controlled through a Mac. We have tried it with one model, on tvOS 27.</p>
 <p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
 
@@ -65,8 +66,10 @@ top when you are done.</p>
 <h2 id="remote">The remote</h2>
 <div class="pictures"><figure><img src="pictures/manual-trinnov.jpg" width="736" height="1600" alt="A Trinnov"><figcaption>A Trinnov</figcaption></figure><figure><img src="pictures/manual-shd.jpg" width="736" height="1600" alt="A miniDSP, here an SHD"><figcaption>A miniDSP, here an SHD</figcaption></figure></div>
 <h3>Volume</h3>
-<p>Tap <b>−</b> or <b>+</b>, or turn the knob by dragging along its edge. A touch elsewhere on the screen never changes the volume. If somebody turns
+<p>Tap <b>−</b> or <b>+</b>, or drag the round handle, or anywhere else along the edge of the knob. Before 1.57 there is no handle, but the edge works the same way. A touch elsewhere on the screen never changes the volume. If somebody turns
 the volume in another way, the number here follows.</p>
+<p>With a mouse or a trackpad, the edge lights up when the pointer is over the knob. Then you can also scroll, or press the up and down arrow keys, for one step at a
+time. One scroll never goes more than three steps up, and a click on the scale does nothing. <span class="since">from 1.57</span></p>
 <h3>Mute and Dim</h3>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
@@ -100,7 +103,7 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 <p>Tap <b>Play album</b> or <b>Play playlist</b> to play all of it, or tap a song and choose:</p>
 <ul>
 <li><b>Play now</b> plays it at once.</li>
-<li><b>Play from here</b> plays it and the songs after it. Roon does not offer this everywhere.</li>
+<li><b>Play from here</b> plays it and the songs after it. Roon offers this for playlists, but not everywhere.</li>
 <li><b>Play next</b> puts it after the song that plays.</li>
 <li><b>Add to queue</b> puts it last.</li>
 </ul>
@@ -110,6 +113,8 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 <h2 id="ipad">On an iPad</h2>
 <p>Hold the iPad on its side to have the music from Roon or Apple Music beside the remote.</p>
 <div class="pictures"><figure class="wide"><img src="pictures/manual-ipad.jpg" width="1600" height="1103" alt="The remote and the albums side by side"><figcaption>The remote and the albums side by side</figcaption></figure></div>
+<p>Here each song has a ▶. With Roon, in a playlist, it plays that song and the ones after it. <span class="since">from 1.59</span> In an album it plays that song. The three dots have the
+other choices.</p>
 
 <h2 id="mac">With a Mac</h2>
 <p>Everything above needs only the app. MacService is a small program for a Mac that is always on. With it HifiHome can also play Apple Music, control an Apple TV,
@@ -162,6 +167,7 @@ selected. The volume is on the tab of the Trinnov or miniDSP. In some apps next 
 the songs that come, and a tap plays one. Songs of your own that are not in Apple Music are left out.</p>
 
 <h2 id="sound">The sound on the Mac</h2>
+<p class="quiet">Needs HifiHome 1.50 and MacService 0.6, or newer.</p>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome.</p>
 <h3>Set it up, once</h3>
@@ -173,21 +179,30 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last.</li>
 </ol>
 <p>macOS asks once whether MacService may record sound. It must, to reach what the programs play, but nothing is kept or leaves the Mac except to your output.</p>
-<p>A preset is made and saved in the plug-in itself, in a program on the Mac. <b>6 dB lower</b> leaves room for a plug-in that lifts the level.</p>
+<p>A preset is made here with <b>Adjust</b>, below, or in the plug-in itself, in a program on the Mac. <b>6 dB lower</b> leaves room for a plug-in that lifts the level.</p>
 <h3>Change the sound</h3>
+<div class="pictures"><figure class="wide"><img src="pictures/manual-sound.jpg" width="1520" height="765" alt="The sounds, and the presets in the one that plays"><figcaption>The sounds, and the presets in the one that plays</figcaption></figure></div>
 <p>Tap the name of a sound. You can have one for each pair of speakers, or one with a filter and one without, to hear the difference. <b>Off</b>
 gives the programs their usual sound back, and they play where macOS or the program itself sends them.</p>
-<h3>Adjust a plug-in while you listen</h3>
+<h3>Adjust a plug-in while you listen <span class="since">from 1.54</span></h3>
 <p>Sit where you listen. Tap the lightning, then <b>Adjust</b> at <b>Sound</b>. You see the settings of the plug-ins in the sound that plays, and you hear a change at once. It is kept
-in that sound. The plug-in's own preset is not changed, and <b>Back to the preset</b> takes you back to it, with a short silence.</p>
+in that sound. The plug-in's own preset is not changed until you save it, and <b>Back to the preset</b> takes you back to it, with a short silence.</p>
+<div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
+<p>A sound uses a certain preset in each plug-in, and several sounds can use the same one. So there are two ways to save: <span class="since">from 1.56</span></p>
+<ul>
+<li><b>Save to</b> and the preset's name: the preset changes, and every sound that uses it changes with it. HifiHome names those sounds first.</li>
+<li><b>Save as new preset</b>: you give it a name, and it is in no sound until you choose it in one, under <b>Set Up</b>. The sound that plays goes back to the preset it had.</li>
+</ul>
+<p>Saving takes a few seconds, with a short silence. What a preset was before is kept: <b>Put back an earlier</b> takes you there. A sound with changes of its own keeps them when the preset
+is saved from another sound: it is marked <b>changed</b>, and <b>Back to the preset</b> makes it follow again. Under the names of the sounds you see which presets are in use. Saving needs MacService 0.9 or newer.</p>
 <p>Only settings that a plug-in lets other programs change can be shown. For u&#8209;BACCH they are the angle, Headroom, Center Gain and BACCH on or off. To find its angle:</p>
 <ol>
 <li>Tap <b>L</b> or <b>R</b>. The music waits, and a noise plays on that side.</li>
 <li>Turn the angle until the noise is clearly outside the speaker, in line with your ear. One side is enough.</li>
 <li>Tap the letter again. The music comes back.</li>
 </ol>
-<p>The noise is made by HifiHome, since the one in u&#8209;BACCH can only be started in its own window. It needs MacService 0.8 or newer.</p>
-<h3>Let the sound follow the room</h3>
+<p>The noise is made by HifiHome, since the one in u&#8209;BACCH can only be started in its own window. Adjusting needs MacService 0.8 or newer.</p>
+<h3>Let the sound follow the room <span class="since">from 1.51</span></h3>
 <p>Tap the lightning, then <b>Set Up</b> at <b>Sound</b>. Under <b>The sound follows the room</b>, choose a sound for each input that plays the Mac's sound. When you choose
 that input in HifiHome, its sound is turned on. You can still tap another one, or <b>Off</b>: it stays until you choose the input again.</p>
 <p>If the input was chosen in another way, such as with the processor's own remote, the sound does not change by itself. The remote in HifiHome then offers the sound that belongs there. If two
@@ -222,7 +237,7 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 
 <h2 id="setup">Setup</h2>
 <div class="pictures beside"><figure><img src="pictures/manual-setup.jpg" width="736" height="1600" alt="Setup, here in the demo"><figcaption>Setup, here in the demo</figcaption></figure></div>
-<p>Tap the gear. The number under it is the version you have. Here you can:</p>
+<p>Tap the gear. The number under it is the version you have, and the top of Setup also tells the build. Here you can:</p>
 <ul>
 <li>change a device's name or address, or remove it. Tap <b>Save changes</b> afterwards</li>
 <li>give the four presets on a miniDSP your own names</li>

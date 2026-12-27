@@ -69,3 +69,5 @@ figcaption { font-size: .88rem; color: var(--quiet); margin-top: .6rem; }
   .fit { padding: 1rem .5rem; }
   .three { gap: .5rem; }
 }
+/* What needs a newer version than the first one outside testers got. */
+.since { white-space: nowrap; font-size: .75rem; font-weight: 500; padding: .1em .5em; border: 1px solid var(--line); border-radius: 1em; opacity: .75; }
