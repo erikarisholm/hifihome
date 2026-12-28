@@ -51,6 +51,10 @@
 <path d="M640 451V558H766" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M564 451H678" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M800 451H850V226" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<path d="M600 356H678" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
+<rect x="682" y="326" width="148" height="60" rx="14" fill="#18222d" stroke="#33424f"/>
+<text x="756.0" y="352" font-size="15" font-weight="600" fill="#f2f7fa">Headphones</text>
+<text x="756.0" y="371" font-size="11.4" fill="#f2f7fa" opacity=".75">own music, sound, volume</text>
 <rect x="710" y="250" width="120" height="50" rx="14" fill="#18222d" stroke="#33424f"/>
 <text x="770.0" y="273" font-size="15" font-weight="600" fill="#f2f7fa">Apple Home</text>
 <text x="770.0" y="289" font-size="11.4" fill="#f2f7fa" opacity=".75">lights, blinds…</text>

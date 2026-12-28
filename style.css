@@ -56,18 +56,30 @@ figcaption { font-size: .88rem; color: var(--quiet); margin-top: .6rem; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .three h3 { margin-top: .5rem; }
 
-.contents { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 1.5rem 0 0; }
-.contents a { display: block; padding: .4rem 1rem; border-radius: 99px; border: 1px solid var(--line); background: var(--card); text-decoration: none; }
+.center { text-align: center; max-width: 44rem; margin-left: auto; margin-right: auto; }
+.needs { white-space: nowrap; font-size: .75rem; font-weight: 500; padding: .1em .6em; border: 1px solid var(--line); border-radius: 1em; color: var(--quiet); }
+.sound { display: grid; grid-template-columns: 1fr 17rem; gap: 1rem 3rem; margin-top: 2rem; align-items: start; }
+.sound .tablet { margin: 0; }
+.sound .phone { grid-column: 2; grid-row: 1 / 3; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 1.25rem; padding: 1.25rem 1.5rem; }
+.card h3 { margin-top: 0; }
+ul, ol { padding-left: 1.4rem; }
+details { margin: 1.5rem 0; }
+summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+
+.contents { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 1.25rem; padding: 1.25rem 1.5rem; margin: 1.5rem 0 0; font-size: .97rem; }
+.contents h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.contents ul { list-style: none; padding: 0; margin: 0; }
 
 @media (max-width: 46rem) {
   main { padding-top: 1.75rem; }
-  .hero, .row, .three { grid-template-columns: 1fr; gap: 1.75rem; }
+  .hero, .row, .three, .two, .sound, .contents { grid-template-columns: 1fr; gap: 1.75rem; }
   .hero h1 { font-size: 2.4rem; }
   .row { margin: 3.5rem 0; }
   .row:nth-of-type(even) > :first-child { order: 0; }
   .beside { float: none; margin: 1.5rem 0; }
   .fit { padding: 1rem .5rem; }
   .three { gap: .5rem; }
+  .sound .phone { grid-column: 1; grid-row: auto; max-width: 17rem; margin: 0 auto; }
 }
-/* What needs a newer version than the first one outside testers got. */
-.since { white-space: nowrap; font-size: .75rem; font-weight: 500; padding: .1em .5em; border: 1px solid var(--line); border-radius: 1em; opacity: .75; }

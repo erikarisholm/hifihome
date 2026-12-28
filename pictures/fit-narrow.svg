@@ -45,7 +45,8 @@
 <rect x="76" y="396" width="210" height="28" rx="10" fill="#26333f" stroke="#465663"/>
 <text x="181.0" y="415" font-size="13" font-weight="600" fill="#f2f7fa">u-BACCH</text>
 <rect x="76" y="442" width="210" height="34" rx="10" fill="#26333f" stroke="#465663"/>
-<text x="181.0" y="464" font-size="13" font-weight="600" fill="#f2f7fa">The output you choose</text>
+<text x="181.0" y="457" font-size="13" font-weight="600" fill="#f2f7fa">The output you choose</text>
+<text x="181.0" y="470" font-size="10.6" fill="#f2f7fa" opacity=".75">and headphones with their own music</text>
 <path d="M181 378V393" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M181 424V439" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>
 <path d="M186 476V536" fill="none" stroke="#ffab4a" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#s)"/>

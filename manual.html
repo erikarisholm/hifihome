@@ -21,35 +21,35 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p class="quiet">For HifiHome 1.67. The devices and the music in the pictures are made up, as in the demo in the app.</p>
-<p class="quiet">Do you have an older version? The number under the gear says which. What came after 1.46 is marked like this: <span class="since">from 1.57</span></p>
-<p class="quiet">Before 1.67 some things stood elsewhere. The sound from the Mac with <b>Set Up</b> and <b>Adjust</b>, the filters and the Mac status were on the tab with the lightning, a device was added with
-<b>+</b> beside the tabs too, and the rest of Setup was one long page.</p>
-<p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. Apple TV and Apple Music
-need <a href="#mac">a Mac too</a>; the rest needs only the app. It runs on iPhone and iPad with iOS or iPadOS 26 or newer, and on a Mac with Apple silicon.</p>
-<ul class="contents">
-<li><a href="#models">Which models?</a></li>
+<p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
+newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
+<p class="quiet">For HifiHome 1.68. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<div class="contents">
+<div><h3>The app</h3>
+<ul>
 <li><a href="#start">Get started</a></li>
 <li><a href="#remote">The remote</a></li>
 <li><a href="#roon">Music from Roon</a></li>
 <li><a href="#ipad">On an iPad</a></li>
-<li><a href="#mac">With a Mac</a></li>
+</ul></div>
+<div><h3>With a Mac</h3>
+<ul>
+<li><a href="#mac">Connect to the Mac</a></li>
 <li><a href="#music">Apple Music on the Mac</a></li>
 <li><a href="#appletv">Apple TV</a></li>
 <li><a href="#sound">The sound on the Mac</a></li>
+<li><a href="#headphones">Headphones</a></li>
+<li><a href="#filters">Filters for your speakers</a></li>
 <li><a href="#shortcuts">Shortcuts as buttons</a></li>
+</ul></div>
+<div><h3>Look it up</h3>
+<ul>
 <li><a href="#setup">Setup</a></li>
 <li><a href="#problems">If something does not work</a></li>
-</ul>
-
-<h2 id="models">Which models?</h2>
-<p>HifiHome is made for Trinnov processors and miniDSP devices. We have tested it with the Trinnov Altitude CI and the miniDSP SHD.</p>
-<p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its
-own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
-<p>Some Trinnovs may want their commands written another way. HifiHome tries both, and hides the listening formats on a model that has none. A Trinnov that cannot be
-turned off over the network says so under its name. This is made after Trinnov's own description, and not tried on such a model yet. <span class="since">from 1.53</span></p>
-<p>An Apple TV is controlled through a Mac. We have tried it with one model, on tvOS 27.</p>
-<p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
+<li><a href="#models">Which models?</a></li>
+<li><a href="#new">What came when</a></li>
+</ul></div>
+</div>
 
 <h2 id="start">Get started</h2>
 <div class="pictures beside"><figure><img src="pictures/manual-welcome.jpg" width="736" height="1600" alt="The first time you open HifiHome"><figcaption>The first time you open HifiHome</figcaption></figure></div>
@@ -68,10 +68,9 @@ top when you are done.</p>
 <h2 id="remote">The remote</h2>
 <div class="pictures"><figure><img src="pictures/manual-trinnov.jpg" width="736" height="1600" alt="A Trinnov"><figcaption>A Trinnov</figcaption></figure><figure><img src="pictures/manual-shd.jpg" width="736" height="1600" alt="A miniDSP, here an SHD"><figcaption>A miniDSP, here an SHD</figcaption></figure></div>
 <h3>Volume</h3>
-<p>Tap <b>−</b> or <b>+</b>, or drag the round handle, or anywhere else along the edge of the knob. Before 1.57 there is no handle, but the edge works the same way. A touch elsewhere on the screen never changes the volume. If somebody turns
-the volume in another way, the number here follows.</p>
-<p>With a mouse or a trackpad, the edge lights up when the pointer is over the knob. Then you can also scroll, or press the up and down arrow keys, for one step at a
-time. One scroll never goes more than three steps up, and a click on the scale does nothing. <span class="since">from 1.57</span></p>
+<p>Tap <b>−</b> or <b>+</b>, or drag the round handle or anywhere else along the edge of the knob. If somebody turns the volume in another way, the number here follows.</p>
+<p>With a mouse or a trackpad you can also scroll over the knob, or press the up and down arrow keys, for one step at a time. One scroll never goes more than three steps up.</p>
+<p>With very large text the page scrolls, so that the knob still has room.</p>
 <h3>Mute and Dim</h3>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
@@ -111,26 +110,18 @@ TIDAL and search. The button with the dots shows what comes next.</p>
 </ul>
 <p>If nothing plays, the songs you add wait until you press ▶.</p>
 <p>In the list of what comes next, tap a song and choose <b>Play from here</b> to go straight to it. The songs after it stay in the list; the ones
-before it are skipped. <span class="since">from 1.61</span></p>
-<p>If two inputs use the same Roon zone, they play the same music. The line <b>Same Roon zone as</b> then says which.</p>
+before it are skipped.</p>
+<p>If two devices use the same Roon zone, they play the same music. While both are on that input, the line <b>Also in</b> names the other one.</p>
 
 <h2 id="ipad">On an iPad</h2>
-<p>Hold the iPad on its side to have the music from Roon or Apple Music beside the remote.</p>
+<p>Hold the iPad on its side. The device and its sound are then on the left, and the music on the right.</p>
 <div class="pictures"><figure class="wide"><img src="pictures/manual-ipad.jpg" width="1600" height="1103" alt="The remote and the albums side by side"><figcaption>The remote and the albums side by side</figcaption></figure></div>
-<p>Here each song has a ▶. With Roon, in a playlist, it plays that song and the ones after it. <span class="since">from 1.59</span> In an album it plays that song. The three dots have the
-other choices.</p>
+<p>Each song has a ▶. In a Roon playlist it plays that song and the ones after it; in an album, only that song. The three dots have the other choices.</p>
 
-<h2 id="mac">With a Mac</h2>
-<p>Everything above needs only the app. MacService is a small program for a Mac that is always on. With it HifiHome can also play Apple Music, control an Apple TV,
-send the sound through plug-ins and run your shortcuts. You can use one of these and leave the others.</p>
+<h2 id="mac">Connect to the Mac</h2>
+<p>Everything above needs only the app. With MacService, a small program on a Mac that is always on, HifiHome can also play Apple Music, control an Apple TV,
+send the sound through plug-ins, play to headphones and run your shortcuts. Use one of these and leave the others, if you like.</p>
 <p class="quiet">MacService is still being tested and cannot be downloaded yet.</p>
-<h3>What you need on the Mac</h3>
-<ul>
-<li><b>Convolver</b>, for <a href="#sound">HifiHome FIR filters</a>. It is a free plug-in made by others and needs macOS 15 or newer. Get it from
-<a href="https://github.com/jrp2014/convolver/releases/latest">Convolver's own page</a>: the file ending in <b>macos-arm64.pkg</b> for a Mac with Apple silicon. Everything else works without it.</li>
-<li>Any other plug-ins you want to use, such as u&#8209;BACCH. None of them is part of HifiHome.</li>
-</ul>
-<h3>Connect to it</h3>
 <ol>
 <li>Turn on MacService on the Mac.</li>
 <li>In HifiHome, tap the gear, then <b>Add Device</b>, and choose the Mac under <b>Found on your network</b>.</li>
@@ -171,10 +162,11 @@ selected. The volume is on the tab of the Trinnov or miniDSP. In some apps next 
 the songs that come, and a tap plays one. Songs of your own that are not in Apple Music are left out.</p>
 
 <h2 id="sound">The sound on the Mac</h2>
-<p class="quiet">Needs HifiHome 1.50 and MacService 0.6, or newer.</p>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
-u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome.</p>
+u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
+<p class="quiet">This and the next part describe MacService 0.11. With 0.10 there is no switch for a whole plug-in, the red lamp never lights, and the tab does not say when a program plays straight to the output.</p>
 <h3>Set it up, once</h3>
+<div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
 <li>In MacService on the Mac, switch on <b>Send programs' sound through plug-ins, chosen in HifiHome</b>.</li>
 <li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>.</li>
@@ -183,82 +175,90 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last.</li>
 <li>Back in Setup, tap the device, and choose which input <b>Plays the Mac's sound</b>.</li>
 </ol>
-<div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
-<p>macOS asks once whether MacService may record sound. It must, to reach what the programs play, but nothing is kept or leaves the Mac except to your output.</p>
-<p>A preset is made here with <b>Adjust</b>, below, or in the plug-in itself, in a program on the Mac. <b>6 dB lower</b> leaves room for a plug-in that lifts the level.</p>
-<h3>Change the sound</h3>
-<p>On the device's tab, on an input that plays the Mac's sound, tap the line under the needles and choose. <span class="since">from 1.67</span> You can have one for each pair of speakers, or one with a filter and one without, to hear the difference. <b>Off</b>
-gives the programs their usual sound back, and they play where macOS or the program itself sends them. The line stays, so that you can turn the sound on again.</p>
-<p>Has no device an input that plays the Mac's sound? Then you choose the sound at the top of <b>Sound on the Mac</b> in Setup.</p>
-<h3>Adjust a plug-in while you listen <span class="since">from 1.54</span></h3>
-<p>Sit where you listen. Tap the line under the needles, then <b>Adjust…</b>. You see the settings of the plug-ins in the sound that plays, and you hear a change at once. It is kept
-in that sound. The plug-in's own preset is not changed until you save it, and <b>Back to the preset</b> takes you back to it, with a short silence.</p>
-<div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
-<p>A sound uses a certain preset in each plug-in, and several sounds can use the same one. So there are two ways to save: <span class="since">from 1.56</span></p>
+<p>macOS asks once whether MacService may record sound. It must, to reach what the programs play, but nothing is kept, and it goes nowhere but to your output.</p>
+<h3>On the device's tab</h3>
+<p>Every tab that plays the Mac's sound has the same rows under the volume knob:</p>
+<div class="pictures"><figure class="wide"><img src="pictures/front-sound.jpg" width="1206" height="537" alt="From the top: four sound controls, SOUND with Adjust, and the needles"><figcaption>From the top: four sound controls, SOUND with Adjust, and the needles</figcaption></figure></div>
 <ul>
-<li><b>Save to</b> and the preset's name: the preset changes, and every sound that uses it changes with it. HifiHome names those sounds first.</li>
-<li><b>Save as new preset</b>: you give it a name, and it is in no sound until you choose it in one, in Setup. The sound that plays goes back to the preset it had.</li>
+<li><b>Sound controls:</b> up to four settings you have picked yourself.</li>
+<li><b>SOUND:</b> the sound that is on. Tap it to choose another. You can have one for each pair of speakers, or one with a filter and one without, to hear the difference.</li>
+<li><b>Adjust:</b> all the settings of the plug-ins in that sound.</li>
+<li><b>The needles:</b> the level, left and right. The line below says what plays and what it goes through.</li>
 </ul>
-<p>Saving takes a few seconds, with a short silence. What a preset was before is kept: <b>Put back an earlier</b> takes you there. A sound with changes of its own keeps them when the preset
-is saved from another sound: it is marked <b>changed</b>, and <b>Back to the preset</b> makes it follow again. In Setup, under the name of each sound, you see which presets it uses. Saving needs MacService 0.9 or newer.</p>
-<p>Only settings that a plug-in lets other programs change can be shown. For u&#8209;BACCH they are the angle, Headroom, Center Gain and BACCH on or off. To find its angle:</p>
+<p><b>Off</b> under SOUND gives the programs their usual sound back, and they play where macOS or the program itself sends them. Where there is little room, the needles give way to the knob.</p>
+<h3>Let the sound follow the room</h3>
+<p>In Setup, tap the device. Under <b>The sound follows the room</b>, choose a sound for each input that plays the Mac's sound. When you choose that input in HifiHome, its sound is turned
+on. In the list it is marked <b>usual here</b>. You can still choose another; it stays until you choose the input again.</p>
+<p>An input chosen in another way, such as with the processor's own remote, does not change the sound. If two rooms play the Mac's sound at once, both get the sound chosen last.</p>
+<h3>Adjust a plug-in while you listen</h3>
+<p>Sit where you listen and tap <b>Adjust</b>. You hear a change at once, and it is kept in that sound. Only settings that a plug-in lets other programs change can be shown.</p>
+<div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
+<ul>
+<li>The switch with the plug-in's name turns the whole plug-in on or off, without a break in the music. So it is easy to hear what it does.</li>
+<li>The small knob beside a setting puts it under the volume knob, at most four for each sound. They are the same on all your devices.</li>
+<li>A small orange line under a slider shows where the preset has it.</li>
+<li><b>Back to the preset</b> takes away your changes, with a short silence.</li>
+</ul>
+<p>Under the volume knob, a switch changes with one tap. Tap a value, and the row becomes a slider until you tap <b>Done</b>. A value in orange is not as in the preset.</p>
+<h3>Save it as a preset</h3>
+<p>Several sounds can use the same preset. So there are two ways to save, both with a short silence:</p>
+<ul>
+<li><b>Save to</b> and the preset's name: the preset changes, and so does every sound that uses it. HifiHome names them first. What it was before is kept: <b>Put back an earlier</b> takes you there.</li>
+<li><b>Save as new preset:</b> you give it a name, and it is in no sound until you choose it in one, in Setup. The sound that plays goes back to the preset it had.</li>
+</ul>
+<p>A sound marked <b>changed</b> has changes of its own that are in no preset. It keeps them until you tap <b>Back to the preset</b>.</p>
+<h3>Find the angle in u&#8209;BACCH</h3>
 <ol>
-<li>Tap <b>L</b> or <b>R</b>. The music waits, and a noise plays on that side.</li>
+<li>In <b>Adjust</b>, tap <b>L</b> or <b>R</b>. The music waits, and a noise plays on that side. It is HifiHome's own noise, not u&#8209;BACCH's.</li>
 <li>Turn the angle until the noise is clearly outside the speaker, in line with your ear. One side is enough.</li>
 <li>Tap the letter again. The music comes back.</li>
 </ol>
-<p>The noise is made by HifiHome, since the one in u&#8209;BACCH can only be started in its own window. Adjusting needs MacService 0.8 or newer.</p>
-<h3>Sound controls under the volume knob <span class="since">from 1.64</span></h3>
-<p>The settings you use most can stand right under the volume knob. In <b>Adjust</b>, tap the small knob beside each one you want there, at most four. Each sound has its own, and they are
-the same on all your devices.</p>
-<div class="pictures beside"><figure><img src="pictures/manual-controls.jpg" width="736" height="1600" alt="Four settings of the sound that plays, right under the volume knob"><figcaption>Four settings of the sound that plays, right under the volume knob</figcaption></figure></div>
-<p>They show while that sound plays, on the inputs that play the Mac's sound and on the tab of an output such as headphones. A switch changes with one tap, and is lit while it is on. Tap a
-value, and the row becomes a slider with &minus; and + until you tap <b>Done</b>. You hear a change at once, and it is kept in that sound, as in <b>Adjust</b>. A value in orange is not as in the
-plug-in's preset. To change the preset too, save it in <b>Adjust</b>.</p>
-<p>With MacService 0.11, each plug-in also has a switch with its own name, first in <b>Adjust</b>. Off, the sound goes past the plug-in without a break, so it is easy to hear what the plug-in does. The switch belongs
-to the sound, and is in no preset. A small orange line under a slider shows where the preset has it. <span class="since">from 1.65</span></p>
-<h3>Headphones, or another output beside the main one <span class="since">from 1.63</span></h3>
-<p>Headphones connected to the Mac get a tab of their own, with their own sound and volume, and can play other music than the hi-fi at the same time. What you start in a tab plays there. The other tabs
-keep their music. <span class="since">from 1.66</span></p>
-<ol>
-<li>In Roon, turn on the headphones as a zone, under Settings, then Audio. Not with Roon? Then skip this.</li>
-<li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>, and <b>Add Output</b> under <b>More outputs</b>.</li>
-<li>Give it a name, choose where it plays and its Roon zone, and tap <b>Save</b>. That is all. Afterwards you find it under <b>Devices</b> in Setup.</li>
-</ol>
-<div class="pictures beside"><figure><img src="pictures/manual-headphones-setup.jpg" width="736" height="1600" alt="An output for headphones"><figcaption>An output for headphones</figcaption></figure></div>
-<p>On its tab you start music, and set the volume, <b>MUTE</b>, <b>DIM</b> and the sound. If the headphones are off, they turn on when you start something in the tab. When you turn them off, their Roon zone is paused.</p>
-<div class="pictures beside"><figure><img src="pictures/manual-headphones.jpg" width="736" height="1600" alt="The tab of the headphones"><figcaption>The tab of the headphones</figcaption></figure></div>
-<p>Under <b>Sound</b> you can choose one with a plug-in made for headphones. Make it first with <b>Add Sound</b>. <b>Volume and other programs</b> has the rest:</p>
+<h3 id="level">Too loud, too quiet, and the red lamp</h3>
+<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
+<p>The scale on the needles is in dB below the loudest the output can play. The lamp turns red when the sound is louder than that. The volume comes after the needles, so turning it down does not help. Do one of these:</p>
 <ul>
-<li>The volume it starts at, and one it never goes above. Begin low. When the knob is at that limit, the tab says so, with a button that raises it 5 dB.</li>
-<li>Other programs. One that plays in only one place, such as Music, moves to the headphones while they are on. The hi-fi's tab then says so, and <b>Play Here</b> takes it back.</li>
+<li>Turn on <b>6 dB lower</b>. In Setup, tap <b>Sound on the Mac</b> and open <b>Programs</b>; it is under each program that is on. For headphones it is on the page of the output, under <b>Volume and other programs</b>.</li>
+<li>Turn down the plug-in that lifts the level, in <b>Adjust</b>.</li>
 </ul>
-<p>An output from before 1.66 with a Roon zone of its own is changed to this by itself. A Roon zone plays in one place, so a zone that another tab has cannot be chosen for the headphones, nor the other way round. If they have no Roon zone, all of Roon plays there while they are on.</p>
-<p>HifiHome sets the volume in the sound itself. If the sound on the Mac stops, such as when MacService is closed or a plug-in crashes, a program that plays straight to the headphones can be heard at its own
-full level. So keep an amplifier with a volume knob no higher than you need. A plug-in that only works in its own window, or must be activated there, has to be opened once in another program.</p>
-<p>Too quiet even near 0 dB? The program's own volume, such as the zone's in Roon, and the Mac's volume for that output come in addition to the knob. Turn the knob down before you raise one of them. This needs MacService 0.10 or newer.</p>
-<h3>Let the sound follow the room <span class="since">from 1.51</span></h3>
-<p>In Setup, tap the device. Under <b>The sound follows the room</b>, choose a sound for each input that plays the Mac's sound. When you choose
-that input in HifiHome, its sound is turned on. You can still tap another one, or <b>Off</b>: it stays until you choose the input again.</p>
-<p>If the input was chosen in another way, such as with the processor's own remote, the sound does not change by itself. The remote in HifiHome then offers the sound that belongs there. If two
-rooms play the Mac's sound at once, both get the one chosen last.</p>
-<p>The inputs are the ones you have chosen just above, at <b>Plays the Mac's sound</b>.</p>
-<p>We have tried the plug-ins with Roon and Apple Music through Dante, and not yet with other outputs, such as USB.</p>
-<h3>The needles</h3>
-<div class="pictures"><figure class="wide"><img src="pictures/manual-needles.jpg" width="707" height="376" alt="The needles, and what the sound goes through"><figcaption>The needles, and what the sound goes through</figcaption></figure></div>
-<p>While a sound is on, two needles above the music buttons show the level of what leaves the Mac. With both Roon and Apple Music on the input, they are on the tab of the one that plays. They are for left and right. The scale is in dB below the
-loudest the output can play. The lamp turns red when the sound is louder than that; then use <b>6 dB lower</b>, or turn the plug-in down. The line below
-says what plays and what it goes through.</p>
-<p>They show on the inputs you chose at <b>Plays the Mac's sound</b> on the device's page in Setup, for Roon too.</p>
-<h3>HifiHome FIR filters</h3>
-<p>A filter made in LinFIR or another program can be brought in from HifiHome. It plays in Convolver, which must be <a href="#mac">installed on the Mac</a>. HifiHome says under
-<b>Requirements</b>, at the bottom of <b>Sound on the Mac</b> in Setup, whether it is there.</p>
+<p>Roon has a headroom setting of its own. It comes in addition, so with 6 dB in both places the sound is 12 dB lower.</p>
+<h3 id="exclusive">Roon's Exclusive Mode</h3>
+<p>With <b>Exclusive Mode</b> on in Roon, the music goes straight to the output, untouched by the Mac. That is a good choice when you want it so. But the plug-ins, the needles and, for headphones, the volume in HifiHome do
+not apply then, and the tab says so.</p>
+<p>To use them, turn it off in Roon: the speaker icon, the gear beside the zone, then <b>Device Setup</b>. macOS then converts the music to the sample rate the output is set to.</p>
+
+<h2 id="headphones">Headphones, or another output</h2>
+<p>Headphones connected to the Mac get a tab of their own, with their own sound and volume. They can play one song while the hi-fi plays another, both from Roon. What you start in a tab plays there.</p>
+<div class="pictures"><figure><img src="pictures/manual-headphones.jpg" width="736" height="1600" alt="The tab of the headphones"><figcaption>The tab of the headphones</figcaption></figure><figure><img src="pictures/manual-headphones-setup.jpg" width="736" height="1600" alt="Their page in Setup"><figcaption>Their page in Setup</figcaption></figure></div>
+<h3>Set them up, once</h3>
+<ol>
+<li>With Roon: turn on the headphones as a zone in Roon, under Settings, then Audio, and turn off <a href="#exclusive">Exclusive Mode</a> if you want the volume and the plug-ins in HifiHome.</li>
+<li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>, and <b>Add Output</b> under <b>More outputs</b>.</li>
+<li>Give it a name, choose where it plays and its Roon zone, and tap <b>Save</b>.</li>
+</ol>
+<p>Afterwards you find it under <b>Devices</b> in Setup. A zone that another tab has cannot be chosen.</p>
+<h3>Use them</h3>
+<p>The headphones turn on when you start something in the tab. When you turn them off, their Roon zone is paused. <b>SOUND</b> and <b>Adjust</b> work as on the hi-fi's tab, and any of your sounds can be chosen, such as one with
+a plug-in made for headphones.</p>
+<p>A program that plays in only one place, such as Music, can move to the headphones while they are on. The hi-fi's tab then says <b>Plays in</b> and their name, and <b>Play Here</b> takes it back. You choose
+those programs on the page of the output, under <b>Volume and other programs</b>. Without a Roon zone of their own, the headphones take all of Roon in the same way.</p>
+<h3>The volume</h3>
+<ul>
+<li>Under <b>Volume and other programs</b> you set the volume it starts at, and one it never goes above. Begin low. At that limit, the tab has a button that raises it 5 dB.</li>
+<li>Too quiet even near 0 dB? The zone's volume in Roon and the Mac's own volume for that output come in addition. Turn the knob down before you raise one of them.</li>
+<li><b>Be careful:</b> if the sound on the Mac stops, such as when MacService is closed or a plug-in crashes, a program that plays straight to the headphones can be heard at its own full level. Keep an
+amplifier with a volume knob no higher than you need.</li>
+</ul>
+<p>A plug-in that must be activated in its own window has to be opened once in another program on the Mac.</p>
+
+<h2 id="filters">Filters for your speakers</h2>
+<p>A <b>HifiHome FIR filter</b> is one you have made in LinFIR or another program and brought in from HifiHome. It plays in <b>Convolver</b>, a free plug-in made by others that needs macOS 15 or newer. Get it from
+<a href="https://github.com/jrp2014/convolver/releases/latest">Convolver's own page</a>: the file ending in <b>macos-arm64.pkg</b> for a Mac with Apple silicon.</p>
 <ol>
 <li>In Setup, tap <b>Sound on the Mac</b>, then <b>HifiHome FIR filters</b> and <b>Import filter</b>. The page shows a folder on the Mac. Save the filter there, as a WAV file.</li>
 <li>Choose the file, give it a name and tap <b>Import</b>. HifiHome makes it for the sample rates you need.</li>
 <li>Go back and open a sound. The filter is now among Convolver's presets, as <b>HifiHome</b> and the name you gave it.</li>
 </ol>
-<p>Tap a filter in the list to see what it does to the level and the timing.</p>
+<p>Tap a filter in the list to see what it does to the level and the timing. At the bottom of <b>Sound on the Mac</b>, <b>Requirements</b> says whether Convolver is there.</p>
 
 <h2 id="shortcuts">Shortcuts as buttons</h2>
 <p>Whatever Apple's Shortcuts app on the Mac can do can be a button in HifiHome, such as closing the blinds with Apple Home.</p>
@@ -272,7 +272,7 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 
 <h2 id="setup">Setup</h2>
 <div class="pictures"><figure><img src="pictures/manual-setup-mac.jpg" width="736" height="1600" alt="Setup, with a Mac"><figcaption>Setup, with a Mac</figcaption></figure><figure><img src="pictures/manual-device.jpg" width="736" height="1600" alt="A device&#x27;s page: what each input plays"><figcaption>A device&#x27;s page: what each input plays</figcaption></figure></div>
-<p>Tap the gear. The number under it is the version you have. What changes the music now is on the tabs; what you set up once is here.</p>
+<p>Tap the gear. What changes the music now is on the tabs; what you set up once is here.</p>
 <p>Tap a <b>device</b> to:</p>
 <ul>
 <li>change its name or address, or remove it. Tap <b>Save changes</b> afterwards</li>
@@ -312,10 +312,45 @@ HifiHome found the Trinnov itself.</p>
 <p>Is <b>Sync Library</b> on for Music, on the Mac and on the iPhone or iPad? Has the Mac asked whether Music may be controlled? You find the answer in the
 Mac's System Settings, under Privacy &amp; Security, Automation.</p>
 <h3>No sound from the Mac through the plug-ins</h3>
-<p>The line under the needles says what is wrong, or what it waits for. <b>Mac status</b>, in Setup under <b>Mac</b>, shows more. Tap the line and choose <b>Off</b> to hear the programs without the plug-ins.</p>
+<p>The line under the needles says what is wrong, or what it waits for. <b>Mac status</b>, in Setup under <b>Mac</b>, shows more. Tap <b>SOUND</b> and choose <b>Off</b> to hear the programs without the plug-ins.</p>
+<h3>Roon plays, but the needles stand still or the volume does nothing</h3>
+<p>Then Roon most likely plays straight to the output. See <a href="#exclusive">Roon's Exclusive Mode</a>.</p>
+<h3>The sound is too loud or too quiet</h3>
+<p>See <a href="#level">Too loud, too quiet, and the red lamp</a>.</p>
+<h3>There are no needles or no SOUND on the tab</h3>
+<p>In Setup, tap the device, and choose at <b>Plays the Mac's sound</b> which input does. Until then you choose the sound at the top of <b>Sound on the Mac</b> in Setup.</p>
 <h3>Something else</h3>
 <p>Write to <a href="mailto:erik@arisholm.com?subject=HifiHome">erik@arisholm.com</a> and say which version you have. On a device's page in Setup, the <b>Connection log</b> can be shared.
 It can show names and addresses on your network, so look at it first.</p>
+
+<h2 id="models">Which models?</h2>
+<p>HifiHome is made for Trinnov processors and miniDSP devices. What we have tested:</p>
+<ul>
+<li>Trinnov Altitude CI and miniDSP SHD</li>
+<li>one Apple TV model, on tvOS 27</li>
+<li>plug-ins with Roon and Apple Music through Dante Virtual Soundcard, and with Roon to headphones connected to the Mac. USB to a miniDSP is not tested yet</li>
+</ul>
+<p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
+<p>Some Trinnovs may want their commands written another way. HifiHome tries both, hides the listening formats on a model that has none, and says so if a model cannot be turned off over the network. This follows Trinnov's
+own description and is not tried on such a model yet.</p>
+<p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
+
+<h2 id="new">What came when</h2>
+<p>If your version is older than one of these, that part of the manual is not for you yet.</p>
+<ul>
+<li><b>1.68:</b> SOUND, Adjust and the needles alike on every tab, and to the left on an iPad. A larger volume knob.</li>
+<li><b>1.67:</b> Setup in short pages. Before, the sound, the filters and the Mac status were on the tab with the lightning.</li>
+<li><b>1.65:</b> each plug-in on and off, with MacService 0.11.</li>
+<li><b>1.64:</b> sound controls under the volume knob.</li>
+<li><b>1.63:</b> headphones and other outputs, with MacService 0.10. From 1.66 they play their own music, and the hi-fi keeps its own.</li>
+<li><b>1.61:</b> <b>Play from here</b> in the list of what comes next.</li>
+<li><b>1.59:</b> ▶ in a Roon playlist goes on with the songs after it.</li>
+<li><b>1.57:</b> the round handle on the volume knob, and scrolling over it.</li>
+<li><b>1.55:</b> presets saved from Adjust, with MacService 0.9. From 1.56 a new one leaves the sound as it was.</li>
+<li><b>1.54:</b> Adjust, with MacService 0.8.</li>
+<li><b>1.51:</b> the sound follows the room.</li>
+<li><b>1.50:</b> the sound on the Mac, with MacService 0.6.</li>
+</ul>
 </main>
 <footer>
 <p class="quiet">HifiHome is made by Erik Arisholm and is not connected with the makers of the other products named here.
