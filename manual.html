@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.70. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.71. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -164,7 +164,7 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.12. With 0.11 there is no <b>Headphone EQ</b>, programs may have other names in the lists, and <b>6 dB lower</b> cannot be changed from this version of HifiHome.</p>
+<p class="quiet">This and the next part describe MacService 0.13. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and <b>6 dB lower</b> cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
@@ -201,6 +201,19 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li><b>Back to the preset</b> takes away your changes, with a short silence.</li>
 </ul>
 <p>Under the volume knob, a switch changes with one tap. Tap a value, and the row becomes a slider until you tap <b>Done</b>. A value in orange is not as in the preset.</p>
+<h3 id="tilt">More bass and less treble: Harman Tilt</h3>
+<p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
+<ol>
+<li>In Setup, tap <b>Sound on the Mac</b>, then a sound. Tap <b>Add Plug-in</b>, <b>HifiHome</b>, <b>Harman Tilt</b>, and save.</li>
+<li>Choose that sound on the tab and tap <b>Adjust</b>. Turn <b>Tilt amount</b> up from 0 % until you like it. The drawing follows.</li>
+<li><b>Bass from</b> is where the lift of the bass has come half way, from 80 to 200 Hz. It begins at 105 Hz, as in Harman's test, with a small line there once you move it. Higher gives more warmth; too high can make voices thick.</li>
+</ol>
+<p>At 100 % the bass is lifted 6.6 dB and the treble lowered 2.4 dB. That is what listeners chose on average for speakers in a test at Harman; taste and rooms differ, so any amount may be the right one for you. It plays about equally loud with and without, and
+needs no <b>6 dB lower</b>. With a small knob beside it marked, a setting stands under the volume knob.</p>
+<h3>Why not a target curve in the room correction?</h3>
+<p>They do different jobs. A new target curve makes the processor work out its correction again: it lifts and lowers to get from what was measured to the target, within the limits you have set, and the result should be checked, for instance for dips that were
+lifted and should have been left alone. The tilt is one fixed, gentle shape on top of what is there. It knows nothing about your room and corrects nothing, so nothing else changes, and you can turn it while you listen.</p>
+<p>The two add up. So it fits best with a fairly neutral target: one that already has more bass gives you both, and so does any EQ that lifts it.</p>
 <h3>Save it as a preset</h3>
 <p>Several sounds can use the same preset. So there are two ways to save, both with a short silence:</p>
 <ul>
@@ -215,7 +228,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Tap the letter again. The music comes back.</li>
 </ol>
 <h3 id="level">Too loud, too quiet, and the red lamp</h3>
-<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, then a <a href="#eq">Headphone EQ</a> if the sound has one, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
+<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, then <a href="#tilt">Harman Tilt</a> and <a href="#eq">Headphone EQ</a> if the sound has them, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
 <p>The scale on the needles is in dB below the loudest the output can play. The lamp turns red when the sound is louder than that. The volume comes after the needles, so turning it down does not help. Do one of these:</p>
 <ul>
 <li>Turn on <b>6 dB lower</b>, at the top of <b>Adjust</b>. It belongs to the sound, and goes for every program that plays through it, on the hi-fi and on headphones alike.</li>
@@ -356,6 +369,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.71:</b> the music goes on without a short gap when another program makes a sound on the same output, EQs with the same name are told apart, and <b>Harman Tilt</b>: more bass and less treble, as much as you like. With MacService 0.13.</li>
 <li><b>1.70:</b> an EQ for headphones as a part of a sound, <b>6 dB lower</b> there too instead of one for each program, and names people know in the lists of programs. All with MacService 0.12.</li>
 <li><b>1.69:</b> a page for each input in Setup, headphones added with Add Device, and 6 dB lower in Adjust. Before, all of it was in Setup, under the device or Sound on the Mac.</li>
 <li><b>1.68:</b> SOUND, Adjust and the needles alike on every tab, and to the left on an iPad. A larger volume knob.</li>
