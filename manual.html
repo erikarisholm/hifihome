@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.69. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.70. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -164,14 +164,14 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.11. With 0.10 there is no switch for a whole plug-in, the red lamp never lights, and the tab does not say when a program plays straight to the output.</p>
+<p class="quiet">This and the next part describe MacService 0.12. With 0.11 there is no <b>Headphone EQ</b>, programs may have other names in the lists, and <b>6 dB lower</b> cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
 <li>In MacService on the Mac, switch on <b>Send programs' sound through plug-ins, chosen in HifiHome</b>.</li>
 <li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>.</li>
 <li>Under <b>The hi-fi</b>, choose what it <b>Plays to</b>, such as Dante Virtual Soundcard. AirPlay cannot be used yet.</li>
-<li>Open <b>Programs</b> there and switch on those you want, such as Roon and Music. Is one missing? Play something in it, and it shows up.</li>
+<li>Open <b>Programs</b> there and switch on those you want, such as Roon and Music. Is one missing? Play something in it, and it shows up. What plays in a web page, such as Netflix, has the name of its browser, such as Safari.</li>
 <li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last.</li>
 <li>Back in Setup, tap the device, then the input that the sound from the Mac comes in on, and switch on <b>Plays the Mac's sound</b>.</li>
 </ol>
@@ -194,7 +194,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>Sit where you listen and tap <b>Adjust</b>. You hear a change at once, and it is kept in that sound. Only settings that a plug-in lets other programs change can be shown.</p>
 <div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
 <ul>
-<li><b>6 dB lower</b> is for a program that is too loud for the plug-ins. <a href="#level">More about that below</a>.</li>
+<li><b>6 dB lower</b> makes room for plug-ins that lift the level. <a href="#level">More about that below</a>.</li>
 <li>The switch with the plug-in's name turns the whole plug-in on or off, without a break in the music. So it is easy to hear what it does.</li>
 <li>The small knob beside a setting puts it under the volume knob, at most four for each sound. They are the same on all your devices.</li>
 <li>A small orange line under a slider shows where the preset has it.</li>
@@ -215,20 +215,20 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Tap the letter again. The music comes back.</li>
 </ol>
 <h3 id="level">Too loud, too quiet, and the red lamp</h3>
-<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
+<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, then a <a href="#eq">Headphone EQ</a> if the sound has one, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
 <p>The scale on the needles is in dB below the loudest the output can play. The lamp turns red when the sound is louder than that. The volume comes after the needles, so turning it down does not help. Do one of these:</p>
 <ul>
-<li>Turn on <b>6 dB lower</b>, at the top of <b>Adjust</b>. The hi-fi has one switch for each program, such as Roon and Music; it goes for that program, whichever sound is chosen. On the headphones' tab there is one for all that plays there.</li>
+<li>Turn on <b>6 dB lower</b>, at the top of <b>Adjust</b>. It belongs to the sound, and goes for every program that plays through it, on the hi-fi and on headphones alike.</li>
 <li>Turn down the plug-in that lifts the level, in <b>Adjust</b>.</li>
 </ul>
-<p>Roon has a headroom setting of its own. It comes in addition, so with 6 dB in both places the sound is 12 dB lower. Do you use it, leave <b>6 dB lower</b> off for Roon.</p>
+<p>Roon has a headroom setting of its own. It comes in addition, so with 6 dB in both places the sound is 12 dB lower. Roon's own is for filters and EQ in Roon; <b>6 dB lower</b> is for the plug-ins here.</p>
 <h3 id="exclusive">Roon's Exclusive Mode</h3>
 <p>With <b>Exclusive Mode</b> on in Roon, the music goes straight to the output, untouched by the Mac. That is a good choice when you want it so. But the plug-ins, the needles and, for headphones, the volume in HifiHome do
 not apply then, and the tab says so.</p>
 <p>To use them, turn it off in Roon: the speaker icon, the gear beside the zone, then <b>Device Setup</b>. macOS then converts the music to the sample rate the output is set to.</p>
 
 <h2 id="headphones">Headphones, or another output</h2>
-<p>Headphones connected to the Mac get a tab of their own, with their own sound and volume. They can play one song while the hi-fi plays another, both from Roon. What you start in a tab plays there.</p>
+<p>Headphones connected to the Mac get a tab of their own, with their own sound and volume. They can play one song while the hi-fi plays another, both from Roon. What you start in a tab plays there. With a cable or over Bluetooth, both are tried.</p>
 <div class="pictures"><figure><img src="pictures/manual-headphones.jpg" width="736" height="1600" alt="The tab of the headphones"><figcaption>The tab of the headphones</figcaption></figure><figure><img src="pictures/manual-headphones-setup.jpg" width="736" height="1600" alt="Their page in Setup"><figcaption>Their page in Setup</figcaption></figure></div>
 <h3>Set them up, once</h3>
 <ol>
@@ -240,8 +240,20 @@ not apply then, and the tab says so.</p>
 <h3>Use them</h3>
 <p>The headphones turn on when you start something in the tab. When you turn them off, their Roon zone is paused. <b>SOUND</b> and <b>Adjust</b> work as on the hi-fi's tab, and any of your sounds can be chosen, such as one with
 a plug-in made for headphones.</p>
-<p>A program that plays in only one place, such as Music, can move to the headphones while they are on. The hi-fi's tab then says <b>Plays in</b> and their name, and <b>Play Here</b> takes it back. You choose
+<p>A program that plays in only one place, such as Music, can move to the headphones while they are on. The hi-fi's tab then says <b>Plays in</b> and their name, and <b>Play Here</b> takes it back. With two pairs on at once, it plays in the one you chose it for or turned on last, and the other says the same. You choose
 those programs on the page of the headphones in Setup: <b>Apple Music on its tab</b>, and the rest under <b>Other programs</b>. Without a Roon zone of their own, the headphones take all of Roon in the same way.</p>
+<h3 id="eq">EQ for your headphones</h3>
+<p>An EQ evens out what your model of headphones does to the sound. There are ready-made ones for thousands of models. It is a part of a sound, as the plug-ins are, so it works for everything that plays through that sound, also Apple Music.</p>
+<ol>
+<li>In Setup, tap <b>Sound on the Mac</b>, then the sound you use for the headphones. Tap <b>Add Plug-in</b>, <b>HifiHome</b>, <b>Headphone EQ</b>, and save.</li>
+<li>In the tab of the headphones, choose that sound and tap <b>Adjust</b>, then <b>Headphone EQ</b>.</li>
+<li>Type your model, such as HD 660S2, and tap it.</li>
+<li>Tap one of the EQs. You hear it at once. Models often have several, made by different people from different measurements, so try some.</li>
+</ol>
+<div class="pictures"><figure><img src="pictures/manual-eq-search.jpg" width="600" height="1304" alt="Find your model"><figcaption>Find your model</figcaption></figure><figure><img src="pictures/manual-eq-adjust.jpg" width="600" height="1304" alt="The EQ in Adjust"><figcaption>The EQ in Adjust</figcaption></figure></div>
+<p>In <b>Adjust</b>, its switch turns it off and on again, to compare. It is played equally loud, so what you hear is the difference in tone, and it needs no <b>6 dB lower</b>. Do you change between several sounds on the headphones? Then add it to each. It is made for headphones: leave it out of the sounds for your speakers.</p>
+<p>Do you use <b>Headphone EQ</b> in Roon for the same headphones? Turn it off there, or you get it twice.</p>
+<p>The list is <a href="https://github.com/opra-project/OPRA">OPRA</a>, an open one that anybody can add to; Roon uses it too. The Mac fetches it the first time, so it must be on the internet then.</p>
 <h3>The volume</h3>
 <ul>
 <li>Under <b>Volume limits</b>, on their page in Setup, you set the volume it starts at, and one it never goes above. Begin low. At that limit, the tab has a button that raises it 5 dB.</li>
@@ -344,6 +356,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.70:</b> an EQ for headphones as a part of a sound, <b>6 dB lower</b> there too instead of one for each program, and names people know in the lists of programs. All with MacService 0.12.</li>
 <li><b>1.69:</b> a page for each input in Setup, headphones added with Add Device, and 6 dB lower in Adjust. Before, all of it was in Setup, under the device or Sound on the Mac.</li>
 <li><b>1.68:</b> SOUND, Adjust and the needles alike on every tab, and to the left on an iPad. A larger volume knob.</li>
 <li><b>1.67:</b> Setup in short pages. Before, the sound, the filters and the Mac status were on the tab with the lightning.</li>
