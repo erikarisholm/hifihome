@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.74. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.75. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -164,7 +164,7 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.15. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
+<p class="quiet">This and the next part describe MacService 0.16. With 0.15, <b>Dynamic treble</b> is called <b>Steady treble</b> and works the other way round, there is no <b>Dynamic bass</b>, and headphones have two volumes, the one here and the Mac's. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
@@ -215,7 +215,8 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li><b>Loudness</b> is how much of the bass you get. 100 % is what the ear loses, by an international standard for how loud tones are heard.</li>
 <li><b>Age</b> decides the treble. At 20 it does nothing. It follows how hearing typically changes with age, but it is a matter of taste: choose the age you like, not the one you have. It is not a hearing test and does not know your hearing.</li>
 <li><b>Max lift</b> is the most it adds, from 3 to 10 dB, for the bass and for the treble each.</li>
-<li><b>Steady treble</b> is a choice for those who do not want the treble to move with the music. It is then lifted by the average of the last minute or so. It still follows the volume, but not each quiet and loud part. It is off at first.</li>
+<li><b>Dynamic treble</b> lets the treble follow quiet and loud parts of the music too, and not only the volume: brighter where the music is soft, less where it is loud. It is on at first. Off, the treble goes by the average of the last minute or so.</li>
+<li><b>Dynamic bass</b> does the same for the bass. It is off at first, for the bass then keeps its balance as the music was mixed. On, soft parts get fuller than they were mixed, within <b>Max lift</b>. That is a matter of taste.</li>
 </ul>
 <p>The drawing in Adjust and the lines under it show what it does just now, and how much softer or louder it plays than where the bass sounds right. What it lifts needs <a href="#level">Headroom</a>, as everything else does; the red lamp tells.</p>
 <p>The Mac reads the volume from the Trinnov or miniDSP by itself. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew.</p>
@@ -291,7 +292,8 @@ those programs on the page of the headphones in Setup: <b>Apple Music on its tab
 <h3>The volume</h3>
 <ul>
 <li>Under <b>Volume limits</b>, on their page in Setup, you set the volume it starts at, and one it never goes above. Begin low. At that limit, the tab has a button that raises it 5 dB.</li>
-<li>Too quiet even near 0 dB? The zone's volume in Roon and the Mac's own volume for that output come in addition. Turn the knob down before you raise one of them.</li>
+<li>The volume keys on the Mac turn the same volume as the knob, and so does mute, while the headphones are on and are what the Mac itself plays to. Your highest limit holds for the keys too. An output without a volume in macOS, as some sound cards, has only the knob here.</li>
+<li>Too quiet even near 0 dB? The zone's volume in Roon comes in addition. Turn the knob down before you raise it.</li>
 <li><b>Be careful:</b> if the sound on the Mac stops, such as when MacService is closed or a plug-in crashes, a program that plays straight to the headphones can be heard at its own full level. Keep an
 amplifier with a volume knob no higher than you need.</li>
 </ul>
@@ -390,6 +392,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.75:</b> With MacService 0.16, headphones have one volume: the knob here and the volume keys on the Mac turn the same. EarPerfect has <b>Dynamic bass</b> and <b>Dynamic treble</b>, in place of <b>Steady treble</b>; what you had sounds as before.</li>
 <li><b>1.74:</b> EarPerfect can show its curve under the volume knob, and the button that sets it is called <b>Bass sounds right at this level</b>. Before, it was <b>Sounds Right Here</b>. On headphones, the red lamp and <b>Highest</b> are now for the sound before the volume, as the needles.</li>
 <li><b>1.73:</b> <b>EarPerfect</b>: more bass when you turn down, and brighter treble by an age, with MacService 0.15. The needles follow the music more quickly.</li>
 <li><b>1.72:</b> one question for each input in Setup, <b>Connected to this input</b>. Before, there was a switch for the Mac's sound and a choice of Apple TV. What you had set is kept. <b>Headroom</b> in each sound in place of <b>6 dB lower</b>, and a red lamp that tells how much is needed, with MacService 0.14. Each sound plays as loud as before to begin with: what the switch, the tilt and the EQ took is now on the slider. If you listen to headphones with a tilt or an EQ, they may be up to that much quieter. Turn the slider up again until the lamp says stop. With 0.14 the needles also follow the music more closely, with a yellow mark for the peaks.</li>
