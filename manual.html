@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.73. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.74. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -202,21 +202,23 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 </ul>
 <p>Under the volume knob, a switch changes with one tap. Tap a value, and the row becomes a slider until you tap <b>Done</b>. A value in orange is not as in the preset.</p>
 <h3 id="earperfect">More bass when you turn down, and brighter treble: EarPerfect</h3>
-<div class="pictures beside"><figure><img src="pictures/manual-earperfect.jpg" width="736" height="1571" alt="EarPerfect in Adjust"><figcaption>EarPerfect in Adjust</figcaption></figure></div>
+<div class="pictures beside"><figure><img src="pictures/manual-earperfect.jpg" width="736" height="1600" alt="EarPerfect in Adjust"><figcaption>EarPerfect in Adjust</figcaption></figure></div>
 <p>When music plays softly, the ear hears less of the bass. EarPerfect gives more bass when you turn down, and none of it when you play loud. It can also give brighter treble, most of it where the music is soft. It follows both the volume and how loud the recording is, slowly enough that you hear the music and not the control. It is a part of a sound and works in every channel.</p>
 <ol>
 <li>In Setup, tap <b>Sound on the Mac</b>, then a sound. Tap <b>Add Plug-in</b>, <b>HifiHome</b>, <b>EarPerfect</b>, and save.</li>
-<li>Choose that sound on the tab. Play something you know, and turn the volume until it sounds right, as loud as you would play it when you really listen.</li>
-<li>Tap <b>Adjust</b>, then <b>Sounds Right Here</b>. That is done once for each device and each pair of headphones. Before that EarPerfect does nothing there, and the tab says so.</li>
+<li>Choose that sound on the tab. Play something you know, as loud as you like it when you really listen.</li>
+<li>Tap <b>Adjust</b>, then <b>Bass sounds right at this level</b>. From then on this level gets no extra bass. Turn down, and the bass comes. That is done once for each device and each pair of headphones. Before that EarPerfect does nothing there, and the tab says so.</li>
+<li>Tap it again if you get too much or too little bass when you turn down.</li>
+<li>To see on the tab what it does, tap the round button beside its switch in Adjust. The curve then stands under the volume knob, with how much bass and treble it adds just now. A tap there turns EarPerfect off and on.</li>
 </ol>
 <ul>
 <li><b>Loudness</b> is how much of the bass you get. 100 % is what the ear loses, by an international standard for how loud tones are heard.</li>
 <li><b>Age</b> decides the treble. At 20 it does nothing. It follows how hearing typically changes with age, but it is a matter of taste: choose the age you like, not the one you have. It is not a hearing test and does not know your hearing.</li>
 <li><b>Max lift</b> is the most it adds, from 3 to 10 dB, for the bass and for the treble each.</li>
-<li><b>Steady treble</b> is there to compare with: the treble is then lifted as much on average, but stays the same through the music. One of the two ways will be taken away in a later version.</li>
+<li><b>Steady treble</b> is a choice for those who do not want the treble to move with the music. It is then lifted by the average of the last minute or so. It still follows the volume, but not each quiet and loud part. It is off at first.</li>
 </ul>
-<p>The drawing and the line under it show what it does just now. What it lifts needs <a href="#level">Headroom</a>, as everything else does; the red lamp tells.</p>
-<p>The Mac reads the volume from the Trinnov or miniDSP by itself. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Sounds Right Here</b> anew.</p>
+<p>The drawing in Adjust and the lines under it show what it does just now, and how much softer or louder it plays than where the bass sounds right. What it lifts needs <a href="#level">Headroom</a>, as everything else does; the red lamp tells.</p>
+<p>The Mac reads the volume from the Trinnov or miniDSP by itself. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew.</p>
 <h3 id="tilt">More bass and less treble: Harman Tilt</h3>
 <p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
 <ol>
@@ -245,7 +247,7 @@ lifted and should have been left alone. The tilt is one fixed, gentle shape on t
 </ol>
 <h3 id="level">Too loud, too quiet, and the red lamp</h3>
 <p>The sound goes this way: <b>the program</b>, with its own volume, then <b>Headroom</b>, then <b>the plug-ins</b>, <a href="#earperfect">EarPerfect</a>, <a href="#tilt">Harman Tilt</a> and <a href="#eq">Headphone EQ</a> if the sound has them, and last <b>the volume</b>, which for headphones is in the Mac. For the hi-fi it is in the Trinnov or miniDSP, after all this.</p>
-<p>Plug-ins, a tilt and an EQ can lift the sound above what the output can play. Then the tops are cut off. A little of it does no harm, but it is distortion. The lamp looks at the very end of the way, after everything above, and also at the tops between the samples, which come back when the sound is made analogue.</p>
+<p>Plug-ins, a tilt and an EQ can lift the sound above what the output can play. Then the tops are cut off. A little of it does no harm, but it is distortion. The lamp looks at the sound after everything in it and before the volume, at the same place as the needles. So it tells whether there is room enough however far you turn the volume up, and it may light although you play softly on headphones. In Adjust it also looks at the tops between the samples, which come back when the sound is made analogue.</p>
 <ul>
 <li><b>In Adjust</b> the lamp stands under the <b>Headroom</b> slider and stays lit, so you need not sit and watch. It says how much too loud it was at the most since you last turned something. Turn <b>Headroom</b> down by as much. <b>Reset</b> starts the lamp anew.</li>
 <li><b>By the needles</b> it stays lit for ten seconds.</li>
@@ -388,6 +390,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.74:</b> EarPerfect can show its curve under the volume knob, and the button that sets it is called <b>Bass sounds right at this level</b>. Before, it was <b>Sounds Right Here</b>. On headphones, the red lamp and <b>Highest</b> are now for the sound before the volume, as the needles.</li>
 <li><b>1.73:</b> <b>EarPerfect</b>: more bass when you turn down, and brighter treble by an age, with MacService 0.15. The needles follow the music more quickly.</li>
 <li><b>1.72:</b> one question for each input in Setup, <b>Connected to this input</b>. Before, there was a switch for the Mac's sound and a choice of Apple TV. What you had set is kept. <b>Headroom</b> in each sound in place of <b>6 dB lower</b>, and a red lamp that tells how much is needed, with MacService 0.14. Each sound plays as loud as before to begin with: what the switch, the tilt and the EQ took is now on the slider. If you listen to headphones with a tilt or an EQ, they may be up to that much quieter. Turn the slider up again until the lamp says stop. With 0.14 the needles also follow the music more closely, with a yellow mark for the peaks.</li>
 <li><b>1.71:</b> the music goes on without a short gap when another program makes a sound on the same output, EQs with the same name are told apart, and <b>Harman Tilt</b>: more bass and less treble, as much as you like. With MacService 0.13.</li>
