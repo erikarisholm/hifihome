@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.71. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.72. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -137,7 +137,7 @@ reaches them all. HifiHome also works while the Mac is off, except for what the 
 <h2 id="music">Apple Music on the Mac</h2>
 <p>The music plays in the Music app on the Mac, and HifiHome is the remote for it.</p>
 <ol>
-<li>In Setup, tap the device. At <b>Plays the Mac's sound</b>, choose the input that does. It can be more than one.</li>
+<li>In Setup, tap the device, then the input that the Mac's sound comes in on. At <b>Connected to this input</b>, choose <b>Mac</b>. It can be more than one input.</li>
 <li>Select that input on the remote. The Apple Music buttons show at the bottom.</li>
 <li>The first time, macOS asks on the Mac whether Music may be controlled. Say yes there.</li>
 </ol>
@@ -154,7 +154,7 @@ whether to pause it, since you would hear both at once.</p>
 <li>Turn on the TV and the Apple TV.</li>
 <li>In HifiHome, tap the gear, then <b>Add Device</b>. The Mac finds the Apple TV.</li>
 <li>Tap <b>Show the code on the TV</b> and type the code. Then the TV shows one more. This is done once, on one device.</li>
-<li>In Setup, tap the Trinnov or miniDSP it is connected to, and choose the input there.</li>
+<li>In Setup, tap the Trinnov or miniDSP it is connected to, then the input. At <b>Connected to this input</b>, choose the Apple TV.</li>
 </ol>
 <p>The Apple TV gets a tab of its own, with on and off, <b>Enter</b>, play, pause, next and previous. The buttons also show on the remote while its input is
 selected. The volume is on the tab of the Trinnov or miniDSP. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
@@ -164,7 +164,7 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.13. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and <b>6 dB lower</b> cannot be changed from this version of HifiHome.</p>
+<p class="quiet">This and the next part describe MacService 0.14. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
@@ -172,8 +172,8 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>.</li>
 <li>Under <b>The hi-fi</b>, choose what it <b>Plays to</b>, such as Dante Virtual Soundcard. AirPlay cannot be used yet.</li>
 <li>Open <b>Programs</b> there and switch on those you want, such as Roon and Music. Is one missing? Play something in it, and it shows up. What plays in a web page, such as Netflix, has the name of its browser, such as Safari.</li>
-<li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last.</li>
-<li>Back in Setup, tap the device, then the input that the sound from the Mac comes in on, and switch on <b>Plays the Mac's sound</b>.</li>
+<li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last. To change the order, tap <b>Edit</b> and drag; <b>Harman Tilt</b> and <b>Headphone EQ</b> always come after the others.</li>
+<li>Back in Setup, tap the device, then the input that the sound from the Mac comes in on, and choose <b>Mac</b> at <b>Connected to this input</b>.</li>
 </ol>
 <p>macOS asks once whether MacService may record sound. It must, to reach what the programs play, but nothing is kept, and it goes nowhere but to your output.</p>
 <h3>On the device's tab</h3>
@@ -183,7 +183,7 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li><b>Sound controls:</b> up to four settings you have picked yourself.</li>
 <li><b>SOUND:</b> the sound that is on. Tap it to choose another. You can have one for each pair of speakers, or one with a filter and one without, to hear the difference.</li>
 <li><b>Adjust:</b> all the settings of the plug-ins in that sound.</li>
-<li><b>The needles:</b> the level, left and right. The line below says what plays and what it goes through.</li>
+<li><b>The needles:</b> how loud the music is, left and right, moving as those of an old VU meter. The thin yellow mark shows the highest peak, stays there for a second and falls slowly. The line below says what plays and what it goes through.</li>
 </ul>
 <p><b>Off</b> under SOUND gives the programs their usual sound back, and they play where macOS or the program itself sends them. Where there is little room, the needles give way to the knob.</p>
 <h3>Let the sound follow the room</h3>
@@ -194,7 +194,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>Sit where you listen and tap <b>Adjust</b>. You hear a change at once, and it is kept in that sound. Only settings that a plug-in lets other programs change can be shown.</p>
 <div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
 <ul>
-<li><b>6 dB lower</b> makes room for plug-ins that lift the level. <a href="#level">More about that below</a>.</li>
+<li><b>Headroom</b> makes room for what the sound lifts, and has a red lamp. <a href="#level">More about that below</a>.</li>
 <li>The switch with the plug-in's name turns the whole plug-in on or off, without a break in the music. So it is easy to hear what it does.</li>
 <li>The small knob beside a setting puts it under the volume knob, at most four for each sound. They are the same on all your devices.</li>
 <li>A small orange line under a slider shows where the preset has it.</li>
@@ -208,8 +208,8 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Choose that sound on the tab and tap <b>Adjust</b>. Turn <b>Tilt amount</b> up from 0 % until you like it. The drawing follows.</li>
 <li><b>Bass from</b> is where the lift of the bass has come half way, from 80 to 200 Hz. It begins at 105 Hz, as in Harman's test, with a small line there once you move it. Higher gives more warmth; too high can make voices thick.</li>
 </ol>
-<p>At 100 % the bass is lifted 6.6 dB and the treble lowered 2.4 dB. That is what listeners chose on average for speakers in a test at Harman; taste and rooms differ, so any amount may be the right one for you. It plays about equally loud with and without, and
-needs no <b>6 dB lower</b>. With a small knob beside it marked, a setting stands under the volume knob.</p>
+<p>At 100 % the bass is lifted 6.6 dB and the treble lowered 2.4 dB. That is what listeners chose on average for speakers in a test at Harman; taste and rooms differ, so any amount may be the right one for you. Turned off and on, it plays about equally loud, so you can compare.</p>
+<p>The bass needs room, as everything that lifts does: about 3 dB of <a href="#level">Headroom</a> at 50 %, and 5 to 6 dB at 100 % with loud music. The red lamp tells. With a small knob beside it marked, a setting stands under the volume knob.</p>
 <h3>Why not a target curve in the room correction?</h3>
 <p>They do different jobs. A new target curve makes the processor work out its correction again: it lifts and lowers to get from what was measured to the target, within the limits you have set, and the result should be checked, for instance for dips that were
 lifted and should have been left alone. The tilt is one fixed, gentle shape on top of what is there. It knows nothing about your room and corrects nothing, so nothing else changes, and you can turn it while you listen.</p>
@@ -228,13 +228,16 @@ lifted and should have been left alone. The tilt is one fixed, gentle shape on t
 <li>Tap the letter again. The music comes back.</li>
 </ol>
 <h3 id="level">Too loud, too quiet, and the red lamp</h3>
-<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>6 dB lower</b> if it is on, then <b>the plug-ins</b>, <b>the needles</b>, then <a href="#tilt">Harman Tilt</a> and <a href="#eq">Headphone EQ</a> if the sound has them, and last <b>the volume</b>. For the hi-fi that is the volume of the Trinnov or miniDSP; for headphones it is in the Mac.</p>
-<p>The scale on the needles is in dB below the loudest the output can play. The lamp turns red when the sound is louder than that. The volume comes after the needles, so turning it down does not help. Do one of these:</p>
+<p>The sound goes this way: <b>the program</b>, with its own volume, then <b>Headroom</b>, then <b>the plug-ins</b>, <a href="#tilt">Harman Tilt</a> and <a href="#eq">Headphone EQ</a> if the sound has them, and last <b>the volume</b>, which for headphones is in the Mac. For the hi-fi it is in the Trinnov or miniDSP, after all this.</p>
+<p>Plug-ins, a tilt and an EQ can lift the sound above what the output can play. Then the tops are cut off. A little of it does no harm, but it is distortion. The lamp looks at the very end of the way, after everything above, and also at the tops between the samples, which come back when the sound is made analogue.</p>
 <ul>
-<li>Turn on <b>6 dB lower</b>, at the top of <b>Adjust</b>. It belongs to the sound, and goes for every program that plays through it, on the hi-fi and on headphones alike.</li>
-<li>Turn down the plug-in that lifts the level, in <b>Adjust</b>.</li>
+<li><b>In Adjust</b> the lamp stands under the <b>Headroom</b> slider and stays lit, so you need not sit and watch. It says how much too loud it was at the most since you last turned something. Turn <b>Headroom</b> down by as much. <b>Reset</b> starts the lamp anew.</li>
+<li><b>By the needles</b> it stays lit for ten seconds.</li>
 </ul>
-<p>Roon has a headroom setting of its own. It comes in addition, so with 6 dB in both places the sound is 12 dB lower. Roon's own is for filters and EQ in Roon; <b>6 dB lower</b> is for the plug-ins here.</p>
+<p>Turn it down no further than you need: what is taken off must be made up for with the volume of your amplifier or processor. A new sound begins at −3 dB, and <b>Headroom</b> goes down to −20 dB. It belongs to the sound, and goes for every program that plays through it. The small knob beside it puts it under the volume knob.</p>
+<p>The lamp cannot see what was cut off before the sound came here: in the recording itself, or in a program that changes the rate without room for it.</p>
+<p>The needles and their yellow mark show the music after plug-ins, tilt and EQ, but before the volume, so they move also when headphones play softly. The needles show an average, so they stand well below the peaks. The mark shows how near the music is to 0.</p>
+<p>Roon has a headroom setting of its own. It comes in addition, so with 3 dB in both places the sound is 6 dB lower. Roon's own is for what Roon does, such as filters, EQ and another sample rate; <b>Headroom</b> here is for the sound here.</p>
 <h3 id="exclusive">Roon's Exclusive Mode</h3>
 <p>With <b>Exclusive Mode</b> on in Roon, the music goes straight to the output, untouched by the Mac. That is a good choice when you want it so. But the plug-ins, the needles and, for headphones, the volume in HifiHome do
 not apply then, and the tab says so.</p>
@@ -263,8 +266,8 @@ those programs on the page of the headphones in Setup: <b>Apple Music on its tab
 <li>Type your model, such as HD 660S2, and tap it.</li>
 <li>Tap one of the EQs. You hear it at once. Models often have several, made by different people from different measurements, so try some.</li>
 </ol>
-<div class="pictures"><figure><img src="pictures/manual-eq-search.jpg" width="600" height="1304" alt="Find your model"><figcaption>Find your model</figcaption></figure><figure><img src="pictures/manual-eq-adjust.jpg" width="600" height="1304" alt="The EQ in Adjust"><figcaption>The EQ in Adjust</figcaption></figure></div>
-<p>In <b>Adjust</b>, its switch turns it off and on again, to compare. It is played equally loud, so what you hear is the difference in tone, and it needs no <b>6 dB lower</b>. Do you change between several sounds on the headphones? Then add it to each. It is made for headphones: leave it out of the sounds for your speakers.</p>
+<div class="pictures"><figure><img src="pictures/manual-eq-search.jpg" width="736" height="1600" alt="Find your model"><figcaption>Find your model</figcaption></figure><figure><img src="pictures/manual-eq-adjust.jpg" width="736" height="1600" alt="The EQ in Adjust"><figcaption>The EQ in Adjust</figcaption></figure></div>
+<p>In <b>Adjust</b>, its switch turns it off and on again, to compare. It is played equally loud, so what you hear is the difference in tone. What it lifts needs <a href="#level">Headroom</a>. Do you change between several sounds on the headphones? Then add it to each. It is made for headphones: leave it out of the sounds for your speakers.</p>
 <p>Do you use <b>Headphone EQ</b> in Roon for the same headphones? Turn it off there, or you get it twice.</p>
 <p>The list is <a href="https://github.com/opra-project/OPRA">OPRA</a>, an open one that anybody can add to; Roon uses it too. Its data has the licence <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, and each EQ is shown with the name of whoever made it. The Mac fetches it the first time, so it must be on the internet then.</p>
 <h3>The volume</h3>
@@ -301,9 +304,9 @@ become one choice between the two. HifiHome shows what was chosen last here; it 
 <p>Tap the gear. What changes the music now is on the tabs; what you set up once is here.</p>
 <p>Tap a <b>device</b>. Its inputs come first, each with what is chosen for it; those you do not use are together under <b>Other inputs</b>. Tap an input to choose:</p>
 <ul>
-<li>its <b>Roon zone</b></li>
-<li>whether it <b>Plays the Mac's sound</b>, and which sound turns on with it</li>
-<li>which <b>Apple TV</b> is on it</li>
+<li>what is <b>Connected to this input</b>: the Mac, one of your Apple TVs, or <b>Other</b> for anything else. The Mac is right also when its sound comes over the network, such as with Dante</li>
+<li>with the Mac: the <b>Sound</b> that turns on with it</li>
+<li>its <b>Roon zone</b>, if Roon plays there</li>
 </ul>
 <p>What you choose is kept at once. Only what you type has a button to save it. Below the inputs:</p>
 <ul>
@@ -349,7 +352,7 @@ Mac's System Settings, under Privacy &amp; Security, Automation.</p>
 <h3>The sound is too loud or too quiet</h3>
 <p>See <a href="#level">Too loud, too quiet, and the red lamp</a>.</p>
 <h3>There are no needles or no SOUND on the tab</h3>
-<p>In Setup, tap the device, then the input that the sound from the Mac comes in on, and switch on <b>Plays the Mac's sound</b>. Until then you choose the sound at the top of <b>Sound on the Mac</b> in Setup.</p>
+<p>In Setup, tap the device, then the input that the sound from the Mac comes in on, and choose <b>Mac</b> at <b>Connected to this input</b>. Until then you choose the sound at the top of <b>Sound on the Mac</b> in Setup.</p>
 <h3>Something else</h3>
 <p>Write to <a href="mailto:erik@arisholm.com?subject=HifiHome">erik@arisholm.com</a> and say which version you have. On a device's page in Setup, the <b>Connection log</b> can be shared.
 It can show names and addresses on your network, so look at it first.</p>
@@ -369,6 +372,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.72:</b> one question for each input in Setup, <b>Connected to this input</b>. Before, there was a switch for the Mac's sound and a choice of Apple TV. What you had set is kept. <b>Headroom</b> in each sound in place of <b>6 dB lower</b>, and a red lamp that tells how much is needed, with MacService 0.14. Each sound plays as loud as before to begin with: what the switch, the tilt and the EQ took is now on the slider. If you listen to headphones with a tilt or an EQ, they may be up to that much quieter. Turn the slider up again until the lamp says stop. With 0.14 the needles also follow the music more closely, with a yellow mark for the peaks.</li>
 <li><b>1.71:</b> the music goes on without a short gap when another program makes a sound on the same output, EQs with the same name are told apart, and <b>Harman Tilt</b>: more bass and less treble, as much as you like. With MacService 0.13.</li>
 <li><b>1.70:</b> an EQ for headphones as a part of a sound, <b>6 dB lower</b> there too instead of one for each program, and names people know in the lists of programs. All with MacService 0.12.</li>
 <li><b>1.69:</b> a page for each input in Setup, headphones added with Add Device, and 6 dB lower in Adjust. Before, all of it was in Setup, under the device or Sound on the Mac.</li>
