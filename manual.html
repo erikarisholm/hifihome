@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.84. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.85. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -248,8 +248,20 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <h3 id="meter">See how loud it plays: the sound level meter</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-meter.jpg" width="736" height="1600" alt="The sound level meter under the volume knob"><figcaption>The sound level meter under the volume knob</figcaption></figure></div>
 <p>On an iPhone or iPad, tap <b>Sound level meter</b> in Setup. It lies over the lower part of the remote, so you can turn the volume and see the number follow. It shows dB(C) with the setting Slow, as a meter from a shop does, for whatever is heard where the device is. It needs no Mac. <b>Average</b> and <b>Loudest</b> are since you opened it or tapped <b>Reset</b>. The cross closes it, and then it no longer listens. Nothing is recorded or sent.</p>
-<p>Under the number stands how well this model is known. So far an iPhone 15 Pro and an iPad Pro 11-inch (M4) have been held beside a calibrated microphone. Others say <b>About</b> and may be several dB off. If you have a sound level meter, tap that line and hold the meter beside the device. <b>Play the Noise</b> plays about ten seconds where a sound with EarPerfect is on; read the meter meanwhile, and enter its number before or afterwards. A room you have measured is not changed by this. Without a Mac, play another steady noise and enter the number while it plays. The device keeps the difference, also for <a href="#measure">measuring a room</a>; a room this device has measured before should be measured again after that.</p>
-<p>The microphone in an iPhone hears less of the deepest bass. HifiHome makes up for most of it, but with very heavy bass the number can be a little low.</p>
+<p>Under the number stands how well this model is known. So far an iPhone 15 Pro and an iPad Pro 11-inch (M4) have been held beside a calibrated microphone. Others say <b>About</b> and may be several dB off. You can <a href="#umik">calibrate yours once with a UMIK-1</a>. If you have a sound level meter instead, tap that line and hold the meter beside the device. <b>Play the Noise</b> plays about ten seconds where a sound with EarPerfect is on; read the meter meanwhile, and enter its number before or afterwards. A room you have measured is not changed by this. Without a Mac, play another steady noise and enter the number while it plays. The device keeps the difference, also for <a href="#measure">measuring a room</a>; a room this device has measured before should be measured again after that.</p>
+<p>The microphone in an iPhone hears less of the deepest bass. HifiHome makes up for most of it, but with very heavy bass the number can be a little low. The UMIK-1 can calibrate that too.</p>
+<h4 id="umik">Calibrate your iPhone or iPad with a UMIK-1</h4>
+<p>If your model is not known yet, you can calibrate its own microphone with miniDSP's measuring microphone UMIK-1. You do it once, and need no UMIK-1 afterwards.</p>
+<ol>
+<li>Get the calibration file for the serial number on the microphone from miniDSP's website, and save it in Files.</li>
+<li>Open the sound level meter, plug the microphone in, and tap the line under the number.</li>
+<li>Tap <b>Choose Its Calibration File</b>, and tell whether the microphone's own socket is Mini-USB or USB-C. The two kinds tell the level differently, so this matters much.</li>
+<li>Hold the UMIK-1 beside the device's own microphone and tap <b>Calibrate</b>. HifiHome plays a noise for about half a minute, listens with both in turn, and remembers the difference. The noise has deep bass, so begin at an ordinary volume or lower. It starts softly, and <b>Stop</b> ends it. Without a Mac, or without a sound with EarPerfect, play a steady noise yourself first.</li>
+<li>Unplug the UMIK-1.</li>
+</ol>
+<p>This puts the level right, and the bass from 40 Hz. If the room is not quiet enough, or the speakers do not play that deep, the page says from where the bass is calibrated instead. Below that it is still an estimate. For the bass the Mac needs MacService 0.21; with an older one, or with a noise of your own, only the level is put right. A room this device has measured before should be measured again.</p>
+<p>You can also leave the UMIK-1 plugged in. HifiHome then uses it in place of the device's own microphone, both here and when you <a href="#measure">measure a room</a>. It hears the bass far below 40 Hz too, so this is the most accurate way.</p>
+<p>HifiHome remembers which file belongs to which microphone, so you may have several. The serial number of the file in use stands under the number: see that it is the one on the microphone. Other measuring microphones are not known to HifiHome yet.</p>
 <h3 id="tilt">More bass and less treble: Harman Tilt</h3>
 <p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
 <ol>
@@ -443,6 +455,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.85:</b> A <a href="#umik">UMIK-1</a> can calibrate the microphone of an iPhone or iPad once, also in the bass with MacService 0.21, or be used in its place.</li>
 <li><b>1.84:</b> With MacService 0.19, the volume knob tells <a href="#in-the-room">about how loud it plays in the room</a>, once the room is measured. Under the knob, <b>Loudness</b> stands to the left of <a href="#earperfect">EarPerfect's</a> curve and <b>Age</b> to the right.</li>
 <li><b>1.83:</b> With MacService 0.18, the Mac can play to <a href="#airplay">a hi-fi with AirPlay</a>, with the volume in HifiHome, and EarPerfect follows the volume of a StormAudio.</li>
 <li><b>1.82:</b> A microphone is compared with a sound level meter by <a href="#meter">playing the noise from the same device</a>. Tab names are easier to tell apart.</li>
