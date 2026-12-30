@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.79. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.80. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -83,6 +83,8 @@ preset with Dirac and one without instead.</p>
 <li>The line above <b>SOURCE</b> shows how the sound is played on the left, and the <b>surround mode</b> that was chosen on the right. Tap that one to choose another.</li>
 <li>The <b>power button</b> puts it to sleep, after a question, and wakes it again. It takes a while before it is ready.</li>
 <li><b>DIM</b> is its own, set up in the processor. Dirac cannot be switched from here; keep one preset with it and one without instead.</li>
+<li>A surround mode that cannot be used for what plays now is grey. The one in use stands on the left.</li>
+<li>With a preset for headphones (<b>SphereAudio</b>) the knob, <b>MUTE</b> and <b>DIM</b> rest. Set the volume of the headphones on the processor.</li>
 </ul>
 <h3>Only on a Trinnov</h3>
 <ul>
@@ -237,7 +239,12 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Tap <b>Measure</b>. After a moment of silence a rushing sound comes, softly at first. The whole takes about ten seconds, and <b>Stop</b> ends it at once. Do not change the volume meanwhile.</li>
 </ol>
 <p>From then on EarPerfect knows how loud it plays there at every volume, and the treble goes by that. The bass is left as it is at 80 dB, about the level music is usually mixed at, and lifted below it. If you had tapped the button there before, what you chose then stands. To move it, drag <b>Bass sounds right at</b>, or play something and tap <b>Bass sounds right at this level</b>. The orange mark is at 80 dB, and <b>Back to 80 dB</b> takes you there.</p>
-<p>The number marked <b>Result</b> is what was measured, and Adjust shows it afterwards. An iPhone alone may be several dB off. If you have a sound level meter, let it stand beside the iPhone while you measure, set to C and Slow, and enter what it showed under <b>Have a sound level meter?</b> The iPhone keeps the difference for every room, and measures once more. An iPad and a Mac cannot measure, but show and use what the iPhone has measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. Nothing is recorded; only the level is sent, to your own Mac.</p>
+<p>The number marked <b>Result</b> is what was measured, and Adjust shows it afterwards. An iPhone may be a few dB off: see <a href="#meter">how well yours is known</a>. An iPad and a Mac cannot measure, but show and use what the iPhone has measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. Nothing is recorded; only the level is sent, to your own Mac.</p>
+<h3 id="meter">See how loud it plays: the sound level meter</h3>
+<div class="pictures beside"><figure><img src="pictures/manual-meter.jpg" width="736" height="1600" alt="The sound level meter under the volume knob"><figcaption>The sound level meter under the volume knob</figcaption></figure></div>
+<p>On an iPhone, tap <b>Sound level meter</b> in Setup. It lies over the lower part of the remote, so you can turn the volume and see the number follow. It shows dB(C) with the setting Slow, as a meter from a shop does, for whatever is heard where the iPhone is. It needs no Mac. <b>Average</b> and <b>Loudest</b> are since you opened it or tapped <b>Reset</b>. The cross closes it, and then it no longer listens. Nothing is recorded or sent.</p>
+<p>Under the number stands how well this kind of iPhone is known. So far only an iPhone 15 Pro has been held beside a calibrated microphone. Others say <b>About</b>, and may be several dB off. If you have a sound level meter, tap that line, play a steady noise and enter what the meter shows. The iPhone keeps the difference, also for <a href="#measure">measuring a room</a>; measure the rooms again after that.</p>
+<p>The microphone in an iPhone hears less of the deepest bass. HifiHome makes up for most of it, but with very heavy bass the number can be a little low.</p>
 <h3 id="tilt">More bass and less treble: Harman Tilt</h3>
 <p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
 <ol>
@@ -403,7 +410,7 @@ It can show names and addresses on your network, so look at it first.</p>
 <li>plug-ins with Roon and Apple Music through Dante Virtual Soundcard, and with Roon to headphones connected to the Mac. USB to a miniDSP is not tested yet</li>
 </ul>
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
-<p><b>StormAudio is not tested on a real one yet.</b> It is built from StormAudio's own description of how its processors are controlled over the network, with firmware 4.0 or newer: the ISP models, and the
+<p><b>StormAudio is not tested on a real one yet.</b> It is built from StormAudio's own description of how its processors are controlled over the network, with firmware 4.6r1 or newer: the ISP models, and the
 Bryston SP4 and Focal Astral 16, which speak the same language. We have tried it only against a simulator of our own.</p>
 <p>Some Trinnovs may want their commands written another way. HifiHome tries both, hides the listening formats on a model that has none, and says so if a model cannot be turned off over the network. This follows Trinnov's
 own description and is not tried on such a model yet.</p>
@@ -412,7 +419,8 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
-<li><b>1.79:</b> A room measured with an iPhone in 1.77 or 1.78 was told as about 15 dB too soft, so there is too much treble there. <a href="#measure">Measure again</a>, and see that <b>Bass sounds right at</b> is where you want it; <b>Back to 80 dB</b> is a good start. With a sound level meter, the iPhone can be put right.</li>
+<li><b>1.80:</b> An iPhone is also a <a href="#meter">sound level meter</a>, and it is put right with another meter there. <a href="#storm">StormAudio</a>: presets for headphones, and a surround mode that is not in use, are told.</li>
+<li><b>1.79:</b> A room measured with an iPhone in 1.77 or 1.78 was told as about 15 dB too soft, so there is too much treble there. <a href="#measure">Measure again</a>, and see that <b>Bass sounds right at</b> is where you want it; <b>Back to 80 dB</b> is a good start.</li>
 <li><b>1.78:</b> <a href="#storm">StormAudio</a> is a kind of device. It is <a href="#models">not tested on a real one yet</a>.</li>
 <li><b>1.77:</b> With MacService 0.17, an iPhone can <a href="#measure">measure how loud it plays</a> in a room, as a point for EarPerfect to start from, and you can move where the bass sounds right in dB.</li>
 <li><b>1.76:</b> A program that is set to play in the headphones is told on the hi-fi's tab only while nothing is heard there. With MacService 0.16, EarPerfect turns the whole sound down for what it lifts, and shows that as <b>Normalization</b>, so it no longer takes from the highest volume.</li>
