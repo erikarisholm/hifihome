@@ -26,7 +26,7 @@
 <h1>HifiHome</h1>
 <p class="lead">The volume, the music and the sound of your whole hi-fi, from your iPhone or iPad.</p>
 <div class="buttons"><a class="button" href="manual.html">Read the manual</a><a class="button second" href="#together">See how it fits together</a></div>
-<p class="quiet">For Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. HifiHome is being tested and is not in the App Store yet.</p>
+<p class="quiet">For Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. HifiHome is being tested and is not in the App Store yet.</p>
 </div>
 <div class="phones"><img class="phone" src="pictures/front-cinema.jpg" width="791" height="1500" alt="The tab of a home cinema: the volume, the sound with its controls and needles, and a song from Roon"><img class="phone" src="pictures/front-headphones.jpg" width="800" height="1500" alt="The tab of the headphones, with another song from Roon"></div>
 </section>
@@ -91,11 +91,11 @@ HifiHome brings their settings to the listening place, and you hear every change
 <div class="two">
 <div class="card"><h3>Only the app</h3>
 <ul>
-<li>Trinnov and the miniDSP SHD</li>
+<li>Trinnov, StormAudio and the miniDSP SHD</li>
 <li>Music from Roon</li>
 <li>iPhone, iPad, or a Mac with Apple silicon</li>
 </ul>
-<p class="quiet">Tested with the Trinnov Altitude CI and the miniDSP SHD. <a href="manual.html#models">Other models</a></p></div>
+<p class="quiet">Tested with the Trinnov Altitude CI and the miniDSP SHD. StormAudio is new and not tested on a real one yet. <a href="manual.html#models">Other models</a></p></div>
 <div class="card"><h3>With MacService on a Mac that is always on</h3>
 <ul>
 <li>Apple Music and Apple TV</li>
@@ -117,6 +117,7 @@ HifiHome brings their settings to the listening place, and you hear every change
 <ul>
 <li><b>Trinnov:</b> its own automation protocol, over TCP port 44100. Power on uses Wake-on-LAN (UDP port 9).</li>
 <li><b>miniDSP:</b> the SHD's streamer, Volumio, over HTTP on port 80. Through a WI-DG it is miniDSP's own protocol, over TCP port 5333.</li>
+<li><b>StormAudio:</b> its own protocol, over TCP port 23. It is built from StormAudio's description and not tested on a real one yet.</li>
 <li><b>Roon Server:</b> HifiHome is a Roon extension, over a WebSocket on port 9330.</li>
 <li><b>Apple Music:</b> MusicKit, from Apple, searches and browses the catalog and your library in the app. What you choose is played by the Mac or the Apple TV, through MacService.</li>
 <li><b>MacService:</b> encrypted (HTTPS) on port 8765, with a key of its own for each device.</li>

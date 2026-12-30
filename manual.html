@@ -21,9 +21,9 @@
 </nav></header>
 <main>
 <h1>HifiHome user manual</h1>
-<p>HifiHome is a remote for Trinnov processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
+<p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.77. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.78. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -60,7 +60,8 @@ newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and head
 <li>Choose your Trinnov or miniDSP under <b>Found on your network</b>, give it a name and tap <b>Add</b>.</li>
 </ol>
 <p>Is it not in the list? Tap <b>Enter the address yourself</b> and type its IP address.
-A miniDSP on a WI-DG is found with <b>Search for miniDSP and Roon</b>. If you type its address, put <b>:5333</b> after it.</p>
+A miniDSP on a WI-DG is found with <b>Search for miniDSP and Roon</b>. If you type its address, put <b>:5333</b> after it.
+A StormAudio is always added by its address: choose <b>StormAudio</b> as the type. Its address stands in its own network settings.</p>
 <p>You can have up to six devices, with one tab each. To add the next one, tap the gear, then <b>Add Device</b>.</p>
 <p><b>No equipment at hand?</b> Tap <b>Try a demo without equipment</b>. Nothing is sent to real devices. Tap <b>End</b> at the
 top when you are done.</p>
@@ -74,9 +75,15 @@ top when you are done.</p>
 <h3>Mute and Dim</h3>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
-<p>Tap <b>SOURCE</b> to choose an input. On a Trinnov, <b>PRESET</b> opens a list in the same way. On a miniDSP the four presets are
+<p>Tap <b>SOURCE</b> to choose an input. On a Trinnov and a StormAudio, <b>PRESET</b> opens a list in the same way. On a miniDSP the four presets are
 buttons, and the lit one is in use. With a WI-DG there is also <b>DIRAC</b>, which switches Dirac Live on and off. The SHD's own network port does not offer that; keep one
 preset with Dirac and one without instead.</p>
+<h3 id="storm">Only on a StormAudio</h3>
+<ul>
+<li>The line above <b>SOURCE</b> shows how the sound is played on the left, and the <b>surround mode</b> that was chosen on the right. Tap that one to choose another.</li>
+<li>The <b>power button</b> puts it to sleep, after a question, and wakes it again. It takes a while before it is ready.</li>
+<li><b>DIM</b> is its own, set up in the processor. Dirac cannot be switched from here; keep one preset with it and one without instead.</li>
+</ul>
 <h3>Only on a Trinnov</h3>
 <ul>
 <li><b>OPTIMIZER</b> switches Trinnov's correction on and off, so you can hear the difference.</li>
@@ -154,10 +161,10 @@ whether to pause it, since you would hear both at once.</p>
 <li>Turn on the TV and the Apple TV.</li>
 <li>In HifiHome, tap the gear, then <b>Add Device</b>. The Mac finds the Apple TV.</li>
 <li>Tap <b>Show the code on the TV</b> and type the code. Then the TV shows one more. This is done once, on one device.</li>
-<li>In Setup, tap the Trinnov or miniDSP it is connected to, then the input. At <b>Connected to this input</b>, choose the Apple TV.</li>
+<li>In Setup, tap the processor it is connected to, then the input. At <b>Connected to this input</b>, choose the Apple TV.</li>
 </ol>
 <p>The Apple TV gets a tab of its own, with on and off, <b>Enter</b>, play, pause, next and previous. The buttons also show on the remote while its input is
-selected. The volume is on the tab of the Trinnov or miniDSP. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
+selected. The volume is on that processor's tab. In some apps next and previous jump a few seconds, or do nothing; the app on the Apple TV decides.</p>
 <p>Apple Music looks the same here, but the Apple TV plays it itself. The line <b>Plays on</b> always says which one it is. <b>Up next</b> shows
 the songs that come, and a tap plays one. Songs of your own that are not in Apple Music are left out.</p>
 
@@ -220,7 +227,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 </ul>
 <p>The drawing in Adjust and the numbers under it show what it does just now, and how much softer or louder it plays than where the bass sounds right, or in a room you have measured, about how loud it plays in dB. <b>Bass</b> and <b>Treble</b> are what it lifts. <b>Normalization</b> is how much the whole sound is turned down for that, about as much as the tops of loud music grow.</p>
 <p>So when you play low, everything but the bass gets a little lower than the volume alone would make it, and you turn up a little more. Turned up again, it is all let go, and you have the full volume. It follows the volume, and not the beats or the quiet parts of the music. <a href="#level">Headroom</a> can stand as it would without EarPerfect. The red lamp tells if a sound needs more: with <b>Dynamic bass</b> on, a sudden loud place after a soft one may. If you tap <b>Bass sounds right at this level</b> while the sound is turned down for the lift, it gets that much louder, gently.</p>
-<p>The Mac reads the volume from the Trinnov or miniDSP by itself. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew, or measure again.</p>
+<p>The Mac reads the volume from the Trinnov or miniDSP by itself. From the next version of MacService, after 0.17, it does so from a StormAudio too. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew, or measure again.</p>
 <h3 id="measure">Measure the room with an iPhone</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-measure.jpg" width="736" height="1600" alt="The page where a room is measured"><figcaption>The page where a room is measured</figcaption></figure></div>
 <p>The button goes by what you like. If you want a point to start from that is the same for everybody, let the iPhone's microphone hear how loud it plays. It is done once for each room, and only for speakers: headphones have the button.</p>
@@ -389,13 +396,15 @@ Mac's System Settings, under Privacy &amp; Security, Automation.</p>
 It can show names and addresses on your network, so look at it first.</p>
 
 <h2 id="models">Which models?</h2>
-<p>HifiHome is made for Trinnov processors and miniDSP devices. What we have tested:</p>
+<p>HifiHome is made for Trinnov and StormAudio processors and miniDSP devices. What we have tested:</p>
 <ul>
 <li>Trinnov Altitude CI and miniDSP SHD</li>
 <li>one Apple TV model, on tvOS 27</li>
 <li>plug-ins with Roon and Apple Music through Dante Virtual Soundcard, and with Roon to headphones connected to the Mac. USB to a miniDSP is not tested yet</li>
 </ul>
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
+<p><b>StormAudio is not tested on a real one yet.</b> It is built from StormAudio's own description of how its processors are controlled over the network, with firmware 4.0 or newer: the ISP models, and the
+Bryston SP4 and Focal Astral 16, which speak the same language. We have tried it only against a simulator of our own.</p>
 <p>Some Trinnovs may want their commands written another way. HifiHome tries both, hides the listening formats on a model that has none, and says so if a model cannot be turned off over the network. This follows Trinnov's
 own description and is not tried on such a model yet.</p>
 <p>Do you have another model? Try it, and <a href="mailto:erik@arisholm.com?subject=HifiHome">tell us what works</a>.</p>
@@ -403,6 +412,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.78:</b> <a href="#storm">StormAudio</a> is a kind of device. It is <a href="#models">not tested on a real one yet</a>.</li>
 <li><b>1.77:</b> With MacService 0.17, an iPhone can <a href="#measure">measure how loud it plays</a> in a room, as a point for EarPerfect to start from, and you can move where the bass sounds right in dB.</li>
 <li><b>1.76:</b> A program that is set to play in the headphones is told on the hi-fi's tab only while nothing is heard there. With MacService 0.16, EarPerfect turns the whole sound down for what it lifts, and shows that as <b>Normalization</b>, so it no longer takes from the highest volume.</li>
 <li><b>1.75:</b> With MacService 0.16, headphones have one volume: the knob here and the volume keys on the Mac turn the same. EarPerfect has <b>Dynamic bass</b> and <b>Dynamic treble</b>, in place of <b>Steady treble</b>; what you had sounds as before.</li>
