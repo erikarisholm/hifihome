@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.83. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.84. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -175,7 +175,7 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.18. With 0.17, there is no <a href="#airplay">AirPlay</a>. With 0.16, a room cannot be measured with the microphone. With 0.15, EarPerfect does not turn the sound down for what it lifts, so its lift needs <b>Headroom</b>, most when you play low; <b>Dynamic treble</b> is called <b>Steady treble</b> and works the other way round, there is no <b>Dynamic bass</b>, and headphones have two volumes, the one here and the Mac's. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
+<p class="quiet">This and the next part describe MacService 0.19. With 0.18, the volume knob does not tell <a href="#in-the-room">how loud it plays in the room</a>. With 0.17, there is no <a href="#airplay">AirPlay</a>. With 0.16, a room cannot be measured with the microphone. With 0.15, EarPerfect does not turn the sound down for what it lifts, so its lift needs <b>Headroom</b>, most when you play low; <b>Dynamic treble</b> is called <b>Steady treble</b> and works the other way round, there is no <b>Dynamic bass</b>, and headphones have two volumes, the one here and the Mac's. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
@@ -220,7 +220,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Choose that sound on the tab. Play something you know that is recorded at an ordinary, fairly high level, such as a pop record rather than quiet jazz. Turn it up until the bass sounds right.</li>
 <li>Tap <b>Adjust</b>, then <b>Bass sounds right at this level</b>. From then on this level gets no extra bass. Turn down, and the bass comes. That is done once for each device and each pair of headphones. For speakers you can <a href="#measure">measure the room</a> instead. Before one of these EarPerfect does nothing there, and the tab says so.</li>
 <li>Tap it again if you get too much or too little bass when you turn down.</li>
-<li>To see on the tab what it does, tap the round button beside its switch in Adjust. The curve then stands under the volume knob, with <b>Bass</b>, <b>Treble</b> and <b>Normalization</b> in dB just now (<b>Norm.</b> where there is little room). A tap there turns EarPerfect off and on.</li>
+<li>To see on the tab what it does, tap the round button beside its switch in Adjust. The curve then stands under the volume knob, with <b>Bass</b>, <b>Normalization</b> and <b>Treble</b> in dB just now (<b>Norm.</b> where there is little room). A tap there turns EarPerfect off and on. Put <b>Loudness</b> and <b>Age</b> there too, and they stand on each side of the curve: Loudness, which is about the bass, to the left, and Age, which is about the treble, to the right.</li>
 </ol>
 <ul>
 <li><b>Loudness</b> is how much of the bass you get. 100 % is what the ear loses, by an international standard for how loud tones are heard.</li>
@@ -242,6 +242,9 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 </ol>
 <p>From then on EarPerfect knows how loud it plays there at every volume, and the treble goes by that. The bass is left as it is at 80 dB, about the level music is usually mixed at, and lifted below it. If you had tapped the button there before, what you chose then stands. To move it, drag <b>Bass sounds right at</b>, or play something and tap <b>Bass sounds right at this level</b>. The orange mark is at 80 dB, and <b>Back to 80 dB</b> takes you there.</p>
 <p>The number marked <b>Result</b> is what was measured, and Adjust shows it afterwards. It may be a few dB off, or more with some models: see <a href="#meter">how well yours is known</a>. A Mac cannot measure, but shows and uses what has been measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. A device of a model that has not been compared says so before it takes the place of what another one has measured. Nothing is recorded; only the level is sent, to your own Mac.</p>
+<h4 id="in-the-room">How loud it plays, in the volume knob</h4>
+<p>Once a room is measured, the volume knob tells about how loud the music plays there, such as <b>≈ 76 dB in the room</b>. No microphone listens: it is worked out from the sound itself, the volume of your device and what was measured. It is the level a sound level meter would show with C and Slow, told once a second, and may be some dB off, mostly in music with much bass, since the room's own bass is not known.</p>
+<p>Below 40 dB it says only that, for then the room's own sounds count as much. The line is gone in silence, while the sound is muted or dimmed, in a room that is not measured, and while the input plays something other than the Mac's sound. Headphones and a hi-fi with AirPlay do not have it. It holds as long as nothing after your device is changed, such as the volume of an amplifier; if it is, measure again.</p>
 <h3 id="meter">See how loud it plays: the sound level meter</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-meter.jpg" width="736" height="1600" alt="The sound level meter under the volume knob"><figcaption>The sound level meter under the volume knob</figcaption></figure></div>
 <p>On an iPhone or iPad, tap <b>Sound level meter</b> in Setup. It lies over the lower part of the remote, so you can turn the volume and see the number follow. It shows dB(C) with the setting Slow, as a meter from a shop does, for whatever is heard where the device is. It needs no Mac. <b>Average</b> and <b>Loudest</b> are since you opened it or tapped <b>Reset</b>. The cross closes it, and then it no longer listens. Nothing is recorded or sent.</p>
@@ -440,6 +443,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.84:</b> With MacService 0.19, the volume knob tells <a href="#in-the-room">about how loud it plays in the room</a>, once the room is measured. Under the knob, <b>Loudness</b> stands to the left of <a href="#earperfect">EarPerfect's</a> curve and <b>Age</b> to the right.</li>
 <li><b>1.83:</b> With MacService 0.18, the Mac can play to <a href="#airplay">a hi-fi with AirPlay</a>, with the volume in HifiHome, and EarPerfect follows the volume of a StormAudio.</li>
 <li><b>1.82:</b> A microphone is compared with a sound level meter by <a href="#meter">playing the noise from the same device</a>. Tab names are easier to tell apart.</li>
 <li><b>1.81:</b> An iPad too is a <a href="#meter">sound level meter</a> and can <a href="#measure">measure a room</a>. Tabs with long names show what tells them apart.</li>
