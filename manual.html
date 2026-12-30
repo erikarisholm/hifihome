@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.82. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.83. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -39,6 +39,7 @@ newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and head
 <li><a href="#appletv">Apple TV</a></li>
 <li><a href="#sound">The sound on the Mac</a></li>
 <li><a href="#headphones">Headphones</a></li>
+<li><a href="#airplay">A hi-fi with AirPlay</a></li>
 <li><a href="#filters">Filters for your speakers</a></li>
 <li><a href="#shortcuts">Shortcuts as buttons</a></li>
 </ul></div>
@@ -72,6 +73,7 @@ top when you are done.</p>
 <p>Tap <b>−</b> or <b>+</b>, or drag the round handle or anywhere else along the edge of the knob. If somebody turns the volume in another way, the number here follows.</p>
 <p>With a mouse or a trackpad you can also scroll over the knob, or press the up and down arrow keys, for one step at a time. One scroll never goes more than three steps up.</p>
 <p>With very large text the page scrolls, so that the knob still has room.</p>
+<p>On a miniDSP SHD the knob can rest and show a dash. The SHD then says that its volume cannot be changed right now, for instance while Roon is on it with a fixed volume, and a line under the knob tells you so.</p>
 <h3>Mute and Dim</h3>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
@@ -173,13 +175,13 @@ the songs that come, and a tap plays one. Songs of your own that are not in Appl
 <h2 id="sound">The sound on the Mac</h2>
 <p>The Mac can send the sound of Roon, Apple Music and other programs through your own plug-ins on its way to the hi-fi, such as a filter for your speakers in Convolver, or
 u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins are not part of HifiHome; you get them from those who make them.</p>
-<p class="quiet">This and the next part describe MacService 0.17. With 0.16, a room cannot be measured with the microphone. With 0.15, EarPerfect does not turn the sound down for what it lifts, so its lift needs <b>Headroom</b>, most when you play low; <b>Dynamic treble</b> is called <b>Steady treble</b> and works the other way round, there is no <b>Dynamic bass</b>, and headphones have two volumes, the one here and the Mac's. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
+<p class="quiet">This and the next part describe MacService 0.18. With 0.17, there is no <a href="#airplay">AirPlay</a>. With 0.16, a room cannot be measured with the microphone. With 0.15, EarPerfect does not turn the sound down for what it lifts, so its lift needs <b>Headroom</b>, most when you play low; <b>Dynamic treble</b> is called <b>Steady treble</b> and works the other way round, there is no <b>Dynamic bass</b>, and headphones have two volumes, the one here and the Mac's. With 0.14 there is no <b>EarPerfect</b>. Older ones have a switch, <b>6 dB lower</b>, in place of <b>Headroom</b>. With 0.12 there is no <b>Harman Tilt</b>. With 0.11 there is no <b>Headphone EQ</b> either, programs may have other names in the lists, and the switch cannot be changed from this version of HifiHome.</p>
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
 <li>In MacService on the Mac, switch on <b>Send programs' sound through plug-ins, chosen in HifiHome</b>.</li>
 <li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>.</li>
-<li>Under <b>The hi-fi</b>, choose what it <b>Plays to</b>, such as Dante Virtual Soundcard. AirPlay cannot be used yet.</li>
+<li>Under <b>The hi-fi</b>, choose what it <b>Plays to</b>, such as Dante Virtual Soundcard. A hi-fi that is reached with AirPlay is <a href="#airplay">added as a device of its own</a>.</li>
 <li>Open <b>Programs</b> there and switch on those you want, such as Roon and Music. Is one missing? Play something in it, and it shows up. What plays in a web page, such as Netflix, has the name of its browser, such as Safari.</li>
 <li>Tap <b>Add Sound</b>, give it a name, add one or more plug-ins and choose a preset for each. The sound goes through them from first to last. To change the order, tap <b>Edit</b> and drag; <b>EarPerfect</b>, <b>Harman Tilt</b> and <b>Headphone EQ</b> always come after the others.</li>
 <li>Back in Setup, tap the device, then the input that the sound from the Mac comes in on, and choose <b>Mac</b> at <b>Connected to this input</b>.</li>
@@ -229,7 +231,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 </ul>
 <p>The drawing in Adjust and the numbers under it show what it does just now, and how much softer or louder it plays than where the bass sounds right, or in a room you have measured, about how loud it plays in dB. <b>Bass</b> and <b>Treble</b> are what it lifts. <b>Normalization</b> is how much the whole sound is turned down for that, about as much as the tops of loud music grow.</p>
 <p>So when you play low, everything but the bass gets a little lower than the volume alone would make it, and you turn up a little more. Turned up again, it is all let go, and you have the full volume. It follows the volume, and not the beats or the quiet parts of the music. <a href="#level">Headroom</a> can stand as it would without EarPerfect. The red lamp tells if a sound needs more: with <b>Dynamic bass</b> on, a sudden loud place after a soft one may. If you tap <b>Bass sounds right at this level</b> while the sound is turned down for the lift, it gets that much louder, gently.</p>
-<p>The Mac reads the volume from the Trinnov or miniDSP by itself. From the next version of MacService, after 0.17, it does so from a StormAudio too. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew, or measure again.</p>
+<p>The Mac reads the volume from the Trinnov or miniDSP by itself. From MacService 0.18 it does so from a StormAudio too. If it cannot, EarPerfect lifts nothing and says why. A miniDSP on a WI-DG cannot be read. If two devices play the Mac's sound at once, both get what suits the louder one. Volume that is changed after them, on an amplifier, or in Roon for a zone, is not seen: if you change that for good, tap <b>Bass sounds right at this level</b> anew, or measure again.</p>
 <h3 id="measure">Measure the room with an iPhone or iPad</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-measure.jpg" width="736" height="1600" alt="The page where a room is measured"><figcaption>The page where a room is measured</figcaption></figure></div>
 <p>The button goes by what you like. If you want a point to start from that is the same for everybody, let the microphone in your iPhone or iPad hear how loud it plays. It is done once for each room, and only for speakers: headphones have the button.</p>
@@ -322,6 +324,24 @@ those programs on the page of the headphones in Setup: <b>Apple Music on its tab
 <li><b>Be careful:</b> if the sound on the Mac stops, such as when MacService is closed or a plug-in crashes, a program that plays straight to the headphones can be heard at its own full level. Keep an
 amplifier with a volume knob no higher than you need.</li>
 </ul>
+
+<h2 id="airplay">A hi-fi with AirPlay</h2>
+<p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. This needs MacService 0.18.</p>
+<div class="pictures"><figure><img src="pictures/manual-airplay-add.jpg" width="736" height="1600" alt="AirPlay under Add Device"><figcaption>AirPlay under Add Device</figcaption></figure><figure><img src="pictures/manual-airplay-new.jpg" width="736" height="1600" alt="A name, and what plays there"><figcaption>A name, and what plays there</figcaption></figure></div>
+<ol>
+<li>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi. With nothing playing, set its volume once, with the slider there or on the hi-fi, to about the loudest you want. Then leave it there.</li>
+<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay</b> under <b>On the Mac</b>. It may take some seconds before it says that it is chosen.</li>
+<li>Give it a name and choose what plays there. With Roon, that is the zone <b>System Output</b> of the Mac, without <a href="#exclusive">Exclusive Mode</a>. Tap <b>Add</b>.</li>
+</ol>
+<p>After that, turn only the knob in HifiHome, as if the volume on the unit itself were not there. The knob begins low; see <b>Volume limits</b> on its page in Setup. The volume keys on the Mac turn the hi-fi itself, not the knob: many hi-fis let AirPlay turn their own volume, each in steps of its own, so HifiHome never touches it.</p>
+<ul>
+<li>It plays only while your hi-fi is chosen under Sound on the Mac, and then all of the Mac's sound goes there. If something else is chosen, the tab says <b>Choose your hi-fi under Sound on the Mac</b>. Choose it again, and the music comes back with the volume you had.</li>
+<li>HifiHome shows it as AirPlay, whichever hi-fi you have chosen.</li>
+<li><b>Not for a DAC at full output that goes straight to the power amplifiers</b>, with the volume before it. AirPlay would then go past that volume, and the Mac's other sounds too.</li>
+<li>If the unit has a tab already, such as a miniDSP SHD, the two tabs are about different things. Its own tab chooses the input and turns the volume of the unit, and so do the Mac's volume keys while AirPlay plays there. The AirPlay tab turns what the Mac sends to it. What you hear is both together, so leave the unit's own where it is and turn the other.</li>
+<li>It is stereo at 44.1 kHz, and is heard about two seconds late. So it is for music, not for film, and a turn of the knob or a new sound is heard as late.</li>
+<li>EarPerfect needs to know how loud it plays, so turn the knob and not the hi-fi. Tap <b>Bass sounds right at this level</b> once. If the hi-fi is turned or another one is chosen, EarPerfect waits until you have tapped it again.</li>
+</ul>
 <p>A plug-in that must be activated in its own window has to be opened once in another program on the Mac.</p>
 
 <h2 id="filters">Filters for your speakers</h2>
@@ -407,7 +427,8 @@ It can show names and addresses on your network, so look at it first.</p>
 <ul>
 <li>Trinnov Altitude CI and miniDSP SHD</li>
 <li>one Apple TV model, on tvOS 27</li>
-<li>plug-ins with Roon and Apple Music through Dante Virtual Soundcard, and with Roon to headphones connected to the Mac. USB to a miniDSP is not tested yet</li>
+<li>plug-ins with Roon and Apple Music through Dante Virtual Soundcard, and with Roon to headphones connected to the Mac</li>
+<li>AirPlay from the Mac to one Apple TV. USB to a miniDSP is not tested yet</li>
 </ul>
 <p>Other models that are controlled over the network in the same way may work too, fully or in part. A miniDSP without a network port of its own needs miniDSP's WI-DG, which we have not tried ourselves.</p>
 <p><b>StormAudio is not tested on a real one yet.</b> It is built from StormAudio's own description of how its processors are controlled over the network, with firmware 4.6r1 or newer: the ISP models, and the
@@ -419,6 +440,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.83:</b> With MacService 0.18, the Mac can play to <a href="#airplay">a hi-fi with AirPlay</a>, with the volume in HifiHome, and EarPerfect follows the volume of a StormAudio.</li>
 <li><b>1.82:</b> A microphone is compared with a sound level meter by <a href="#meter">playing the noise from the same device</a>. Tab names are easier to tell apart.</li>
 <li><b>1.81:</b> An iPad too is a <a href="#meter">sound level meter</a> and can <a href="#measure">measure a room</a>. Tabs with long names show what tells them apart.</li>
 <li><b>1.80:</b> An iPhone is also a <a href="#meter">sound level meter</a>, and it is put right with another meter there. <a href="#storm">StormAudio</a>: presets for headphones, and a surround mode that is not in use, are told.</li>
