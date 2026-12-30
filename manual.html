@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.85. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.86. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -55,15 +55,28 @@ newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and head
 <h2 id="start">Get started</h2>
 <div class="pictures beside"><figure><img src="pictures/manual-welcome.jpg" width="736" height="1600" alt="The first time you open HifiHome"><figcaption>The first time you open HifiHome</figcaption></figure></div>
 <ol>
-<li>Connect the iPhone or iPad to the same network as the hi-fi, and turn the hi-fi on.</li>
+<li>Connect the iPhone or iPad to the same network as the Mac and the hi-fi.</li>
 <li>Open HifiHome and tap <b>Get started</b>.</li>
 <li>Tap <b>Allow</b> when you are asked about the local network. HifiHome cannot find or control anything without it.</li>
-<li>Choose your Trinnov or miniDSP under <b>Found on your network</b>, give it a name and tap <b>Add</b>.</li>
+<li>Follow the guide. It goes on by itself when something is done on the Mac.</li>
 </ol>
+<h3 id="guide">The guide</h3>
+<div class="pictures"><figure><img src="pictures/manual-guide-place.jpg" width="736" height="1600" alt="Where the Mac plays"><figcaption>Where the Mac plays</figcaption></figure><figure><img src="pictures/manual-guide-programs.jpg" width="736" height="1600" alt="What you play"><figcaption>What you play</figcaption></figure></div>
+<ol>
+<li><b>The Mac.</b> HifiHome looks for <a href="#mac">MacService</a>, the program that plays the music. Both screens show a number. If it is the same, choose <b>Accept Connection</b> on the Mac. If somebody at home has set it up already, you are done here.</li>
+<li><b>Where it plays:</b> a hi-fi with <a href="#airplay">AirPlay</a>, <a href="#headphones">headphones</a>, or a DAC or another output on the Mac.</li>
+<li><b>Before the first sound:</b> what to choose on the Mac, and how to set the volume of the hi-fi itself.</li>
+<li><b>What you play,</b> such as Spotify, Apple Music or Roon.</li>
+<li><b>Try it.</b> Start some music and turn the knob. Then you can add headphones or a hi-fi too, with the same programs.</li>
+</ol>
+<p>With Apple Music and Roon you choose the music in HifiHome. With other programs, such as Spotify, you choose it in the program, and HifiHome has the volume and the sound.</p>
+<h3 id="processor">A Trinnov, miniDSP or StormAudio</h3>
+<p>These need no Mac. In the guide, tap <b>I have no Mac for this</b>, or <b>A processor</b> at the second step. Later, tap the gear, then <b>Add Device</b>.
+Choose your Trinnov or miniDSP under <b>Found on your network</b>, give it a name and tap <b>Add</b>.</p>
 <p>Is it not in the list? Tap <b>Enter the address yourself</b> and type its IP address.
 A miniDSP on a WI-DG is found with <b>Search for miniDSP and Roon</b>. If you type its address, put <b>:5333</b> after it.
 A StormAudio is always added by its address: choose <b>StormAudio</b> as the type. Its address stands in its own network settings.</p>
-<p>You can have up to six devices, with one tab each. To add the next one, tap the gear, then <b>Add Device</b>.</p>
+<p>You can have up to six devices, with one tab each. To add the next one, tap the gear, then <b>Add Device</b>. A new output on the Mac is added with the same guide.</p>
 <p><b>No equipment at hand?</b> Tap <b>Try a demo without equipment</b>. Nothing is sent to real devices. Tap <b>End</b> at the
 top when you are done.</p>
 
@@ -130,12 +143,12 @@ before it are skipped.</p>
 <p>Each song has a ▶. In a Roon playlist it plays that song and the ones after it; in an album, only that song. The three dots have the other choices.</p>
 
 <h2 id="mac">Connect to the Mac</h2>
-<p>Everything above needs only the app. With MacService, a small program on a Mac that is always on, HifiHome can also play Apple Music, control an Apple TV,
+<p>The remote for a processor, and Roon, need only the app. With MacService, a small program on a Mac that is always on, HifiHome can also play Apple Music, control an Apple TV,
 send the sound through plug-ins, play to headphones and run your shortcuts. Use one of these and leave the others, if you like.</p>
 <p class="quiet">MacService is still being tested and cannot be downloaded yet.</p>
 <ol>
-<li>Turn on MacService on the Mac.</li>
-<li>In HifiHome, tap the gear, then <b>Add Device</b>, and choose the Mac under <b>Found on your network</b>.</li>
+<li>Open MacService on the Mac. Its first window has a few buttons, from the top down: turn it on, turn on <b>Sound through HifiHome</b>, and say yes when macOS asks.</li>
+<li>A new HifiHome finds the Mac in <a href="#guide">the guide</a>. In one you use already, tap the gear, then <b>Add Device</b>, and choose the Mac under <b>Found on your network</b>.</li>
 <li>Both screens show a number. If it is the same, choose <b>Accept Connection</b> on the Mac. Nobody there? Scan or type the code from
 <b>Connect a Device…</b> in MacService instead.</li>
 </ol>
@@ -179,7 +192,7 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <h3>Set it up, once</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-sound-setup.jpg" width="736" height="1600" alt="Sound on the Mac, with two sounds"><figcaption>Sound on the Mac, with two sounds</figcaption></figure></div>
 <ol>
-<li>In MacService on the Mac, switch on <b>Send programs' sound through plug-ins, chosen in HifiHome</b>.</li>
+<li>In MacService on the Mac, switch on <b>Sound through HifiHome</b>.</li>
 <li>In HifiHome, tap the gear, then <b>Sound on the Mac</b>.</li>
 <li>Under <b>The hi-fi</b>, choose what it <b>Plays to</b>, such as Dante Virtual Soundcard. A hi-fi that is reached with AirPlay is <a href="#airplay">added as a device of its own</a>.</li>
 <li>Open <b>Programs</b> there and switch on those you want, such as Roon and Music. Is one missing? Play something in it, and it shows up. What plays in a web page, such as Netflix, has the name of its browser, such as Safari.</li>
@@ -310,8 +323,9 @@ not apply then, and the tab says so.</p>
 <h3>Set them up, once</h3>
 <ol>
 <li>With Roon: turn on the headphones as a zone in Roon, under Settings, then Audio, and turn off <a href="#exclusive">Exclusive Mode</a> if you want the volume and the plug-ins in HifiHome.</li>
-<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>Headphones or another output</b> under <b>On the Mac</b>.</li>
-<li>Give it a name, choose where it plays, its Roon zone and its sound, and tap <b>Add</b>.</li>
+<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay, headphones or a DAC</b> under <b>On the Mac</b>.</li>
+<li>Choose <b>Headphones</b>, or <b>A DAC or another output</b>, and which one. Then follow <a href="#guide">the guide</a>. With Roon, it asks for their zone.</li>
+<li>Let the Mac itself play to another output, such as its own speakers: Control Center, then <b>Sound</b>. Then nothing reaches the headphones or the DAC past HifiHome.</li>
 </ol>
 <p>Afterwards you find it under <b>Devices</b> in Setup, where you can change all of it. A zone that another tab has cannot be chosen. <b>Remove Device</b> deletes it on the Mac too.</p>
 <h3>Use them</h3>
@@ -342,11 +356,11 @@ amplifier with a volume knob no higher than you need.</li>
 
 <h2 id="airplay">A hi-fi with AirPlay</h2>
 <p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. This needs MacService 0.18.</p>
-<div class="pictures"><figure><img src="pictures/manual-airplay-add.jpg" width="736" height="1600" alt="AirPlay under Add Device"><figcaption>AirPlay under Add Device</figcaption></figure><figure><img src="pictures/manual-airplay-new.jpg" width="736" height="1600" alt="A name, and what plays there"><figcaption>A name, and what plays there</figcaption></figure></div>
+<div class="pictures"><figure><img src="pictures/manual-output-add.jpg" width="736" height="1600" alt="A new output under Add Device"><figcaption>A new output under Add Device</figcaption></figure><figure><img src="pictures/manual-guide-airplay.jpg" width="736" height="1600" alt="What to do first"><figcaption>What to do first</figcaption></figure></div>
 <ol>
 <li>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi. With nothing playing, set its volume once, with the slider there or on the hi-fi, to about the loudest you want. Then leave it there.</li>
-<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay</b> under <b>On the Mac</b>. It may take some seconds before it says that it is chosen.</li>
-<li>Give it a name and choose what plays there. With Roon, that is the zone <b>System Output</b> of the Mac, without <a href="#exclusive">Exclusive Mode</a>. Tap <b>Add</b>.</li>
+<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay, headphones or a DAC</b> under <b>On the Mac</b>. <b>AirPlay</b> is chosen already. The guide goes on when it sees that the hi-fi is chosen on the Mac, which may take some seconds.</li>
+<li>Choose what plays there. With Roon, its zone is <b>System Output</b> of the Mac, without <a href="#exclusive">Exclusive Mode</a>.</li>
 </ol>
 <p>After that, turn only the knob in HifiHome, as if the volume on the unit itself were not there. The knob begins low; see <b>Volume limits</b> on its page in Setup. The volume keys on the Mac turn the hi-fi itself, not the knob: many hi-fis let AirPlay turn their own volume, each in steps of its own, so HifiHome never touches it.</p>
 <ul>
@@ -357,7 +371,7 @@ amplifier with a volume knob no higher than you need.</li>
 <li>It is stereo at 44.1 kHz, and is heard about two seconds late. So it is for music, not for film, and a turn of the knob or a new sound is heard as late.</li>
 <li>EarPerfect needs to know how loud it plays, so turn the knob and not the hi-fi. Tap <b>Bass sounds right at this level</b> once. If the hi-fi is turned or another one is chosen, EarPerfect waits until you have tapped it again.</li>
 </ul>
-<p>A plug-in that must be activated in its own window has to be opened once in another program on the Mac.</p>
+<p><b>A plug-in that needs a licence</b> is activated in its own window. On the Mac, click HifiHome's icon at the top of the screen, choose <b>More</b>, then <b>Plug-ins</b>, and <b>Open</b> beside it. This needs MacService 0.22.</p>
 
 <h2 id="filters">Filters for your speakers</h2>
 <p>A <b>HifiHome FIR filter</b> is one you have made in LinFIR or another program and brought in from HifiHome. It plays in <b>Convolver</b>, a free plug-in made by others that needs macOS 15 or newer. Get it from
@@ -455,6 +469,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.86:</b> <a href="#guide">The guide</a> for a new user, and each time an output on the Mac is added. With MacService 0.22, its first window has a few buttons, from the top down, and it opens the window of a plug-in that needs a licence.</li>
 <li><b>1.85:</b> A <a href="#umik">UMIK-1</a> can calibrate the microphone of an iPhone or iPad once, also in the bass with MacService 0.21, or be used in its place.</li>
 <li><b>1.84:</b> With MacService 0.19, the volume knob tells <a href="#in-the-room">about how loud it plays in the room</a>, once the room is measured. Under the knob, <b>Loudness</b> stands to the left of <a href="#earperfect">EarPerfect's</a> curve and <b>Age</b> to the right.</li>
 <li><b>1.83:</b> With MacService 0.18, the Mac can play to <a href="#airplay">a hi-fi with AirPlay</a>, with the volume in HifiHome, and EarPerfect follows the volume of a StormAudio.</li>
