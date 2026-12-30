@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.78. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.79. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -213,7 +213,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>When music plays softly, the ear hears less of the bass. EarPerfect gives more bass when you turn down, and none of it when you play loud. It can also give brighter treble, most of it where the music is soft. It follows both the volume and how loud the recording is, slowly enough that you hear the music and not the control. When it lifts, it turns the whole sound down for it, so that the lift at a low volume takes nothing from the highest one. It is a part of a sound and works in every channel.</p>
 <ol>
 <li>In Setup, tap <b>Sound on the Mac</b>, then a sound. Tap <b>Add Plug-in</b>, <b>HifiHome</b>, <b>EarPerfect</b>, and save.</li>
-<li>Choose that sound on the tab. Play something you know, as loud as you like it when you really listen.</li>
+<li>Choose that sound on the tab. Play something you know that is recorded at an ordinary, fairly high level, such as a pop record rather than quiet jazz. Turn it up until the bass sounds right.</li>
 <li>Tap <b>Adjust</b>, then <b>Bass sounds right at this level</b>. From then on this level gets no extra bass. Turn down, and the bass comes. That is done once for each device and each pair of headphones. For speakers you can <a href="#measure">measure the room</a> instead. Before one of these EarPerfect does nothing there, and the tab says so.</li>
 <li>Tap it again if you get too much or too little bass when you turn down.</li>
 <li>To see on the tab what it does, tap the round button beside its switch in Adjust. The curve then stands under the volume knob, with <b>Bass</b>, <b>Treble</b> and <b>Normalization</b> in dB just now (<b>Norm.</b> where there is little room). A tap there turns EarPerfect off and on.</li>
@@ -237,7 +237,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Tap <b>Measure</b>. After a moment of silence a rushing sound comes, softly at first. The whole takes about ten seconds, and <b>Stop</b> ends it at once. Do not change the volume meanwhile.</li>
 </ol>
 <p>From then on EarPerfect knows how loud it plays there at every volume, and the treble goes by that. The bass is left as it is at 80 dB, about the level music is usually mixed at, and lifted below it. If you had tapped the button there before, what you chose then stands. To move it, drag <b>Bass sounds right at</b>, or play something and tap <b>Bass sounds right at this level</b>. The orange mark is at 80 dB, and <b>Back to 80 dB</b> takes you there.</p>
-<p>An iPhone's microphone is right within a few dB, so take the number as about right. An iPad and a Mac cannot measure, but show and use what the iPhone has measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. Nothing is recorded; only the level is sent, to your own Mac.</p>
+<p>The number marked <b>Result</b> is what was measured, and Adjust shows it afterwards. An iPhone alone may be several dB off. If you have a sound level meter, let it stand beside the iPhone while you measure, set to C and Slow, and enter what it showed under <b>Have a sound level meter?</b> The iPhone keeps the difference for every room, and measures once more. An iPad and a Mac cannot measure, but show and use what the iPhone has measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. Nothing is recorded; only the level is sent, to your own Mac.</p>
 <h3 id="tilt">More bass and less treble: Harman Tilt</h3>
 <p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
 <ol>
@@ -412,6 +412,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.79:</b> A room measured with an iPhone in 1.77 or 1.78 was told as about 15 dB too soft, so there is too much treble there. <a href="#measure">Measure again</a>, and see that <b>Bass sounds right at</b> is where you want it; <b>Back to 80 dB</b> is a good start. With a sound level meter, the iPhone can be put right.</li>
 <li><b>1.78:</b> <a href="#storm">StormAudio</a> is a kind of device. It is <a href="#models">not tested on a real one yet</a>.</li>
 <li><b>1.77:</b> With MacService 0.17, an iPhone can <a href="#measure">measure how loud it plays</a> in a room, as a point for EarPerfect to start from, and you can move where the bass sounds right in dB.</li>
 <li><b>1.76:</b> A program that is set to play in the headphones is told on the hi-fi's tab only while nothing is heard there. With MacService 0.16, EarPerfect turns the whole sound down for what it lifts, and shows that as <b>Normalization</b>, so it no longer takes from the highest volume.</li>
