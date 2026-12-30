@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.87. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.88. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -358,21 +358,22 @@ amplifier with a volume knob no higher than you need.</li>
 </ul>
 
 <h2 id="airplay">A hi-fi with AirPlay</h2>
-<p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. This needs MacService 0.18.</p>
+<p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. This needs MacService 0.18, and what is said of the volume here holds from 0.24.</p>
 <div class="pictures"><figure><img src="pictures/manual-output-add.jpg" width="736" height="1600" alt="A new output under Add Device"><figcaption>A new output under Add Device</figcaption></figure><figure><img src="pictures/manual-guide-airplay.jpg" width="736" height="1600" alt="What to do first"><figcaption>What to do first</figcaption></figure></div>
 <ol>
-<li>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi. With nothing playing, set its volume once, with the slider there or on the hi-fi, to about the loudest you want. Then leave it there.</li>
+<li>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi. Turn the volume there down low.</li>
 <li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay, headphones or a DAC</b> under <b>On the Mac</b>. <b>AirPlay</b> is chosen already. The guide goes on when it sees that the hi-fi is chosen on the Mac, which may take some seconds.</li>
 <li>Choose what plays there. With Roon, its zone is <b>System Output</b> of the Mac, without <a href="#exclusive">Exclusive Mode</a>.</li>
 </ol>
-<p>After that, turn only the knob in HifiHome, as if the volume on the unit itself were not there. The knob begins low; see <b>Volume limits</b> on its page in Setup. The volume keys on the Mac turn the hi-fi itself, not the knob: many hi-fis let AirPlay turn their own volume, each in steps of its own, so HifiHome never touches it.</p>
+<p><b>There is one volume.</b> The knob, the slider under Sound on the Mac and the Mac's volume keys turn the same one, in per cent. The first time it is no higher than 40 %. After that it stands where you left it, and HifiHome never turns it up by itself.</p>
+<p><b>No sound?</b> Turn it up slowly. How loud a per cent is depends on the hi-fi, and with some the lower half is silent. The needles move all the same, since they show the music before the volume. Look also at the hi-fi's chosen input, and at a volume that comes after it.</p>
 <ul>
-<li>It plays only while your hi-fi is chosen under Sound on the Mac, and then all of the Mac's sound goes there. If something else is chosen, the tab says <b>Choose your hi-fi under Sound on the Mac</b>. Choose it again, and the music comes back with the volume you had.</li>
+<li>It plays only while your hi-fi is chosen under Sound on the Mac, and then all of the Mac's sound goes there. If something else is chosen, the tab says <b>Choose your hi-fi under Sound on the Mac</b>. Choose it again, and the music comes back, never louder than you had it.</li>
 <li>HifiHome shows it as AirPlay, whichever hi-fi you have chosen.</li>
-<li><b>Not for a DAC at full output that goes straight to the power amplifiers</b>, with the volume before it. AirPlay would then go past that volume, and the Mac's other sounds too.</li>
-<li>If the unit has a tab already, such as a miniDSP SHD, the two tabs are about different things. Its own tab chooses the input and turns the volume of the unit, and so do the Mac's volume keys while AirPlay plays there. The AirPlay tab turns what the Mac sends to it. What you hear is both together, so leave the unit's own where it is and turn the other.</li>
-<li>It is stereo at 44.1 kHz, and is heard about two seconds late. So it is for music, not for film, and a turn of the knob or a new sound is heard as late.</li>
-<li>EarPerfect needs to know how loud it plays, so turn the knob and not the hi-fi. Tap <b>Bass sounds right at this level</b> once. If the hi-fi is turned or another one is chosen, EarPerfect waits until you have tapped it again.</li>
+<li><b>Not for a DAC at full output that goes straight to the power amplifiers</b>, with the volume before it. AirPlay would then go past that volume, and the Mac's other sounds too. Without HifiHome the Mac plays there with the same AirPlay volume.</li>
+<li>If the unit has a tab already, such as a miniDSP SHD, use the AirPlay tab for the volume while AirPlay plays there. It turns the unit's own volume, which may stay where AirPlay left it. Look at it before you play something else on the unit.</li>
+<li>It is stereo at 44.1 kHz, and is heard about two seconds late. So it is for music, not for film, and a new sound is heard as late.</li>
+<li>EarPerfect follows the volume, but less exactly than elsewhere, since a step is not as large on every hi-fi. Tap <b>Bass sounds right at this level</b> once. If another hi-fi is chosen, EarPerfect waits until you have tapped it again.</li>
 </ul>
 <p><b>A plug-in that needs a licence</b> is activated in its own window. On the Mac, click HifiHome's icon at the top of the screen, choose <b>More</b>, then <b>Plug-ins</b>, and <b>Open</b> beside it. This needs MacService 0.22.</p>
 
@@ -472,6 +473,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.88:</b> With MacService 0.24, the volume over <a href="#airplay">AirPlay</a> is one: the knob, in per cent, and the Mac's own.</li>
 <li><b>1.87:</b> One guide <a href="#measure">measures a room</a> and calibrates the microphone, checks that all is ready and says when the volume is right. With MacService 0.23, the room's bass counts in the number in the volume knob.</li>
 <li><b>1.86:</b> <a href="#guide">The guide</a> for a new user, and each time an output on the Mac is added. With MacService 0.22, its first window has a few buttons, from the top down, and it opens the window of a plug-in that needs a licence.</li>
 <li><b>1.85:</b> A <a href="#umik">UMIK-1</a> can calibrate the microphone of an iPhone or iPad once, also in the bass with MacService 0.21, or be used in its place.</li>
