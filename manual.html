@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.88. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.89. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -214,17 +214,17 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <p>In Setup, tap the device, then the input that plays the Mac's sound, and choose its <b>Sound</b>. When you choose that input in HifiHome, its sound is turned
 on. In the list it is marked <b>usual here</b>. You can still choose another; it stays until you choose the input again.</p>
 <p>An input chosen in another way, such as with the processor's own remote, does not change the sound. If two rooms play the Mac's sound at once, both get the sound chosen last.</p>
-<h3>Adjust a plug-in while you listen</h3>
+<h3 id="adjust">Adjust a plug-in while you listen</h3>
 <p>Sit where you listen and tap <b>Adjust</b>. You hear a change at once, and it is kept in that sound. Only settings that a plug-in lets other programs change can be shown.</p>
 <div class="pictures beside"><figure><img src="pictures/manual-adjust.jpg" width="736" height="1600" alt="Adjust"><figcaption>Adjust</figcaption></figure></div>
 <ul>
 <li><b>Headroom</b> makes room for what the sound lifts, and has a red lamp. <a href="#level">More about that below</a>.</li>
 <li>The switch with the plug-in's name turns the whole plug-in on or off, without a break in the music. So it is easy to hear what it does.</li>
-<li>The small knob beside a setting puts it under the volume knob, at most four for each sound. They are the same on all your devices.</li>
+<li><b>Show</b> beside a setting puts it under the volume knob, at most four for each sound. The button then says <b>Shown</b>, and a tap takes it away again. They are the same on all your devices.</li>
 <li>A small orange line under a slider shows where the preset has it.</li>
 <li><b>Back to the preset</b> takes away your changes, with a short silence.</li>
 </ul>
-<p>Under the volume knob, a switch changes with one tap. Tap a value, and the row becomes a slider until you tap <b>Done</b>. A value in orange is not as in the preset.</p>
+<p>Under the volume knob, what has the sign for on and off changes with one tap. What has a small slider opens one: the row becomes a slider until you tap <b>Done</b>. A value in orange is not as in the preset.</p>
 <h3 id="earperfect">More bass when you turn down, and brighter treble: EarPerfect</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-earperfect.jpg" width="736" height="1600" alt="EarPerfect in Adjust"><figcaption>EarPerfect in Adjust</figcaption></figure></div>
 <p>When music plays softly, the ear hears less of the bass. EarPerfect gives more bass when you turn down, and none of it when you play loud. It can also give brighter treble, most of it where the music is soft. It follows both the volume and how loud the recording is, slowly enough that you hear the music and not the control. When it lifts, it turns the whole sound down for it, so that the lift at a low volume takes nothing from the highest one. It is a part of a sound and works in every channel.</p>
@@ -233,7 +233,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Choose that sound on the tab. Play something you know that is recorded at an ordinary, fairly high level, such as a pop record rather than quiet jazz. Turn it up until the bass sounds right.</li>
 <li>Tap <b>Adjust</b>, then <b>Bass sounds right at this level</b>. From then on this level gets no extra bass. Turn down, and the bass comes. From MacService 0.20 it does not matter where in the song you tap, since EarPerfect listens on to the end of it. With an older one, tap in a loud part. That is done once for each device and each pair of headphones. For speakers you can <a href="#measure">measure the room</a> instead. Before one of these EarPerfect does nothing there, and the tab says so.</li>
 <li>Tap it again if you get too much or too little bass when you turn down.</li>
-<li>To see on the tab what it does, tap the round button beside its switch in Adjust. The curve then stands under the volume knob, with <b>Bass</b>, <b>Normalization</b> and <b>Treble</b> in dB just now (<b>Norm.</b> where there is little room). A tap there turns EarPerfect off and on. Put <b>Loudness</b> and <b>Age</b> there too, and they stand on each side of the curve: Loudness, which is about the bass, to the left, and Age, which is about the treble, to the right.</li>
+<li>To see on the tab what it does, tap <b>Show</b> beside its switch in Adjust. The curve then stands under the volume knob, with <b>Bass</b>, <b>Normalization</b> and <b>Treble</b> in dB just now (<b>Norm.</b> where there is little room). A tap there turns EarPerfect off and on. Put <b>Loudness</b> and <b>Age</b> there too, and they stand on each side of the curve: Loudness, which is about the bass, to the left, and Age, which is about the treble, to the right.</li>
 </ol>
 <ul>
 <li><b>Loudness</b> is how much of the bass you get. 100 % is what the ear loses, by an international standard for how loud tones are heard.</li>
@@ -286,7 +286,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li><b>Bass from</b> is where the lift of the bass has come half way, from 80 to 200 Hz. It begins at 105 Hz, as in Harman's test, with a small line there once you move it. Higher gives more warmth; too high can make voices thick.</li>
 </ol>
 <p>At 100 % the bass is lifted 6.6 dB and the treble lowered 2.4 dB. That is what listeners chose on average for speakers in a test at Harman; taste and rooms differ, so any amount may be the right one for you. Turned off and on, it plays about equally loud, so you can compare.</p>
-<p>The bass needs room, as everything that lifts does: about 3 dB of <a href="#level">Headroom</a> at 50 %, and 5 to 6 dB at 100 % with loud music. The red lamp tells. With a small knob beside it marked, a setting stands under the volume knob.</p>
+<p>The bass needs room, as everything that lifts does: about 3 dB of <a href="#level">Headroom</a> at 50 %, and 5 to 6 dB at 100 % with loud music. The red lamp tells. Tap <b>Show</b> beside a setting to have it under the volume knob.</p>
 <h3>Why not a target curve in the room correction?</h3>
 <p>They do different jobs. A new target curve makes the processor work out its correction again: it lifts and lowers to get from what was measured to the target, within the limits you have set, and the result should be checked, for instance for dips that were
 lifted and should have been left alone. The tilt is one fixed, gentle shape on top of what is there. It knows nothing about your room and corrects nothing, so nothing else changes, and you can turn it while you listen.</p>
@@ -473,6 +473,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.89:</b> In <a href="#adjust">Adjust</a>, <b>Show</b> puts a setting under the volume knob, and what stands there shows what a tap does. <b>Up next</b> and <b>Library</b> have their names in the players where there is room.</li>
 <li><b>1.88:</b> With MacService 0.24, the volume over <a href="#airplay">AirPlay</a> is one: the knob, in per cent, and the Mac's own.</li>
 <li><b>1.87:</b> One guide <a href="#measure">measures a room</a> and calibrates the microphone, checks that all is ready and says when the volume is right. With MacService 0.23, the room's bass counts in the number in the volume knob.</li>
 <li><b>1.86:</b> <a href="#guide">The guide</a> for a new user, and each time an output on the Mac is added. With MacService 0.22, its first window has a few buttons, from the top down, and it opens the window of a plug-in that needs a licence.</li>
