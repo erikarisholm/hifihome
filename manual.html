@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.89. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.93. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -86,7 +86,7 @@ top when you are done.</p>
 <p>Tap <b>−</b> or <b>+</b>, or drag the round handle or anywhere else along the edge of the knob. If somebody turns the volume in another way, the number here follows.</p>
 <p>With a mouse or a trackpad you can also scroll over the knob, or press the up and down arrow keys, for one step at a time. One scroll never goes more than three steps up.</p>
 <p>With very large text the page scrolls, so that the knob still has room.</p>
-<p>On a miniDSP SHD the knob can rest and show a dash. The SHD then says that its volume cannot be changed right now, for instance while AirPlay plays there, or while Roon is on it with a fixed volume, and a line under the knob tells you so.</p>
+<p>On a miniDSP SHD the knob can rest, and show a dash if the SHD does not tell its volume. The SHD then says that its volume cannot be changed right now, for instance while AirPlay plays there, or while Roon is on it with a fixed volume, and a line under the knob tells you so.</p>
 <h3>Mute and Dim</h3>
 <p><b>MUTE</b> silences the sound. <b>DIM</b> turns it down for a while; tap again to get the volume back. A button is lit while it is on.</p>
 <h3>Source and preset</h3>
@@ -209,7 +209,21 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li><b>Adjust:</b> all the settings of the plug-ins in that sound.</li>
 <li><b>The needles:</b> how loud the music is, left and right, beat by beat. The thin yellow mark shows the highest peak, stays there for a second and falls slowly. The line below says what plays and what it goes through.</li>
 </ul>
-<p><b>Off</b> under SOUND gives the programs their usual sound back, and they play where macOS or the program itself sends them. Where there is little room, the needles give way to the knob.</p>
+<p>Where there is little room, the needles give way to the knob.</p>
+<h3 id="past">Hear whether HifiHome changes anything</h3>
+<p>Does the sound suffer on its way through HifiHome? Listen for yourself, or let somebody else do it. Tap <b>SOUND</b>. Last in the list are two ways to play without any filters:</p>
+<ul>
+<li><b>Filters off:</b> the music goes through HifiHome, with all plug-ins off and nothing taken off its level.</li>
+<li><b>Straight to</b> your output, by its name: HifiHome lets go of the music, and macOS sends it to the output as if HifiHome were not there.</li>
+</ul>
+<p>A box then stands where the needles were. Tap <b>Filters off</b> and <b>Straight</b> there to go from the one to the other. Both play equally loud, and the short pause is the same each way, so it does not tell which is which. <b>Back to</b> gives you your own sound again. So does choosing a sound in the list, or an input that has one.</p>
+<p>Both are louder than a sound with <b>Headroom</b>: 6 dB louder than one at −6 dB. HifiHome says so before the first time. Turn the volume down first if you play loud.</p>
+<ul>
+<li>Needles, sound controls and <b>Adjust</b> rest meanwhile, since nothing is changed.</li>
+<li>A program that plays to another output on the Mac cannot go straight to this one. It still goes through HifiHome, and the box names it.</li>
+<li>For <a href="#headphones">headphones</a>, <b>Straight</b> can be chosen only where the volume is the Mac's own. Elsewhere it would be at full level.</li>
+</ul>
+<p>To switch the sound in HifiHome off for good, use the switch <b>Sound through HifiHome</b> in MacService on the Mac. Before MacService 0.27 the list has <b>Off</b> in place of these two.</p>
 <h3>Let the sound follow the room</h3>
 <p>In Setup, tap the device, then the input that plays the Mac's sound, and choose its <b>Sound</b>. When you choose that input in HifiHome, its sound is turned
 on. In the list it is marked <b>usual here</b>. You can still choose another; it stays until you choose the input again.</p>
@@ -258,13 +272,52 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>From then on EarPerfect knows how loud it plays there at every volume, and the treble goes by that. The bass is left as it is at 80 dB, about the level music is usually mixed at, and lifted below it. If you had tapped the button there before, what you chose then stands. To move it, drag <b>Bass sounds right at</b>, or play something and tap <b>Bass sounds right at this level</b>. The orange mark is at 80 dB, and <b>Back to 80 dB</b> takes you there.</p>
 <p>Adjust shows the result afterwards. It may be a few dB off, or more with some models: see <a href="#meter">how well yours is known</a>. A Mac cannot measure, but shows and uses what has been measured. After a change on an amplifier, or if you move your chair, tap <b>Measure Again</b>. A device of a model that has not been compared says so before it takes the place of what another one has measured. Nothing is recorded; only the level is sent, to your own Mac.</p>
 <h4 id="in-the-room">How loud it plays, in the volume knob</h4>
-<p>Once a room is measured, the volume knob tells about how loud the music plays there, such as <b>≈ 76 dB in the room</b>. No microphone listens: it is worked out from the sound itself, the volume of your device and what was measured. It is the level a sound level meter would show with C and Slow, told once a second, and may be some dB off. What the room does to the bass is counted in once it has been measured, with MacService 0.23. A room measured before that should be measured again, or the number is too low in music with much bass.</p>
+<p>Once a room is measured, the volume knob tells about how loud the music plays there, such as <b>≈ 76 dB in the room</b>. No microphone listens: it is worked out from the sound itself, the volume of your device and what was measured. It is the level a sound level meter would show with C and Slow, told once a second, and may be some dB off. What the room does to the bass is counted in once it has been measured, with MacService 0.23. A room measured before that should be measured again, or the number is too low in music with much bass. With MacService 0.26 it can be nearer still: when you measure <a href="#response">the response</a>, what the room does to each part of the sound is counted in by itself, or you can <a href="#knob-and-meter">correct the knob with music</a>.</p>
 <p>Below 40 dB it says only that, for then the room's own sounds count as much. The line is gone in silence, while the sound is muted or dimmed, in a room that is not measured, and while the input plays something other than the Mac's sound. Headphones and a hi-fi with AirPlay do not have it. It holds as long as nothing after your device is changed, such as the volume of an amplifier; if it is, measure again.</p>
+<h3 id="response">See what the room does to the sound: the response</h3>
+<div class="pictures beside"><figure><img src="pictures/manual-response.jpg" width="736" height="1600" alt="The response of the left and the right speaker"><figcaption>The response of the left and the right speaker</figcaption></figure></div>
+<p>An iPhone or iPad can show a curve of what your speakers and the room do to the sound where you sit, from 20 Hz to 20 kHz. The Mac plays a tone that rises through all frequencies, and the device listens. It is for speakers in a room, and needs MacService 0.26.</p>
+<ol>
+<li>In <b>Adjust</b> on the tab of the device you listen to, find <b>Response</b> and tap <b>Measure the Response</b>. If you have a <a href="#umik">UMIK-1</a>, plug it in first.</li>
+<li>The first page checks that all is ready. Tap <b>Continue</b>.</li>
+<li>Sit where you listen. Turn the volume with − and + on the page until it says <b>Good</b>, and tap <b>Measure</b>.</li>
+<li>Hold still for half a minute. The tone comes from the left speaker, the right, and the left once more. The last one tells whether something moved meanwhile.</li>
+</ol>
+<p><b>Fine</b>, <b>Normal</b> and <b>Smooth</b> choose how much the curve is evened out. 0 dB is the middle of the curve and says nothing about how loud it plays. In every room the curve goes up and down a good deal in the bass. Where the room was too loud for the deepest tones, the curve begins higher up, and the page says so. With a UMIK-1 the curve is as exact as its calibration file. The device's own microphone is good for comparing the left speaker with the right.</p>
+<h4 id="with-and-without">With and without</h4>
+<div class="pictures beside"><figure><img src="pictures/manual-with-and-without.jpg" width="736" height="1600" alt="The response with and without the filter"><figcaption>The response with and without the filter</figcaption></figure></div>
+<p>If the sound has plug-ins, a filter or Harman Tilt switched on, <b>Measure With and Without</b> measures twice, without you moving: first the speakers and the room alone, then with all that the sound does. So you see what your filter really does where you sit. The two curves are laid on each other, since a filter often plays a little softer. <b>Filter only</b> takes the Harman Tilt out again, by calculation, and <b>Filter and tilt</b> shows it as it is heard. The dashed line is what the tilt adds. If you have chosen a target curve in a room correction of your own, it is seen in both curves, and is no fault. EarPerfect rests meanwhile, since it goes by music.</p>
+<p>The last measurement of each room stays on the device that made it: tap <b>See the Curve</b>. The sound itself is forgotten as soon as the curve is made. Five numbers for what the room does to the bass and the rest go to your own Mac, so that the volume knob tells better <a href="#in-the-room">how loud it plays in the room</a>. That needs a UMIK-1, or a device whose bass is calibrated with one.</p>
+<h3 id="correction">Correct the bass and the speakers</h3>
+<div class="pictures"><figure><img src="pictures/manual-correction.jpg" width="736" height="1600" alt="The two parts of a correction"><figcaption>The two parts of a correction</figcaption></figure><figure><img src="pictures/manual-bass.jpg" width="736" height="1600" alt="Notes that ring, and a cut for each"><figcaption>Notes that ring, and a cut for each</figcaption></figure><figure><img src="pictures/manual-speaker.jpg" width="736" height="1600" alt="Where the microphone goes for each measurement"><figcaption>Where the microphone goes for each measurement</figcaption></figure></div>
+<p>HifiHome can suggest what to correct, from the same kind of measurement. There are two parts, and you can make one of them or both. Both need a <a href="#umik">UMIK-1</a> with its calibration file, and MacService 0.28. Only what plays through the Mac is corrected.</p>
+<p>There is no target curve. If you have lifted the bass in a room correction or anywhere else, that is kept. If you have a room correction already, keep it on while you measure: then only what is left is corrected. If you have none, it works just as well alone.</p>
+<h4 id="bass">Bass that rings</h4>
+<p>In most rooms a few deep notes go on for a second after the others have stopped, and the bass sounds slow. A narrow cut makes such a note both softer and shorter.</p>
+<ol>
+<li>Plug in the UMIK-1. In <b>Adjust</b> on the tab of the device you listen to, find <b>Correction</b> and tap <b>Make a Correction</b>. Beside <b>Bass</b>, tap <b>Measure</b>.</li>
+<li>Sit where you listen, and set the volume with − and + until it says <b>Good</b>.</li>
+<li>Measure three places: your seat, and half a metre to each side. For a sofa, tap <b>Add a Place</b>. Bass differs from seat to seat, and a cut is suggested only if it helps in all of them.</li>
+<li>The page shows each note that rings, for how long, and about how long with the cut. Switch off those you do not want, and tap <b>Save</b>. You hear it at once.</li>
+</ol>
+<p>HifiHome only cuts, by at most 8 dB. Holes in the curve are never filled, since the sound cancels itself there. How long a note will ring is calculated; <b>Measure With and Without</b> shows what it really became, and how each note dies away.</p>
+<p>In Adjust, <b>Correction</b> can be switched off and on, and so can each cut. It belongs to the sound, for the room you measured, and rests in headphones and other outputs. <b>Remove the Bass Cuts</b> takes it out of the sound.</p>
+<h4 id="speakers">Speakers: phase and peaks</h4>
+<p>This makes a filter that lines up the treble and the bass of each speaker in time, and cuts its peaks. The microphone stands close to the speaker, so the room is mostly left out. The filter plays in <b>Convolver</b>, as <a href="#filters">other filters</a> do.</p>
+<ol>
+<li>Beside <b>Speakers</b>, tap <b>Measure</b>. Choose what kind of speakers you have, how large they are and how high the tweeter is, and give the filter a name.</li>
+<li>Put the UMIK-1 where the page says, as high as the tweeter and pointing at it. A stand is best. Set the volume and tap <b>Measure</b>.</li>
+<li>The Mac looks at each measurement and says where to measure next, and why. If one is not good enough, the page says what is wrong. <b>Skip This One</b> goes on to the next.</li>
+<li>When enough is measured, tap <b>Make the Filter</b>. The Mac also tests it on measurements it was not made from, and tells how that went.</li>
+<li>Tap <b>Put It in</b> and the name of the sound. A HifiHome filter that was there gives way; plug-ins of your own stay.</li>
+</ol>
 <h3 id="meter">See how loud it plays: the sound level meter</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-meter.jpg" width="736" height="1600" alt="The sound level meter under the volume knob"><figcaption>The sound level meter under the volume knob</figcaption></figure></div>
-<p>On an iPhone or iPad, tap <b>Sound level meter</b> in Setup. It lies over the lower part of the remote, so you can turn the volume and see the number follow. It shows dB(C) with the setting Slow, as a meter from a shop does, for whatever is heard where the device is. It needs no Mac. <b>Average</b> and <b>Loudest</b> are since you opened it or tapped <b>Reset</b>. The cross closes it, and then it no longer listens. Nothing is recorded or sent.</p>
+<p>On an iPhone or iPad, tap <b>Sound level meter</b> in Setup. It lies over the lower part of the remote, so you can turn the volume and see the number follow. It shows dB(C) with the setting Slow, as a meter from a shop does, for whatever is heard where the device is. It needs no Mac. <b>Average</b> and <b>Loudest</b> are since you opened it or tapped <b>Reset</b>. The cross closes it, and then it no longer listens. Nothing is recorded.</p>
 <p>Under the number stands how well this model is known. So far an iPhone 15 Pro and an iPad Pro 11-inch (M4) have been held beside a calibrated microphone. Others say <b>About</b> and may be several dB off. You can <a href="#umik">calibrate yours once with a UMIK-1</a>. If you have a sound level meter instead, tap <b>Calibrate</b>, then <b>More ways to calibrate</b>, and hold the meter beside the device. <b>Play the Noise</b> plays about ten seconds where a sound with EarPerfect is on; read the meter meanwhile, and enter its number before or afterwards. A room you have measured is not changed by this. Without a Mac, play another steady noise and enter the number while it plays. The device keeps the difference, also for <a href="#measure">measuring a room</a>; a room this device has measured before should be measured again after that.</p>
 <p>The microphone in an iPhone hears less of the deepest bass. HifiHome makes up for most of it, but with very heavy bass the number can be a little low. The UMIK-1 can calibrate that too.</p>
+<h4 id="knob-and-meter">The knob and the meter side by side</h4>
+<p>In a room that is measured, with MacService 0.26, the meter also shows what the volume knob says just then. Play music with some bass, and after 15 seconds it tells whether the two agree, how much they differ, and in which part of the sound most of it lies. <b>Correct the Knob</b> makes the knob go by what the microphone hears. It is there only when the microphone is a UMIK-1, or has had its bass calibrated with one. EarPerfect and the volume are not changed by it. Sit where you listen, and let nobody talk meanwhile.</p>
 <h4 id="umik">Calibrate your iPhone or iPad with a UMIK-1</h4>
 <p>If your model is not known yet, you can calibrate its own microphone with miniDSP's measuring microphone UMIK-1. You do it once, and need no UMIK-1 afterwards.</p>
 <ol>
@@ -358,23 +411,28 @@ amplifier with a volume knob no higher than you need.</li>
 </ul>
 
 <h2 id="airplay">A hi-fi with AirPlay</h2>
-<p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. This needs MacService 0.18, and what is said of the volume here holds from 0.24.</p>
-<div class="pictures"><figure><img src="pictures/manual-output-add.jpg" width="736" height="1600" alt="A new output under Add Device"><figcaption>A new output under Add Device</figcaption></figure><figure><img src="pictures/manual-guide-airplay.jpg" width="736" height="1600" alt="What to do first"><figcaption>What to do first</figcaption></figure></div>
+<p>Is your hi-fi reached with AirPlay, such as an amplifier, a streamer or an Apple TV connected to it? Then the Mac can play to it without a cable. It gets a tab of its own, in the same way as headphones, with the volume, your sounds, <a href="#earperfect">EarPerfect</a> and the needles. You choose the hi-fi in HifiHome. This part is for MacService 0.25; <a href="#airplay-older">with an older one</a> you choose it on the Mac.</p>
+<div class="pictures"><figure><img src="pictures/manual-airplay.jpg" width="736" height="1600" alt="The tab, with the hi-fi it plays to"><figcaption>The tab, with the hi-fi it plays to</figcaption></figure><figure><img src="pictures/manual-airplay-receivers.jpg" width="736" height="1600" alt="Which ones can be chosen on the tab"><figcaption>Which ones can be chosen on the tab</figcaption></figure></div>
 <ol>
-<li>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi. Turn the volume there down low.</li>
-<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay, headphones or a DAC</b> under <b>On the Mac</b>. <b>AirPlay</b> is chosen already. The guide goes on when it sees that the hi-fi is chosen on the Mac, which may take some seconds.</li>
-<li>Choose what plays there. With Roon, its zone is <b>System Output</b> of the Mac, without <a href="#exclusive">Exclusive Mode</a>.</li>
+<li>Once, on the Mac: click HifiHome's icon at the top of the screen, then <b>More</b>, <b>First Steps</b> and <b>Add “HifiHome”…</b>. The Mac asks for its password, and all sound stops for a moment. The Mac now has a sound output called HifiHome.</li>
+<li>In HifiHome, tap the gear, then <b>Add Device</b>, and <b>AirPlay, headphones or a DAC</b> under <b>On the Mac</b>. Choose your hi-fi in the list.</li>
+<li>Choose what plays there. With Roon, turn on <b>HifiHome</b> under Settings, Audio in Roon and choose its zone, without <a href="#exclusive">Exclusive Mode</a>.</li>
 </ol>
-<p><b>There is one volume.</b> The knob, the slider under Sound on the Mac and the Mac's volume keys turn the same one, in per cent. The first time it is no higher than 40 %. After that it stands where you left it, and HifiHome never turns it up by itself.</p>
+<p><b>More than one?</b> Tap <b>Plays to</b> on the tab to choose another. Those you turn on in Setup, on the tab's page under <b>Plays to</b>, are in the list. New ones are off until you turn them on.</p>
+<p><b>There is one volume,</b> the hi-fi's own for AirPlay, in per cent. Each hi-fi has its own: the first time it is 40 %, and after that it stands where you left it. HifiHome never turns it up by itself.</p>
 <p><b>No sound?</b> Turn it up slowly. How loud a per cent is depends on the hi-fi, and with some the lower half is silent. The needles move all the same, since they show the music before the volume. Look also at the hi-fi's chosen input, and at a volume that comes after it.</p>
+<p><b>The Mac's volume keys</b> turn the hi-fi too when <b>HifiHome</b> is chosen under Sound on the Mac. All of the Mac's sound then goes to the hi-fi, through the tab's sound. While the tab is off, that output is silent. If you choose another output on the Mac, only what you chose for the tab goes to the hi-fi, and the Mac's own sounds stay on the Mac.</p>
 <ul>
-<li>It plays only while your hi-fi is chosen under Sound on the Mac, and then all of the Mac's sound goes there. If something else is chosen, the tab says <b>Choose your hi-fi under Sound on the Mac</b>. Choose it again, and the music comes back, never louder than you had it.</li>
-<li>HifiHome shows it as AirPlay, whichever hi-fi you have chosen.</li>
-<li><b>Not for a DAC at full output that goes straight to the power amplifiers</b>, with the volume before it. AirPlay would then go past that volume, and the Mac's other sounds too. Without HifiHome the Mac plays there with the same AirPlay volume.</li>
-<li>If the unit has a tab already, such as a miniDSP SHD, use the AirPlay tab for the volume while AirPlay plays there. It turns the unit's own volume, which may stay where AirPlay left it. Look at it before you play something else on the unit.</li>
+<li><b>Leave off a DAC at full output that goes straight to the power amplifiers</b>, with the volume before it. AirPlay would go past that volume. HifiHome can only turn a hi-fi that follows AirPlay's volume.</li>
+<li>If the unit has a tab already, such as a miniDSP SHD, use the AirPlay tab for the volume while AirPlay plays there. The unit may stay at the volume AirPlay left it at. Look at it before you play something else on it.</li>
+<li>If the volume is turned on the hi-fi itself, HifiHome does not see it.</li>
+<li>The hi-fi is taken when music starts, and let go after five minutes of silence, so that others can use it.</li>
+<li>An Apple TV must be <a href="#appletv">added as a device</a> first. One that asks for a password for AirPlay cannot be used.</li>
 <li>It is stereo at 44.1 kHz, and is heard about two seconds late. So it is for music, not for film, and a new sound is heard as late.</li>
 <li>EarPerfect follows the volume, but less exactly than elsewhere, since a step is not as large on every hi-fi. Tap <b>Bass sounds right at this level</b> once. If another hi-fi is chosen, EarPerfect waits until you have tapped it again.</li>
 </ul>
+<h3 id="airplay-older">Without “HifiHome” on the Mac, or with MacService 0.18 to 0.24</h3>
+<p>On the Mac, open Control Center, tap <b>Sound</b> and choose your hi-fi, with the volume there down low. Then add it in HifiHome as above. It plays only while the hi-fi is chosen there, and all of the Mac's sound goes to it. HifiHome shows it as AirPlay, whichever you have chosen. The knob is the Mac's own volume from 0.24.</p>
 <p><b>A plug-in that needs a licence</b> is activated in its own window. On the Mac, click HifiHome's icon at the top of the screen, choose <b>More</b>, then <b>Plug-ins</b>, and <b>Open</b> beside it. This needs MacService 0.22.</p>
 
 <h2 id="filters">Filters for your speakers</h2>
@@ -444,7 +502,7 @@ HifiHome found the Trinnov itself.</p>
 <p>Is <b>Sync Library</b> on for Music, on the Mac and on the iPhone or iPad? Has the Mac asked whether Music may be controlled? You find the answer in the
 Mac's System Settings, under Privacy &amp; Security, Automation.</p>
 <h3>No sound from the Mac through the plug-ins</h3>
-<p>The line under the needles says what is wrong, or what it waits for. <b>Mac status</b>, in Setup under <b>Mac</b>, shows more. Tap <b>SOUND</b> and choose <b>Off</b> to hear the programs without the plug-ins.</p>
+<p>The line under the needles says what is wrong, or what it waits for. <b>Mac status</b>, in Setup under <b>Mac</b>, shows more. Tap <b>SOUND</b> and choose <b>Straight to</b> your output to hear the programs <a href="#past">past HifiHome</a>.</p>
 <h3>Roon plays, but the needles stand still or the volume does nothing</h3>
 <p>Then Roon most likely plays straight to the output. See <a href="#exclusive">Roon's Exclusive Mode</a>.</p>
 <h3>The sound is too loud or too quiet</h3>
@@ -473,6 +531,10 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.93:</b> With MacService 0.28 and a UMIK-1, HifiHome suggests <a href="#correction">a correction</a>: cuts for <a href="#bass">notes that ring in the room</a>, and a filter for <a href="#speakers">the speakers themselves</a>.</li>
+<li><b>1.92:</b> With MacService 0.27, you can hear <a href="#past">whether HifiHome changes anything</a>: without filters, and past HifiHome, with one tap between them.</li>
+<li><b>1.91:</b> With MacService 0.26, an iPhone or iPad shows <a href="#response">the response</a> of the speakers and the room, also <a href="#with-and-without">with and without</a> what the sound does. The volume knob tells better how loud it plays in the room, and <a href="#knob-and-meter">the meter shows the knob's number beside its own</a>.</li>
+<li><b>1.90:</b> With MacService 0.25, the hi-fi for <a href="#airplay">AirPlay</a> is chosen in HifiHome, each with its own volume. A miniDSP SHD shows its volume also when it cannot be turned.</li>
 <li><b>1.89:</b> In <a href="#adjust">Adjust</a>, <b>Show</b> puts a setting under the volume knob, and what stands there shows what a tap does. <b>Up next</b> and <b>Library</b> have their names in the players where there is room.</li>
 <li><b>1.88:</b> With MacService 0.24, the volume over <a href="#airplay">AirPlay</a> is one: the knob, in per cent, and the Mac's own.</li>
 <li><b>1.87:</b> One guide <a href="#measure">measures a room</a> and calibrates the microphone, checks that all is ready and says when the volume is right. With MacService 0.23, the room's bass counts in the number in the volume knob.</li>
