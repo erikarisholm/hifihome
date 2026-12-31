@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.94. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.95. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -224,6 +224,8 @@ u&#8209;BACCH. Any effect of the type Audio Unit (AU) can be used. The plug-ins 
 <li>For <a href="#headphones">headphones</a>, <b>Straight</b> can be chosen only where the volume is the Mac's own. Elsewhere it would be at full level.</li>
 </ul>
 <p>To switch the sound in HifiHome off for good, use the switch <b>Sound through HifiHome</b> in MacService on the Mac. Before MacService 0.27 the list has <b>Off</b> in place of these two.</p>
+<h3 id="sound-for-a-room">A sound for each room and pair of speakers</h3>
+<p>A sound holds what you want corrected in one room, with one pair of speakers: the plug-ins and filters for them, the cuts in the bass, and how you like it there. So give it a name that says what it is for, such as “Living room” or “Living room, late”. For another room or other speakers, tap <b>Add Sound</b> and make a new one. What was measured in one room is wrong in another.</p>
 <h3>Let the sound follow the room</h3>
 <p>In Setup, tap the device, then the input that plays the Mac's sound, and choose its <b>Sound</b>. When you choose that input in HifiHome, its sound is turned
 on. In the list it is marked <b>usual here</b>. You can still choose another; it stays until you choose the input again.</p>
@@ -280,10 +282,15 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <ol>
 <li>In <b>Adjust</b> on the tab of the device you listen to, find <b>Response</b> and tap <b>Measure the Response</b>. If you have a <a href="#umik">UMIK-1</a>, plug it in first.</li>
 <li>The first page checks that all is ready. Tap <b>Continue</b>.</li>
-<li>Sit where you listen. Turn the volume with − and + on the page until it says <b>Good</b>, and tap <b>Measure</b>.</li>
-<li>Hold still for half a minute. The tone comes from the left speaker, the right, and the left once more. The last one tells whether something moved meanwhile.</li>
+<li>Put the microphone where your head is when you listen, on a stand if you have one, and move aside. Otherwise hold it there at arm's length. Your body, a hand or the back of the sofa close to it sends the sound back, and leaves dips in the treble that are not the room's.</li>
+<li>Turn the volume with − and + on the page until it says <b>Good</b>, and tap <b>Measure</b>.</li>
+<li>Keep still for half a minute. The tone comes from the left speaker, the right, and the left once more. The last one tells whether something moved meanwhile. With MacService 0.30 it is softer, to find out whether something turns the volume by itself.</li>
 </ol>
 <p><b>Fine</b>, <b>Normal</b> and <b>Smooth</b> choose how much the curve is evened out. 0 dB is the middle of the curve and says nothing about how loud it plays. In every room the curve goes up and down a good deal in the bass. Where the room was too loud for the deepest tones, the curve begins higher up, and the page says so. With a UMIK-1 the curve is as exact as its calibration file. The device's own microphone is good for comparing the left speaker with the right.</p>
+<h4 id="how-it-was-heard">How it was heard</h4>
+<div class="pictures beside"><figure><img src="pictures/manual-response-how.jpg" width="700" height="1522" alt="What was checked while the tone played"><figcaption>What was checked while the tone played</figcaption></figure></div>
+<p>Under the curve stands what was checked: the microphone and its calibration file, whether something turned the volume by itself, whether sound was lost on the Mac or on the way, and whether something moved. A curve where something went wrong is shown with the reason, and is not kept. If it says <b>Something turns the volume</b>, look for an automatic or night volume in your processor or speakers, turn it off and measure again. No correction is made from such a measurement.</p>
+<p><b>Share for REW</b> gives the curves as text, a file for each speaker, not smoothed. In REW they are read with <b>File</b>, <b>Import</b>, <b>Import Frequency Response</b>, so that they can be held against a measurement made there. Use the same place, the same volume and the same settings in your processor, and the same smoothing on both. The level in the files is made up; only the shape counts.</p>
 <h4 id="with-and-without">With and without</h4>
 <div class="pictures beside"><figure><img src="pictures/manual-with-and-without.jpg" width="736" height="1600" alt="The response with and without the filter"><figcaption>The response with and without the filter</figcaption></figure></div>
 <p>If the sound has plug-ins, a filter or Harman Tilt switched on, <b>Measure With and Without</b> measures twice, without you moving: first the speakers and the room alone, then with all that the sound does. So you see what your filter really does where you sit. The two curves are laid on each other, since a filter often plays a little softer. <b>Filter only</b> takes the Harman Tilt out again, by calculation, and <b>Filter and tilt</b> shows it as it is heard. The dashed line is what the tilt adds. If you have chosen a target curve in a room correction of your own, it is seen in both curves, and is no fault. EarPerfect rests meanwhile, since it goes by music.</p>
@@ -296,12 +303,13 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>In most rooms a few deep notes go on for a second after the others have stopped, and the bass sounds slow. A narrow cut makes such a note both softer and shorter.</p>
 <ol>
 <li>Plug in the UMIK-1. In <b>Adjust</b> on the tab of the device you listen to, find <b>Correction</b> and tap <b>Make a Correction</b>. Beside <b>Bass</b>, tap <b>Measure</b>.</li>
-<li>Sit where you listen, and set the volume with − and + until it says <b>Good</b>.</li>
+<li>Put the microphone where your head is when you listen, and set the volume with − and + until it says <b>Good</b>.</li>
 <li>Measure three places: your seat, and half a metre to each side. For a sofa, tap <b>Add a Place</b>. Bass differs from seat to seat, and a cut is suggested only if it helps in all of them.</li>
-<li>The page shows each note that rings, for how long, and about how long with the cut. Switch off those you do not want, and tap <b>Save</b>. You hear it at once.</li>
+<li>The page shows each note that rings, for how long, and about how long with the cut. Where it says <b>Little to cut</b>, no note would become much shorter, and the cut only evens out a peak. Switch off those you do not want, and tap <b>Save</b>. You hear it at once.</li>
 </ol>
 <p>HifiHome only cuts, by at most 8 dB. Holes in the curve are never filled, since the sound cancels itself there. How long a note will ring is calculated; <b>Measure With and Without</b> shows what it really became, and how each note dies away.</p>
-<p>In Adjust, <b>Correction</b> can be switched off and on, and so can each cut. It belongs to the sound, for the room you measured, and rests in headphones and other outputs. <b>Remove the Bass Cuts</b> takes it out of the sound.</p>
+<p>In Adjust, <b>Correction</b> can be switched off and on, and so can each cut. <b>Remove the Bass Cuts</b> takes it out of the sound.</p>
+<p>A correction is part of the sound you made it in, and is heard in every room where you play that sound. It rests only in headphones and other outputs on the Mac. So keep <a href="#sound-for-a-room">a sound for each room</a>.</p>
 <h4 id="speakers">Speakers: phase and peaks</h4>
 <p>This makes a filter that lines up the treble and the bass of each speaker in time, and cuts its peaks. The microphone stands close to the speaker, so the room is mostly left out. The filter plays in <b>Convolver</b>, as <a href="#filters">other filters</a> do.</p>
 <ol>
@@ -531,6 +539,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.95:</b> <a href="#how-it-was-heard">How it was heard</a> stands under each response, and the curves can be shared for REW. With MacService 0.30, a volume that turns by itself is found.</li>
 <li><b>1.94:</b> With MacService 0.29, <a href="#airplay">AirPlay</a> has the right volume from the first sound also on a miniDSP SHD, and the Mac tells what is put where before it asks for its password.</li>
 <li><b>1.93:</b> With MacService 0.28 and a UMIK-1, HifiHome suggests <a href="#correction">a correction</a>: cuts for <a href="#bass">notes that ring in the room</a>, and a filter for <a href="#speakers">the speakers themselves</a>.</li>
 <li><b>1.92:</b> With MacService 0.27, you can hear <a href="#past">whether HifiHome changes anything</a>: without filters, and past HifiHome, with one tap between them.</li>
