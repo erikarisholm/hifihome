@@ -25,7 +25,7 @@
 <img class="icon" src="pictures/icon.png" width="360" height="360" alt="">
 <h1>HifiHome</h1>
 <p class="lead">The volume, the music and the sound of your whole hi-fi, from your iPhone or iPad.</p>
-<div class="buttons"><a class="button" href="manual.html">Read the manual</a><a class="button second" href="#together">See how it fits together</a></div>
+<div class="buttons"><a class="button" href="manual.html">Read the manual</a><a class="button second" href="#measure">Measure your room</a><a class="button second" href="#together">See how it fits together</a></div>
 <p class="quiet">For Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. HifiHome is being tested and is not in the App Store yet.</p>
 </div>
 <div class="phones"><img class="phone" src="pictures/front-cinema.jpg" width="791" height="1500" alt="The tab of a home cinema: the volume, the sound with its controls and needles, and a song from Roon"><img class="phone" src="pictures/front-headphones.jpg" width="800" height="1500" alt="The tab of the headphones, with another song from Roon"></div>
@@ -96,6 +96,59 @@ HifiHome brings their settings to the listening place, and you hear every change
 </div>
 </section>
 
+<section class="band center" id="measure">
+<h2>Your room, measured from your sofa</h2>
+<p class="lead">Your iPhone or iPad listens while the Mac plays a tone. You see what the speakers and the room do to the sound, and HifiHome suggests what to correct. <span class="needs">with a Mac</span></p>
+</section>
+
+<section class="row">
+<div class="example"><img class="phone" src="pictures/front-response.jpg" width="736" height="1020" alt="The response of the left and the right speaker, a simulated example"><p class="quiet">A simulated example</p></div>
+<div>
+<h2>See the response</h2>
+<p>In half a minute you have a curve for each speaker, from 20 Hz to 20 kHz, as it is where you sit. Measure with and without your filters, and see what they really do.</p>
+<p>Plug miniDSP's measuring microphone UMIK&#8209;1 into the iPhone or iPad for the most exact curve. The device's own microphone is good for comparing left with right.</p>
+<p>HifiHome also checks the measurement itself: whether something moved, turned the volume or lost sound on the way. <a href="manual.html#response">How to measure</a></p>
+</div>
+</section>
+
+<section class="row">
+<div class="example"><img class="phone" src="pictures/front-bass.jpg" width="736" height="1100" alt="Two notes that ring, and a cut for each, a made-up example"><p class="quiet">A simulated example</p></div>
+<div>
+<h2>Stop the notes that ring</h2>
+<p>In most rooms a few deep notes go on long after the others have stopped, and the bass sounds slow. HifiHome finds them and suggests a narrow cut for each, so that the note gets both softer and shorter.</p>
+<ul>
+<li>It only cuts. Holes are never filled, since the sound cancels itself there.</li>
+<li>A cut is suggested only when it helps in every place you measured.</li>
+<li>A target curve you have chosen in a Trinnov or anywhere else is kept. It works without a room correction too.</li>
+</ul>
+<p>Needs a UMIK&#8209;1. <a href="manual.html#bass">How the bass is corrected</a></p>
+</div>
+</section>
+
+<section class="band" id="speakers">
+<h2>Correct the speaker, not the room</h2>
+<p>In many speakers the bass and the treble do not arrive quite together. Measured close up, where the room is mostly left out, HifiHome makes a FIR filter that lines them up in time and cuts peaks that are there to the sides too.
+The Mac tests the filter on measurements it was not made from, and tells how that went.</p>
+<div class="two">
+<div class="card"><img src="pictures/speaker-timing.svg" width="370" height="300" alt="Before the filter the lower notes come about 0.3 milliseconds after the treble. With it, all come together."></div>
+<div class="card"><img src="pictures/speaker-level.svg" width="370" height="300" alt="With the filter the peaks near 900 and 5500 hertz are lower."></div>
+</div>
+<p class="quiet">A simulated example, in a place the filter was not made from. The peak near 9 kHz is left, since it is there only straight ahead. The curves of real speakers are less tidy.</p>
+<p>Needs a UMIK&#8209;1, and the free plug-in Convolver on the Mac. <a href="manual.html#speakers">How the speakers are corrected</a></p>
+</section>
+
+<section class="band" id="guides">
+<h2>A guide for each step</h2>
+<p>You need no measuring program and no knowledge of acoustics. One page at a time says what to do and why, and goes on when all is ready. If something goes wrong, it says what, and you try again.</p>
+<div class="four">
+<div><img class="phone" src="pictures/manual-guide-place.jpg" width="736" height="1600" alt="The guide for somebody new asks where the Mac plays"><h3>Get started</h3><p>Connect the Mac, choose where it plays and what you play.</p></div>
+<div><img class="phone" src="pictures/manual-measure.jpg" width="736" height="1600" alt="The guide says that the volume is good"><h3>Measure how loud it plays</h3><p>The volume knob then tells about how loud the music is in the room.</p></div>
+<div><img class="phone" src="pictures/manual-response-how.jpg" width="700" height="1522" alt="Four things were checked while the tone played"><h3>Trust the curve</h3><p>What was checked stands under each measurement.</p></div>
+<div><img class="phone" src="pictures/manual-speaker.jpg" width="736" height="1600" alt="The guide says where to put the microphone"><h3>Correct the speakers</h3><p>The Mac says where the microphone goes next, and stops when it knows enough.</p></div>
+</div>
+<p class="quiet">Measuring and correcting is new in HifiHome 1.95 with MacService, and not everybody who tests HifiHome has it yet. The curves have not been compared with another measuring program so far, and the guide for the speakers has not been tried on real ones.</p>
+</section>
+
 <section class="band">
 <h2>More room on an iPad</h2>
 <p>On its side, an iPad has the device and its sound on the left, and the music on the right.</p>
@@ -116,6 +169,7 @@ HifiHome brings their settings to the listening place, and you hear every change
 <ul>
 <li>Apple Music and Apple TV</li>
 <li>Your plug-ins, the needles, and headphones with a tab and an EQ of their own</li>
+<li><a href="#measure">Measuring the room</a>, and correction of the bass and the speakers with a UMIK&#8209;1</li>
 <li>Your shortcuts as buttons, such as one for the blinds in Apple Home</li>
 <li>One setup for all the iPhones and iPads at home</li>
 </ul>
@@ -147,7 +201,7 @@ Roon and Apple Music through Dante Virtual Soundcard, Roon to headphones connect
 
 <section class="band">
 <h2>No equipment at hand?</h2>
-<p>The app has a demo with a made-up Trinnov, miniDSP SHD and Roon. The devices and the music in the pictures here are made up too.</p>
+<p>The app has a demo with a made-up Trinnov, miniDSP SHD and Roon. The devices, the music and the measurements in the pictures here are made up too.</p>
 </section>
 
 <section class="band">
