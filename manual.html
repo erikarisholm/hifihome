@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 1.95. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 1.96. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -278,7 +278,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>Below 40 dB it says only that, for then the room's own sounds count as much. The line is gone in silence, while the sound is muted or dimmed, in a room that is not measured, and while the input plays something other than the Mac's sound. Headphones and a hi-fi with AirPlay do not have it. It holds as long as nothing after your device is changed, such as the volume of an amplifier; if it is, measure again.</p>
 <h3 id="response">See what the room does to the sound: the response</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-response.jpg" width="736" height="1600" alt="The response of the left and the right speaker"><figcaption>The response of the left and the right speaker</figcaption></figure></div>
-<p>An iPhone or iPad can show a curve of what your speakers and the room do to the sound where you sit, from 20 Hz to 20 kHz. The Mac plays a tone that rises through all frequencies, and the device listens. It is for speakers in a room, and needs MacService 0.26.</p>
+<p>An iPhone or iPad can show a curve of what your speakers and the room do to the sound where you sit, from 20 Hz to 20 kHz. The Mac plays a tone that rises through all frequencies, and the device listens. It is for speakers in a room, and needs MacService 0.26. You need no REW for it, but can <a href="#share-for-rew">look at the measurement there afterwards</a>.</p>
 <ol>
 <li>In <b>Adjust</b> on the tab of the device you listen to, find <b>Response</b> and tap <b>Measure the Response</b>. If you have a <a href="#umik">UMIK-1</a>, plug it in first.</li>
 <li>The first page checks that all is ready. Tap <b>Continue</b>.</li>
@@ -290,11 +290,21 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <h4 id="how-it-was-heard">How it was heard</h4>
 <div class="pictures beside"><figure><img src="pictures/manual-response-how.jpg" width="700" height="1522" alt="What was checked while the tone played"><figcaption>What was checked while the tone played</figcaption></figure></div>
 <p>Under the curve stands what was checked: the microphone and its calibration file, whether something turned the volume by itself, whether sound was lost on the Mac or on the way, and whether something moved. A curve where something went wrong is shown with the reason, and is not kept. If it says <b>Something turns the volume</b>, look for an automatic or night volume in your processor or speakers, turn it off and measure again. No correction is made from such a measurement.</p>
-<p><b>Share for REW</b> gives the curves as text, a file for each speaker, not smoothed. In REW they are read with <b>File</b>, <b>Import</b>, <b>Import Frequency Response</b>, so that they can be held against a measurement made there. Use the same place, the same volume and the same settings in your processor, and the same smoothing on both. The level in the files is made up; only the shape counts.</p>
+<h4 id="share-for-rew">Measure without REW, look in REW afterwards</h4>
+<p>HifiHome measures by itself, so REW need not run, or even be there, while you measure. If you want to look further, REW can open the measurement afterwards, on any computer. <b>Share for REW</b> stands under a measurement you have just made, and gives one file of REW's own kind (.mdat).</p>
+<ol>
+<li>Tap <b>Share for REW</b>, and send the file to the computer with REW.</li>
+<li>Open it in REW. All that was measured comes up with names: left, right, and the left once more as a control, and the same three again if you measured with and without. The level, the phase and the polarity are in it.</li>
+</ol>
+<p>The calibration file goes along inside, and REW takes it off itself. So choose <b>no</b> calibration file in REW. With a UMIK-1 the level is dB SPL, as loud as the tone really was. Without one, or if the device did not let its volume be set, the level is relative, and the notes of each measurement say so. Time zero is the loudest place.</p>
+<p>A measurement you open later with <b>See the Curve</b> has only the curves, as text. Read them in REW with <b>File</b>, <b>Import</b>, <b>Import Frequency Response</b>. To hold anything against a measurement made in REW, use the same place, the same volume and the same settings in your processor, and the same smoothing on both.</p>
+<h4 id="save-measurement">Save a measurement</h4>
+<p>The device keeps only the last measurement of each room. To keep one, give it a name under the curve and tap <b>Save Measurement</b>. It is saved on the Mac with the time it was made, the preset and the volume of your device, and how it was heard. Name it by what you changed, such as <i>Living room, left sub only</i>. The one you see with <b>See the Curve</b> can be saved too, but only the curves. This needs MacService 0.31.</p>
+<p>On the Mac they lie in the folder <b>HifiHome Measurements</b> in your home folder: a folder for each, with the date, the time and the name. In it are the curves as text for REW, one file with all of it for REW (.mdat), and a file with all the numbers. Nothing is ever replaced. What you no longer want, you delete in the Finder.</p>
 <h4 id="with-and-without">With and without</h4>
 <div class="pictures beside"><figure><img src="pictures/manual-with-and-without.jpg" width="736" height="1600" alt="The response with and without the filter"><figcaption>The response with and without the filter</figcaption></figure></div>
 <p>If the sound has plug-ins, a filter or Harman Tilt switched on, <b>Measure With and Without</b> measures twice, without you moving: first the speakers and the room alone, then with all that the sound does. So you see what your filter really does where you sit. The two curves are laid on each other, since a filter often plays a little softer. <b>Filter only</b> takes the Harman Tilt out again, by calculation, and <b>Filter and tilt</b> shows it as it is heard. The dashed line is what the tilt adds. If you have chosen a target curve in a room correction of your own, it is seen in both curves, and is no fault. EarPerfect rests meanwhile, since it goes by music.</p>
-<p>The last measurement of each room stays on the device that made it: tap <b>See the Curve</b>. The sound itself is forgotten as soon as the curve is made. Five numbers for what the room does to the bass and the rest go to your own Mac, so that the volume knob tells better <a href="#in-the-room">how loud it plays in the room</a>. That needs a UMIK-1, or a device whose bass is calibrated with one.</p>
+<p>The last measurement of each room stays on the device that made it: tap <b>See the Curve</b>. To keep more of them, <a href="#save-measurement">save them on the Mac</a>. The sound itself is forgotten as soon as the curve is made. Five numbers for what the room does to the bass and the rest go to your own Mac, so that the volume knob tells better <a href="#in-the-room">how loud it plays in the room</a>. That needs a UMIK-1, or a device whose bass is calibrated with one.</p>
 <h3 id="correction">Correct the bass and the speakers</h3>
 <div class="pictures"><figure><img src="pictures/manual-correction.jpg" width="736" height="1600" alt="The two parts of a correction"><figcaption>The two parts of a correction</figcaption></figure><figure><img src="pictures/manual-bass.jpg" width="736" height="1600" alt="Notes that ring, and a cut for each"><figcaption>Notes that ring, and a cut for each</figcaption></figure><figure><img src="pictures/manual-speaker.jpg" width="736" height="1600" alt="Where the microphone goes for each measurement"><figcaption>Where the microphone goes for each measurement</figcaption></figure></div>
 <p>HifiHome can suggest what to correct, from the same kind of measurement. There are two parts, and you can make one of them or both. Both need a <a href="#umik">UMIK-1</a> with its calibration file, and MacService 0.28. Only what plays through the Mac is corrected.</p>
@@ -317,7 +327,7 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>Put the UMIK-1 where the page says, as high as the tweeter and pointing at it. A stand is best. Set the volume and tap <b>Measure</b>.</li>
 <li>The Mac looks at each measurement and says where to measure next, and why. If one is not good enough, the page says what is wrong. <b>Skip This One</b> goes on to the next.</li>
 <li>When enough is measured, tap <b>Make the Filter</b>. The Mac also tests it on measurements it was not made from, and tells how that went.</li>
-<li>Tap <b>Put It in</b> and the name of the sound. A HifiHome filter that was there gives way; plug-ins of your own stay.</li>
+<li>Tap <b>Put It in</b> and the name of the sound. A HifiHome filter that was there gives way. If the sound has another filter in Convolver, the page names it: <b>Use Only the New Filter</b> takes it out of the sound, <b>Use Both</b> keeps it. Two filters for the same speakers would correct them twice. Other plug-ins stay.</li>
 </ol>
 <h3 id="meter">See how loud it plays: the sound level meter</h3>
 <div class="pictures beside"><figure><img src="pictures/manual-meter.jpg" width="736" height="1600" alt="The sound level meter under the volume knob"><figcaption>The sound level meter under the volume knob</figcaption></figure></div>
@@ -338,7 +348,10 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <p>This puts the level right, and the bass from 40 Hz. If the room is not quiet enough, or the speakers do not play that deep, less of the bass is calibrated, and below that it is still an estimate. For the bass the Mac needs MacService 0.21. A room this device has measured before should be measured again.</p>
 <p>You can do one without the other. <b>Only measure the room</b> leaves the calibration out. <b>More ways to calibrate</b> has only the calibration, without a room, and works without a Mac too, with a steady noise of your own; then only the level is put right.</p>
 <p>You can also leave the UMIK-1 plugged in. HifiHome then uses it in place of the device's own microphone, both here and when you <a href="#measure">measure a room</a>. It hears the bass far below 40 Hz too, so this is the most accurate way.</p>
-<p>HifiHome remembers which file belongs to which microphone, so you may have several. The serial number of the file in use stands under the number: see that it is the one on the microphone. Other measuring microphones are not known to HifiHome yet.</p>
+<h4 id="calibration-file">See or change the calibration file</h4>
+<p>With the UMIK-1 plugged in, the name of the file in use stands in the sound level meter, and on the page that comes before you measure a room, a response or a correction. Tap <b>Choose Another File</b> beside it to change it. It is saved at once, and the page says so. Nothing has to be calibrated for that, and your device's own calibration stays as it is.</p>
+<p>miniDSP has two files for each microphone, with the same serial number. The one with <b>90deg</b> in its name is for a microphone that points at the ceiling, the other for one that points at the speakers. The difference is in the treble. For the phase and peaks of the speakers, use the one without 90deg.</p>
+<p>HifiHome remembers which file belongs to which microphone, so you may have several. See that the serial number in the file is the one on the microphone. Other measuring microphones are not known to HifiHome yet.</p>
 <h3 id="tilt">More bass and less treble: Harman Tilt</h3>
 <p>The tilt is a part of a sound, as the plug-ins are, and works in every channel. HifiHome makes it itself, so there is nothing to install.</p>
 <ol>
@@ -545,6 +558,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>1.96:</b> With MacService 0.31, a response can be <a href="#save-measurement">saved on the Mac</a> under a name. The <a href="#calibration-file">calibration file</a> of a UMIK-1 is seen by name and changed wherever it is used. A response can be <a href="#share-for-rew">opened in REW</a> as a file of its own kind.</li>
 <li><b>1.95:</b> <a href="#how-it-was-heard">How it was heard</a> stands under each response, and the curves can be shared for REW. With MacService 0.30, a volume that turns by itself is found.</li>
 <li><b>1.94:</b> With MacService 0.29, <a href="#airplay">AirPlay</a> has the right volume from the first sound also on a miniDSP SHD, and the Mac tells what is put where before it asks for its password.</li>
 <li><b>1.93:</b> With MacService 0.28 and a UMIK-1, HifiHome suggests <a href="#correction">a correction</a>: cuts for <a href="#bass">notes that ring in the room</a>, and a filter for <a href="#speakers">the speakers themselves</a>.</li>
