@@ -113,9 +113,9 @@ HifiHome brings their settings to the listening place, and you hear every change
 <div class="example"><img class="phone" src="pictures/front-response.jpg" width="736" height="1020" alt="The response of the left and the right speaker, a simulated example"><p class="quiet">A simulated example</p></div>
 <div>
 <h2>See the response</h2>
-<p>In half a minute you have a curve for each speaker, from 20 Hz to 20 kHz, as it is where you sit. Measure with and without your filters, and see what they really do.</p>
+<p>In half a minute you have a curve for each speaker, from 20 Hz to 20 kHz, as it is where you sit. Measure with and without your filters, and see what they really do, to the level and to the timing.</p>
 <p>Plug miniDSP's measuring microphone UMIK&#8209;1 into the iPhone or iPad for the most exact curve. The device's own microphone is good for comparing left with right.</p>
-<p>HifiHome also checks the measurement itself: whether something moved, turned the volume or lost sound on the way. <a href="manual.html#response">How to measure</a></p>
+<p>HifiHome also checks the measurement itself: whether something moved, or sound was lost on the way. <a href="manual.html#response">How to measure</a></p>
 </div>
 </section>
 
@@ -156,6 +156,13 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <div class="card"><img src="pictures/speaker-level.svg" width="370" height="300" alt="With the filter the peaks near 900 and 5500 hertz are lower."></div>
 </div>
 <p class="quiet">A simulated example, in a place the filter was not made from. The peak near 9 kHz is left, since it is there only straight ahead. The curves of real speakers are less tidy.</p>
+<div class="two">
+<div class="card"><img src="pictures/front-measured.jpg" width="522" height="466" alt="Timing, measured where you sit: dashed without the filter, and nearly flat with it. A simulated example."><p class="quiet">A simulated example</p></div>
+<div class="card"><h3>Before and after, as measured</h3>
+<p>A calculation is not enough. Measure from the sofa with and without the filter, and its page shows both: what it should do, and what it became. You see the level and the timing, for left and right.</p>
+<p>The page also says which sounds use the filter. If you change the filter later, it tells you that the measurement is from before.</p>
+<p><a href="manual.html#filter-page">The filter's page</a></p></div>
+</div>
 <p><b>Tried on real speakers:</b> we have gone through the whole guide with one pair, in one living room, and then measured from the sofa with and without the filter. The level changed as calculated, within about 0.2 dB on average. The notes around 2 kHz, which came late, came more than a millisecond earlier. Other speakers and rooms may turn out differently.</p>
 <p>Needs a UMIK&#8209;1, and the free plug-in Convolver on the Mac. <a href="manual.html#speakers">How the speakers are corrected</a></p>
 </section>
@@ -166,10 +173,10 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <div class="four">
 <div><img class="phone" src="pictures/manual-guide-place.jpg" width="736" height="1600" alt="The guide for somebody new asks where the Mac plays"><h3>Get started</h3><p>Connect the Mac, choose where it plays and what you play.</p></div>
 <div><img class="phone" src="pictures/manual-measure.jpg" width="736" height="1600" alt="The guide says that the volume is good"><h3>Measure how loud it plays</h3><p>The volume knob then tells about how loud the music is in the room.</p></div>
-<div><img class="phone" src="pictures/manual-response-how.jpg" width="736" height="1600" alt="Four things were checked while the tone played"><h3>Trust the curve</h3><p>What was checked stands under each measurement.</p></div>
+<div><img class="phone" src="pictures/manual-response-how.jpg" width="736" height="1600" alt="What was checked while the tone played"><h3>Trust the curve</h3><p>What was checked stands under each measurement.</p></div>
 <div><img class="phone" src="pictures/manual-speaker.jpg" width="736" height="1600" alt="The guide says where to put the microphone"><h3>Correct the speakers</h3><p>The Mac says where the microphone goes next, and stops when it knows enough.</p></div>
 </div>
-<p class="quiet">Measuring and correcting is new, and not everybody who tests HifiHome has it yet. It needs MacService, and the guide for the speakers is described as it is in HifiHome 1.99 with MacService 0.32. We have held HifiHome's file for REW against a measurement made in REW itself, close to one speaker, with the same place and the same UMIK&#8209;1. Laid on each other and smoothed to 1/6 octave, the curves agreed within half a dB from 100 Hz up, and within about 1 dB in the bass. The polarity was the same, and from 100 Hz up the phase differed by less than 2 degrees on average. The <a href="#speakers">filter for the speakers</a> is measured with and without, on one pair of speakers. The cuts in the bass have not been checked by measuring like that yet.</p>
+<p class="quiet">Measuring and correcting is new, and not everybody who tests HifiHome has it yet. It needs MacService, and the guide for the speakers is described as it is in HifiHome 2.0 with MacService 0.33. We have held HifiHome's file for REW against a measurement made in REW itself, close to one speaker, with the same place and the same UMIK&#8209;1. Laid on each other and smoothed to 1/6 octave, the curves agreed within half a dB from 100 Hz up, and within about 1 dB in the bass. The polarity was the same, and from 100 Hz up the phase differed by less than 2 degrees on average. The <a href="#speakers">filter for the speakers</a> is measured with and without, on one pair of speakers. The cuts in the bass have not been checked by measuring like that yet.</p>
 </section>
 
 <section class="band">
