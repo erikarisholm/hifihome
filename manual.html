@@ -23,7 +23,7 @@
 <h1>HifiHome user manual</h1>
 <p>HifiHome is a remote for Trinnov and StormAudio processors, miniDSP devices and Apple TV, with music from Roon and Apple Music. It runs on iPhone and iPad with iOS or iPadOS 26 or
 newer, and on a Mac with Apple silicon. Apple TV, Apple Music, plug-ins and headphones need <a href="#mac">a Mac too</a>; the rest needs only the app.</p>
-<p class="quiet">For HifiHome 2.0. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
+<p class="quiet">For HifiHome 2.1. The number under the gear is the one you have. <a href="#new">What came when?</a> The devices and the music in the pictures are made up.</p>
 <div class="contents">
 <div><h3>The app</h3>
 <ul>
@@ -145,10 +145,10 @@ before it are skipped.</p>
 <h2 id="mac">Connect to the Mac</h2>
 <p>The remote for a processor, and Roon, need only the app. With HifiHome Core, a small program on a Mac that is always on, HifiHome can also play Apple Music, control an Apple TV,
 send the sound through plug-ins, play to headphones and run your shortcuts. Use one of these and leave the others, if you like.</p>
-<p class="quiet">HifiHome Core is called MacService in HifiHome 2.0 and earlier, so that is the name you see on the Mac and in the app until the next version. It is the same program. It is not Roon Core, which is Roon's own.</p>
+<p class="quiet">HifiHome Core is not Roon Core, which is Roon's own.</p>
 <p class="quiet">HifiHome Core is still being tested and cannot be downloaded yet.</p>
 <ol>
-<li>Open HifiHome Core on the Mac (<b>HifiHome MacService</b> in Applications, until the next version). Its first window has a few buttons, from the top down: turn it on, turn on <b>Sound through HifiHome</b>, and say yes when macOS asks.</li>
+<li>Open HifiHome Core on the Mac. Its first window has a few buttons, from the top down: turn it on, turn on <b>Sound through HifiHome</b>, and say yes when macOS asks.</li>
 <li>A new HifiHome finds the Mac in <a href="#guide">the guide</a>. In one you use already, tap the gear, then <b>Add Device</b>, and choose the Mac under <b>Found on your network</b>.</li>
 <li>Both screens show a number. If it is the same, choose <b>Accept Connection</b> on the Mac. Nobody there? Scan or type the code from
 <b>Connect a Device…</b> in HifiHome Core instead.</li>
@@ -320,14 +320,14 @@ on. In the list it is marked <b>usual here</b>. You can still choose another; it
 <li>The page shows each note that rings, for how long, and about how long with the cut. Where it says <b>Little to cut</b>, no note would become much shorter, and the cut only evens out a peak. Switch off those you do not want, and tap <b>Save</b>. You hear it at once.</li>
 </ol>
 <p>HifiHome only cuts, by at most 8 dB. Holes in the curve are never filled, since the sound cancels itself there. How long a note will ring is calculated; <b>Measure With and Without</b> shows what it really became, and how each note dies away.</p>
-<p>In Adjust, <b>Correction</b> can be switched off and on, and so can each cut. <b>Remove the Bass Cuts</b> takes it out of the sound.</p>
+<p>In Adjust, <b>Correction</b> can be switched off and on, and so can each cut. <b>Remove the Bass Cuts</b> takes it out of the sound. If a new measurement finds nothing to cut and the sound still has cuts from before, the result says so, and you can remove them there.</p>
 <p>A correction is part of the sound you made it in, and is heard in every room where you play that sound. It rests only in headphones and other outputs on the Mac. So keep <a href="#sound-for-a-room">a sound for each room</a>.</p>
 <h4 id="speakers">Speakers: phase and peaks</h4>
 <p>This makes a filter that can do two things: line up the treble and the bass of each speaker in time (<b>Phase</b>), and take down its <b>Peaks</b>. Both are measured, and you choose afterwards. The microphone stands close to the speaker, so the room is mostly left out. The filter plays in <b>Convolver</b>, as <a href="#filters">other filters</a> do.</p>
 <ol>
 <li>Beside <b>Speakers</b>, tap <b>Measure</b>. Choose what kind of speakers you have, how large they are, type how high the tweeter is in metres (such as 0.9), and give the filter a name.</li>
 <li>Put the UMIK-1 where the page says, as high as the tweeter and pointing at it. A stand is best. Set the volume and tap <b>Measure</b>.</li>
-<li>The Mac looks at each measurement and says where to measure next, and why. Each time you hear left, right and left. Only the speaker the page names counts, and the left is played twice to see that nothing moved. If a measurement is not good enough, the page says what is wrong. Keep the same volume the whole way. Two places may be measured once more, and the page says why: the left, to see how alike two measurements are, and the right where it was not like the left, to see whether that is the speaker or where the microphone stood. Those can be skipped. <b>Skip This One</b> goes on to the next.</li>
+<li>The Mac looks at each measurement and says where to measure next, and why. Each time you hear left, right and left. Only the speaker the page names counts, and the left is played twice to see that nothing moved. If a measurement is not good enough, the page says what is wrong. Keep the same volume the whole way. Two places may be measured once more, and the page says why: the left, to see how alike two measurements are, and the right where it was not like the left, to see whether that is the speaker or where the microphone stood. If the new one is like the left, the first one no longer counts (it needs HifiHome Core 0.34). Those can be skipped. <b>Skip This One</b> goes on to the next.</li>
 <li>The last place is where your head is when you listen, once for both speakers. What stands out close to a speaker is recommended for the filter only when it is heard there too. You can skip it. It needs HifiHome Core 0.32.</li>
 <li>When enough is measured, tap <b>Make the Filter</b>. The Mac also tests it on measurements it was not made from, and tells how that went.</li>
 <li>The page begins with <b>In short</b>: whether the timing is good, how many peaks are cut, and how alike left and right are. If one measurement was unlike the others, it is named there.</li>
@@ -572,6 +572,7 @@ own description and is not tried on such a model yet.</p>
 <h2 id="new">What came when</h2>
 <p>If your version is older than one of these, that part of the manual is not for you yet.</p>
 <ul>
+<li><b>2.1:</b> The program on the Mac is called <a href="#mac">HifiHome Core</a>, from its version 0.34. Before, it was called HifiHome MacService. It is the same program, with the same settings, and your devices stay connected. When a new measurement of <a href="#bass">the bass</a> finds nothing to cut, cuts from before can be taken out there.</li>
 <li><b>2.0:</b> <a href="#with-and-without">With and without</a> shows the timing too, and what was measured is kept on <a href="#filter-page">the filter's page</a>, which names the sounds that have the filter. A filter that sounds have can be deleted, with another in its place. Needs HifiHome Core 0.33.</li>
 <li><b>1.99.1:</b> The guide for <a href="#speakers">a filter for the speakers</a> says why a place is measured once more, and that it can be skipped. A coaxial speaker is no longer measured close up. The name you give the filter is remembered.</li>
 <li><b>1.99:</b> A measurement for <a href="#speakers">a filter for the speakers</a> is no longer given up when the other speaker is heard weakly beside a deep rumble in the room. All three tones are equally loud there.</li>
