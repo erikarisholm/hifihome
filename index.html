@@ -124,7 +124,7 @@ HifiHome brings their settings to the listening place, and you hear every change
 <p>You can use HifiHome just to measure, and correct nothing. You don't need REW for that, and no long USB cable to the chair. If you want to know more, take the measurement with you into REW, the free measuring program for computers.</p>
 <div class="three">
 <div class="card"><h3>The Mac plays</h3>
-<p>MacService plays the tone through your system, with or without your filters.</p></div>
+<p>HifiHome Core plays the tone through your system, with or without your filters.</p></div>
 <div class="card"><h3>The iPhone or iPad listens</h3>
 <p>With a UMIK&#8209;1 plugged in, you also see in REW how loud it really was, in dB SPL.</p></div>
 <div class="card"><h3>REW opens it all</h3>
@@ -176,7 +176,7 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <div><img class="phone" src="pictures/manual-response-how.jpg" width="736" height="1600" alt="What was checked while the tone played"><h3>Trust the curve</h3><p>What was checked stands under each measurement.</p></div>
 <div><img class="phone" src="pictures/manual-speaker.jpg" width="736" height="1600" alt="The guide says where to put the microphone"><h3>Correct the speakers</h3><p>The Mac says where the microphone goes next, and stops when it knows enough.</p></div>
 </div>
-<p class="quiet">Measuring and correcting is new, and not everybody who tests HifiHome has it yet. It needs MacService, and the guide for the speakers is described as it is in HifiHome 2.0 with MacService 0.33. We have held HifiHome's file for REW against a measurement made in REW itself, close to one speaker, with the same place and the same UMIK&#8209;1. Laid on each other and smoothed to 1/6 octave, the curves agreed within half a dB from 100 Hz up, and within about 1 dB in the bass. The polarity was the same, and from 100 Hz up the phase differed by less than 2 degrees on average. The <a href="#speakers">filter for the speakers</a> is measured with and without, on one pair of speakers. The cuts in the bass have not been checked by measuring like that yet.</p>
+<p class="quiet">Measuring and correcting is new, and not everybody who tests HifiHome has it yet. It needs HifiHome Core, and the guide for the speakers is described as it is in HifiHome 2.0 with HifiHome Core 0.33. We have held HifiHome's file for REW against a measurement made in REW itself, close to one speaker, with the same place and the same UMIK&#8209;1. Laid on each other and smoothed to 1/6 octave, the curves agreed within half a dB from 100 Hz up, and within about 1 dB in the bass. The polarity was the same, and from 100 Hz up the phase differed by less than 2 degrees on average. The <a href="#speakers">filter for the speakers</a> is measured with and without, on one pair of speakers. The cuts in the bass have not been checked by measuring like that yet.</p>
 </section>
 
 <section class="band">
@@ -195,7 +195,7 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <li>iPhone, iPad, or a Mac with Apple silicon</li>
 </ul>
 <p class="quiet"><a href="#devices">Which models</a></p></div>
-<div class="card"><h3>With MacService on a Mac that is always on</h3>
+<div class="card"><h3>With HifiHome Core on a Mac that is always on</h3>
 <ul>
 <li>Apple Music and Apple TV</li>
 <li>Your plug-ins, the needles, and headphones with a tab and an EQ of their own</li>
@@ -203,14 +203,15 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <li>Your shortcuts as buttons, such as one for the blinds in Apple Home</li>
 <li>One setup for all the iPhones and iPads at home</li>
 </ul>
-<p class="quiet">MacService is still being tested and cannot be downloaded yet.</p></div>
+<p class="quiet">HifiHome Core is a small program for the Mac. In HifiHome 2.0 and earlier it is called MacService.</p>
+<p class="quiet">HifiHome Core is still being tested and cannot be downloaded yet.</p></div>
 </div>
 </section>
 
 <section class="band" id="together">
 <h2>How it fits together</h2>
 <p>This is an example with everything in place. You need only the parts you have.</p>
-<div class="fit"><picture><source media="(max-width: 46rem)" srcset="pictures/fit-narrow.svg" width="360" height="756"><img src="pictures/fit-wide.svg" width="1000" height="670" alt="HifiHome controls Trinnov, miniDSP and Roon Server directly, and Apple TV, Apple Music and Apple Home through MacService on a Mac. It searches Apple Music with MusicKit. Roon gets its music from TIDAL, Qobuz and your own files. The sound goes from Roon and Apple Music into MacService, through Convolver and u-BACCH to the output you choose: Dante Virtual Soundcard, and as Dante audio over IP to the Trinnov, or USB to a miniDSP. Headphones on the Mac can have their own music, sound and volume at the same time. Roon can also play directly to Dante Virtual Soundcard, without MacService. The sound also goes from Apple TV over HDMI, also when it plays Apple Music itself, and from Roon with RAAT audio over IP to the miniDSP."></picture></div>
+<div class="fit"><picture><source media="(max-width: 46rem)" srcset="pictures/fit-narrow.svg" width="360" height="756"><img src="pictures/fit-wide.svg" width="1000" height="670" alt="HifiHome controls Trinnov, miniDSP and Roon Server directly, and Apple TV, Apple Music and Apple Home through HifiHome Core on a Mac. It searches Apple Music with MusicKit. Roon gets its music from TIDAL, Qobuz and your own files. The sound goes from Roon and Apple Music into HifiHome Core, through Convolver and u-BACCH to the output you choose: Dante Virtual Soundcard, and as Dante audio over IP to the Trinnov, or USB to a miniDSP. Headphones on the Mac can have their own music, sound and volume at the same time. Roon can also play directly to Dante Virtual Soundcard, without HifiHome Core. The sound also goes from Apple TV over HDMI, also when it plays Apple Music itself, and from Roon with RAAT audio over IP to the miniDSP."></picture></div>
 <p>The sound never goes through HifiHome. Dante, Roon's RAAT, USB or HDMI carries it. Dante and RAAT are audio over IP (AoIP): the sound goes over your own network.</p>
 <details>
 <summary>Ports and protocols</summary>
@@ -219,10 +220,10 @@ The Mac tests the filter on measurements it was not made from, and tells how tha
 <li><b>miniDSP:</b> the SHD's streamer, Volumio, over HTTP on port 80. Through a WI-DG it is miniDSP's own protocol, over TCP port 5333.</li>
 <li><b>StormAudio:</b> its own protocol, over TCP port 23. It is built from StormAudio's description and not tested on a real one yet.</li>
 <li><b>Roon Server:</b> HifiHome is a Roon extension, over a WebSocket on port 9330.</li>
-<li><b>Apple Music:</b> MusicKit, from Apple, searches and browses the catalog and your library in the app. What you choose is played by the Mac or the Apple TV, through MacService.</li>
-<li><b>MacService:</b> encrypted (HTTPS) on port 8765, with a key of its own for each device.</li>
-<li><b>From MacService:</b> Apple events to the Music app, Companion and AirPlay to the Apple TV, and Apple's Shortcuts to Apple Home.</li>
-<li><b>The sound in MacService:</b> it takes the sound of the programs you choose, runs it through your Audio Units, in your order, and sends it to an output of the Mac, or with AirPlay to the hi-fi you choose in HifiHome. We have tested
+<li><b>Apple Music:</b> MusicKit, from Apple, searches and browses the catalog and your library in the app. What you choose is played by the Mac or the Apple TV, through HifiHome Core.</li>
+<li><b>HifiHome Core:</b> encrypted (HTTPS) on port 8765, with a key of its own for each device.</li>
+<li><b>From HifiHome Core:</b> Apple events to the Music app, Companion and AirPlay to the Apple TV, and Apple's Shortcuts to Apple Home.</li>
+<li><b>The sound in HifiHome Core:</b> it takes the sound of the programs you choose, runs it through your Audio Units, in your order, and sends it to an output of the Mac, or with AirPlay to the hi-fi you choose in HifiHome. We have tested
 Roon and Apple Music through Dante Virtual Soundcard, Roon to headphones connected to the Mac, and AirPlay to a miniDSP SHD and to one Apple TV. USB to a miniDSP is not tested yet.</li>
 </ul>
 </details>
